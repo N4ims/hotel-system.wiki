@@ -4,9 +4,12 @@
 
 ***
 
+*Vorwort und Beschreibung des Hotels*
+
 ## Bedienungsanleitung
+> Spezifikation und Darstellung der Use-Cases
 > Erläuterung der UI und Leitfaden zur Nutzung
-> Dabei Darstellung der Use-Cases
+
 
 ## Technische Dokumentation 
 > Architekturdiagramm inklusive Klassendiagramm und Erläuterung
