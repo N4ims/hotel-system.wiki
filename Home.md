@@ -4,17 +4,17 @@
 
 ***
 
-## * Bedienungsanleitung
+## Bedienungsanleitung
 > Erläuterung der UI und Leitfaden zur Nutzung
 > Dabei Darstellung der Use-Cases
 
-## * Technische Dokumentation 
+## Technische Dokumentation 
 > Architekturdiagramm inklusive Klassendiagramm und Erläuterung
 > Datenschema und Erläuterung
 > Erläuterung des Programmablaufes
 > JavaDoc hochladen?
 
-## * Prototyp
+## Prototyp
 > UI Prototypen
 > Beschreibung des Umfangs
 > Abgrenzung des Scopes (was wird entwickelt, was gemockt)
