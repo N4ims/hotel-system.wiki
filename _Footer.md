@@ -1,1 +1,0 @@
-Was ist mit dem Footer gemeint?
