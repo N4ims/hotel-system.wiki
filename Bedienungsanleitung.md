@@ -1,8 +1,12 @@
 Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
-* Gestaltung 
+* Gestaltung des Bedienungsanleitungsdokuments, Draft 
 
--- Vorwort Draft. Wofür ist das Programm, für welchen Anweder, was ist das Hotel (wie groß usw.) und warum brauchen wir dieses Programm (kurz)
+* Vorwort Draft. Wofür ist das Programm, für welchen Anwender, was ist das Hotel (wie groß usw.) und warum brauchen wir dieses Programm (kurz)
+* Warum wir das Programm brauchen und was es für Mehrwert bietet
+
+* Beschreibung vom Umfang des Programms
+* Was in zukünftigen Versionen dazukommen kann/dazukommt
 
 * Use Cases auflisten und kurz beschreiben (für später, wenn UI und Programm fertig: Bedienungsanleitung mit Screenshots)
 
