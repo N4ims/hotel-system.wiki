@@ -11,5 +11,5 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 * Use Cases auflisten und kurz beschreiben (für später, wenn UI und Programm fertig: Bedienungsanleitung mit Screenshots)
 
 
-
+test
  
