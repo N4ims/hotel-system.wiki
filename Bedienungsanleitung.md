@@ -1,5 +1,7 @@
 Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
+## TODO bis Freitag:
+
 * Gestaltung des Bedienungsanleitungsdokuments, Draft 
 
 * Vorwort Draft. Wofür ist das Programm, für welchen Anwender, was ist das Hotel (wie groß usw.) und warum brauchen wir dieses Programm (kurz)
