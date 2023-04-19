@@ -77,5 +77,5 @@ Ob eine Tages- oder Endreinigung für ein Zimmer anfällt beziehungsweise, ob di
 ***
 ## Zukünftige Versionen
 In zukünftigen Versionen werden Bezahlmethoden in das System integriert werden. Weiter werden variable Preise für die jeweiligen Zimmer je nach Saison eingeführt werden, so dass z.B. in Wintermonaten der Zimmerpreis geringer ist als im Sommer. Aber auch, dass für die Gäste je nach Alter in einem Zimmer ein unterschiedlicher Preis anfällt.
-
+Bei einer Erweiterung des Systems werden Pakete angeboten werden, die man als Gast zusätzlich buchen kann sowie die Möglichkeit Parkplätze auf dem sich vor dem Hotel befindlichen Parkplatz vor zu reservieren.
 
