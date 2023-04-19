@@ -26,8 +26,6 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 ... bestehendes Personal aus dem System entfernen
 
 
-***
-
 
 
 **Rezeptionist und Admin können...**
