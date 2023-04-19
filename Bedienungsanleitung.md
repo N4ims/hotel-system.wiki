@@ -20,8 +20,8 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 Diese Software dient dazu die Hotelkräfte dabei zu unterstützen einen besseren Überblick über ihr Hotel zu bekommen und Prozessabläufe in diesem zu beschleunigen.<br>
 Explizit handelt es sich um das Hotel "Auf dem Weinberg" in Völkerswalden, dem nun nach der Digitalisierung und eingeführtem Glasfaser im genannten 2000-Einwohner-Großdorf eine Hotelsoftware zur Verfügung steht. <br>
 "Auf dem Weinberg" ist ein familienfreundliches Hotel, welches über 50 Zimmer und einen Frühstückssaal verfügt. Neben Einzelzimmern und Doppelzimmern sowohl mit einem als auch mit zwei Betten, werden Business-, Deluxe- und Familienzimmer angeboten. <br>
-Die neue Software ermöglicht Rezeptionisten und Adminkräften eine übersichtliche Verwaltung von Buchungen und Reinigungsstaus. Dies umfasst unteranderem hinzufügen, verändern und löschen von Buchungen. Durch die neu eingeführte Software können Buchungen einfacher vorgenommen werden, 
-
+Die neue Software ermöglicht Rezeptionisten und Adminkräften eine übersichtliche Verwaltung von den Hotelzimmern, Buchungen und Reinigungsstaus. 
+Dies bedeutet, dass aufgeführte Mitarbeiter*innen des Hotels nun leicht Eigenschaften von Räumen ändern, oder neue Räume in ihrem System hinzufügen können. Weiter ermöglicht die Software das Hinzufügen, Verändern und Löschen von Buchungen. Eine Gesamtübersicht aller Räume in Kalenderdarstellung hilft den Benutzern des Systems einen Überblick über gebuchte und freie Zimmer zu bekommen und somit schnell neue Buchungen vornehmen zu können.
 
 ***
 
