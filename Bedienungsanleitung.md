@@ -13,5 +13,22 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 * Use Cases auflisten und kurz beschreiben (für später, wenn UI und Programm fertig: Bedienungsanleitung mit Screenshots)
 
 
-test
+Use Cases:
+
+Admin kann...
+
+... neues Putzpersonal hinzufügen
+
+... bestehende Daten zum Putzpersonal ändern
+
+... bestehendes Personal aus dem System entfernen
+
+
+Rezeptionist und Admin können...
+
+... Buchungen ändern
+
+... Buchungen löschen
+
+... eine neue Buchung hinzufügen
  
