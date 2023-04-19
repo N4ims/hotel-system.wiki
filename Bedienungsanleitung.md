@@ -60,6 +60,6 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
 ... überprüfen welche Räume noch gereinigt werden müssen
 * wenn es das Endreisedatum ist, dann kommt es zu einer Endreinigung
-* wenn es nicht dem Endreisedatum entspricht, dann wird 
+* wenn es nicht dem Endreisedatum entspricht, dann wird eine Tagesreinigung gemacht
 
 
