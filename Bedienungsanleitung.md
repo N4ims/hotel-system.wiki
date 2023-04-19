@@ -44,5 +44,22 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
 ... den Status von Zimmern überprüfen
 * ob sie belegt sind
-* ob sie frei sind 
+* ob sie frei sind
+
+... nach freien Zimmern zu bestimmten Zeiträumen suchen
+
+... neue Räume erstellen
+
+... Raumeigenschaften ändern
+
+... Räume aus dem System entfernen
+
+***
+
+**Reinigungspersonal kann...**
+
+... überprüfen welche Räume noch gereinigt werden müssen
+* wenn es das Endreisedatum ist, dann kommt es zu einer Endreinigung
+* wenn es nicht dem Endreisedatum entspricht, dann wird 
+
 
