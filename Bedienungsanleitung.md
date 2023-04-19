@@ -15,6 +15,14 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
 ***
 
+## Vorwort:
+
+Diese Software dient dazu die Hotelkräfte dabei zu unterstützen einen besseren Überblick über ihr Hotel zu bekommen und Prozessabläufe zu beschleunigen.
+
+
+
+***
+
 ## Use Cases:
 
 **Admin kann...**
