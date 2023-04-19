@@ -22,7 +22,7 @@ Explizit handelt es sich um das Hotel "Auf dem Weinberg" in Völkerswalden, dem 
 "Auf dem Weinberg" ist ein familienfreundliches Hotel, welches über 50 Zimmer und einen Frühstückssaal verfügt. Neben Einzelzimmern und Doppelzimmern sowohl mit einem als auch mit zwei Betten, werden Business-, Deluxe- und Familienzimmer angeboten. <br>
 Die neue Software ermöglicht Rezeptionisten und Adminkräften eine übersichtliche Verwaltung von den Hotelzimmern, Buchungen und Reinigungsstaus. 
 Dies bedeutet, dass aufgeführte Mitarbeiter*innen des Hotels nun leicht Eigenschaften von Räumen ändern, oder neue Räume in ihrem System hinzufügen können. Weiter ermöglicht die Software das Hinzufügen, Verändern und Löschen von Buchungen. Eine Gesamtübersicht aller Räume in Kalenderdarstellung hilft den Benutzern des Systems einen Überblick über gebuchte und freie Zimmer zu bekommen und somit schnell neue Buchungen vornehmen zu können.<br>
-Ob eine Tages- oder Endreinigung für ein Zimmer anfällt beziehungsweise, ob dieses schon gereinigt wurde, lässt sich ebenfalls über die neueingeführte Software anzeigen. Das Reinigungspersonal erhält Zugriff auf den Reinigungsstatus, so dass es immer die entsprechende Reinigung vornehmen kann.
+Ob eine Tages- oder Endreinigung für ein Zimmer anfällt beziehungsweise, ob dieses schon gereinigt wurde, lässt sich ebenfalls über die neueingeführte Software anzeigen. Das Reinigungspersonal erhält Zugriff auf den Reinigungsstatus, so dass es immer die entsprechende Reinigung vornehmen kann. Dem Admin des Systems wird die Möglichkeit erteilt sein Reinigungspersonal zu verwalten, sprich neue Kräfte hinzuzufügen, welche zu entfernen sowie sie zu bearbeiten, im Falle, dass sich beispielsweise etwas an an ihren Daten geändert hat.
 
 ***
 
@@ -76,6 +76,6 @@ Ob eine Tages- oder Endreinigung für ein Zimmer anfällt beziehungsweise, ob di
 
 ***
 ## Zukünftige Versionen
-In zukünftigen Versionen werden Bezahlmethoden in das System integriert werden. Weiter werden variable Preise für die jeweiligen Zimmer je nach Saison eingeführt werden, so dass z.B. in Wintermonaten der Zimmerpreis geringer ist als im Sommer. Aber auch, dass für die Gäste je nach Alter in einem Zimmer ein unterschiedlicher Preis anfällt.
+In zukünftigen Versionen werden Bezahlmethoden in das System integriert werden. Weiter werden variable Preise für die jeweiligen Zimmer je nach Saison eingeführt werden, so dass beispielsweise in Wintermonaten der Zimmerpreis geringer ist als im Sommer. Aber auch, dass für die Gäste je nach Alter in einem Zimmer ein unterschiedlicher Preis anfällt.
 Bei einer Erweiterung des Systems werden Pakete angeboten werden, die man als Gast zusätzlich buchen kann sowie die Möglichkeit Parkplätze auf dem sich vor dem Hotel befindlichen Parkplatz vor zu reservieren.
 
