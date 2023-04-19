@@ -36,7 +36,13 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 ... Buchungen löschen
 
 ... eine neue Buchung hinzufügen
-(einrücken) wenn eine Email Adresse gegeben ist, dann wird automatisch dem Gast eine Mail mit der Buchungsbestätigung geschickt
+* wenn eine Email Adresse gegeben ist, dann wird automatisch dem Gast eine Mail mit der Buchungsbestätigung geschickt
 
-...
+... den Reinigungsstatus von allen Zimmern ändern
+
+... den Reinigungsstatus von allen Zimmern überprüfen
+
+... den Status von Zimmern überprüfen
+* ob sie belegt sind
+* ob sie frei sind 
 
