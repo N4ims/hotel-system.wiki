@@ -15,15 +15,15 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
 ***
 
-## Vorwort:
+## Vorwort
 
-Diese Software dient dazu die Hotelkräfte dabei zu unterstützen einen besseren Überblick über ihr Hotel zu bekommen und Prozessabläufe zu beschleunigen.
-
+Diese Software dient dazu die Hotelkräfte dabei zu unterstützen einen besseren Überblick über ihr Hotel zu bekommen und Prozessabläufe in diesem zu beschleunigen.
+Explizit handelt es sich um das Hotel "Auf dem Weinberg"
 
 
 ***
 
-## Use Cases:
+## Use Cases
 
 **Admin kann...**
 
