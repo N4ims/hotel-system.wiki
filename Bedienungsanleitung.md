@@ -31,13 +31,7 @@ Rezeptionist und Admin können...
 ... Buchungen löschen
 
 ... eine neue Buchung hinzufügen
-(einrücken)
-* d dfdfdfdf 
+(einrücken) wenn eine Email Adresse gegeben ist, dann wird automatisch dem Gast eine Mail mit der Buchungsbestätigung geschickt
 
-> > test
-*** test
+...
 
-
-
-
- > 
