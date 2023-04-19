@@ -17,7 +17,7 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
 ## Use Cases:
 
-###**Admin kann...**
+**Admin kann...**
 
 ... neues Putzpersonal hinzufügen
 
@@ -29,7 +29,7 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 ***
 
 
-###**Rezeptionist und Admin können...**
+**Rezeptionist und Admin können...**
 
 ... Buchungen ändern
 
