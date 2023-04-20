@@ -17,12 +17,19 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 
 ## Vorwort
 
-Diese Software dient dazu die Hotelkräfte dabei zu unterstützen einen besseren Überblick über ihr Hotel zu bekommen und Prozessabläufe in diesem zu beschleunigen.<br>
-Explizit handelt es sich um das Hotel "Auf dem Weinberg" in Völkerswalden, dem nun nach der Digitalisierung und eingeführtem Glasfaser im genannten 2000-Einwohner-Großdorf eine Hotelsoftware zur Verfügung steht. <br>
+Mit dieser Software werden Hotelangestellte dabei unterstützt, einen schnelleren Überblick über Zimmer, Personal, und Reinigung in ihrem Hotel zu bekommen und zudem Buchungs- sowie Reinigungsprozesse zu beschleunigen.<br>
+Explizit liegt der Fokus bei der Software auf dem Suchen nach freien Zimmern. Hiermit sollen neu eingehende Anfragen von Kunden für Zimmer schnell bearbeitet werden können.<br>
+
+Eingesetzt wird die Software bei sich in Völkerswalden befindlichen Hotel "Auf dem Weinberg", das von Dr. Carla von Bettwitz betrieben wird. Dem 2000-Einwohner-Großdorf steht nach der Digitalisierung und eingeführtem Glasfaser eine Hotelsoftware zur Verfügung steht. <br>
 "Auf dem Weinberg" ist ein familienfreundliches Hotel, welches über 50 Zimmer und einen Frühstückssaal verfügt. Neben Einzelzimmern und Doppelzimmern sowohl mit einem als auch mit zwei Betten, werden Business-, Deluxe- und Familienzimmer angeboten. <br>
 Die neue Software ermöglicht Rezeptionisten und Adminkräften eine übersichtliche Verwaltung von den Hotelzimmern, Buchungen und Reinigungsstaus. 
 Dies bedeutet, dass aufgeführte Mitarbeiter*innen des Hotels nun leicht Eigenschaften von Räumen ändern, oder neue Räume in ihrem System hinzufügen können. Weiter ermöglicht die Software das Hinzufügen, Verändern und Löschen von Buchungen. Eine Gesamtübersicht aller Räume in Kalenderdarstellung hilft den Benutzern des Systems einen Überblick über gebuchte und freie Zimmer zu bekommen und somit schnell neue Buchungen vornehmen zu können.<br>
 Ob eine Tages- oder Endreinigung für ein Zimmer anfällt beziehungsweise, ob dieses schon gereinigt wurde, lässt sich ebenfalls über die neueingeführte Software anzeigen. Das Reinigungspersonal erhält Zugriff auf den Reinigungsstatus, so dass es immer die entsprechende Reinigung vornehmen kann. Dem Admin des Systems wird die Möglichkeit erteilt sein Reinigungspersonal zu verwalten, sprich neue Kräfte hinzuzufügen, welche zu entfernen sowie sie zu bearbeiten, im Falle, dass sich beispielsweise etwas an an ihren Daten geändert hat.
+
+***
+
+## Hintergrund
+
 
 ***
 
