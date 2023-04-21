@@ -33,7 +33,7 @@ Eingesetzt wird die Software in dem Hotel "Auf dem Weinberg", das von Dr. Carla 
 
 ## Entwicklerteam
 
-Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach und Angelina Schwarzkopf.
+Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Schwarzkopf und Lennart Schönen.
 
 ***
 
