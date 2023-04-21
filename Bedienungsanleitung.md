@@ -26,7 +26,7 @@ Der Fokus der entwickelten Software liegt auf dem Suchen nach freien Zimmern in 
 
 ## Hintergrund
 
-Eingesetzt wird die Software in dem Hotel "Auf dem Weinberg", das von Dr. Carla von Bettwitz betrieben wird. "Auf dem Weinberg" befindet sich in Völkerswalden, ein 2000-Einwohner-Großdorf an der südlichen Weinstraße, welches nun nach der Digitalisierung unteranderem die Benutzung Glasfaser zur Verfügung steht. Örtliche Berufe, wie das Reisebüro von Mia Reis, der Friseur betrieben von Bruno Bärber, die Eisdiele von Familie Gelatelli, das Weingut von Michelle und Max Berlot sowie das Hotel von Dr. Carla von Bettwitz, werden hier jeweils durch ein Softwareteam unterstützt. <br>
+Eingesetzt wird die Software in dem Hotel "Auf dem Weinberg", das von Dr. Carla von Bettwitz betrieben wird. "Auf dem Weinberg" befindet sich in Völkerswalden, ein 2000-Einwohner-Großdorf an der südlichen Weinstraße, welches nun nach der Digitalisierung unteranderem die Benutzung Glasfaser zur Verfügung steht. Örtliche Berufe, wie das Reisebüro von Mia Reis, der Friseur betrieben von Bruno Bärber, die Eisdiele von Familie Gelatelli, das Weingut von Michelle und Max Merlot sowie das Hotel von Dr. Carla von Bettwitz, werden hier jeweils durch ein Softwareteam unterstützt. <br>
 "Auf dem Weinberg" ist ein familienfreundliches Hotel, welches über 50 Zimmer und einen Frühstückssaal verfügt. Neben Einzelzimmern und Doppelzimmern sowohl mit einem als auch mit zwei Betten, werden Business-, Deluxe- und Familienzimmer angeboten.
 
 ***
@@ -58,7 +58,7 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ... Buchungen löschen
 
 ... eine neue Buchung hinzufügen
-* wenn eine Email Adresse gegeben ist, dann wird automatisch dem Gast eine Mail mit der Buchungsbestätigung geschickt
+* wenn eine Email Adresse gegeben ist, dann wird automatisch dem Gast eine Mail mit der Buchungsbestätigung geschickt. Diese beinhaltet neben den Buchungsdetails, die ausgewählte Zahlungsmethode mit IBAN beziehungsweise einen QR Code, wenn die Paypal Zahlungsmethode ausgewählt wurde 
 
 ... den Reinigungsstatus von allen Zimmern ändern
 
@@ -83,6 +83,8 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ... überprüfen welche Räume noch gereinigt werden müssen
 * wenn es das Endreisedatum ist, dann kommt es zu einer Endreinigung
 * wenn es nicht dem Endreisedatum entspricht, dann wird eine Tagesreinigung gemacht
+
+... bestätigen, dass sie ein Zimmer gereinigt haben 
 
 
 ***
