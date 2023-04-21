@@ -83,6 +83,8 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ***
 ## UI für den Kunden
 
+Auf der Startpage der Internetseite des Hotels "Auf dem Weinberg" gibt es in der oberen rechten Ecke eine Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Startpage befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt.
+
 ***
 ## UI für das Hotel
 
