@@ -91,7 +91,7 @@ In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Fu
 Diese Übersicht ist Bestandteil davon, wenn man eine Buchung vornehmen möchte. Dies ist auf der oberen Navigationsleiste zu erkennen, denn "Zimmer" ist nun hervorgehoben. Über alle diese vier Button, "Home", "Zimmer", "Kontakt", "Über uns", lässt sich zu den jeweiligen Seiten navigieren. Wenn man auf "Home" drückt, gelangt man zu der oben beschriebenen "Homepage". Drückt man auf den Button "hier buchen", der sich in der unteren Hälfte des Bildschirms befindet, gelangt man auf die Seite "Scroll von Räume". Wenn man auf den Pfeil in der unteren Mitte drückt, gelangt man auf die Seite "Kontakt".<br>
 
 4. **Kontakt**<br>
-Diese Seite gibt einem die Möglichkeit Kontakt zum Hotel aufzunehmen. Dies lässt sich auf der oberen Navigationsleiste erkennen, da nun "Kontakt" hervorgehoben ist. Auf der linken Hälfte der Seite befinden sich in der oberen Hälfte Informationen zu dem Hotel "Auf dem Weinberg". Darunter ist die Adresse des Hotels angezeigt. Über den Schriftzug "Karte hier" gelangt man zu einer Straßenkarte, auf welcher die Adresse durch eine Stecknadel markiert ist **dies ist nicht Bestandteil des Mockups** 
+Diese Seite gibt einem die Möglichkeit Kontakt zum Hotel aufzunehmen. Dies lässt sich auf der oberen Navigationsleiste erkennen, da nun "Kontakt" hervorgehoben ist. Auf der linken Hälfte der Seite befinden sich in der oberen Hälfte Informationen zu dem Hotel "Auf dem Weinberg". Darunter ist die Adresse des Hotels angezeigt. Über den Schriftzug "Karte hier" gelangt man zu einer Straßenkarte, auf welcher die Adresse durch eine Stecknadel markiert ist *dies ist nicht Bestandteil des Mockups*
 
 3. **Scroll von Räume**<br>
 
