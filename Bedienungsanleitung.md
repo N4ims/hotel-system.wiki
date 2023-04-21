@@ -47,10 +47,6 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 
 ... bestehendes Personal aus dem System entfernen
 
-
-***
-
-
 **Rezeptionist und Admin können...**
 
 ... Buchungen ändern
@@ -75,8 +71,6 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ... Raumeigenschaften ändern
 
 ... Räume aus dem System entfernen
-
-***
 
 **Reinigungspersonal kann...**
 
