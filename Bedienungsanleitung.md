@@ -89,7 +89,8 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ***
 ## UI für den Kunden
 
-
+***
+## UI für das Hotel
 
 ***
 ## Zukünftige Versionen
