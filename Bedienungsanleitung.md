@@ -83,12 +83,14 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ***
 ## UI für den Kunden
 
-**Homepage**<br>
+1. **Homepage**<br>
 Auf der Startpage der Internetseite des Hotels "Auf dem Weinberg" gibt es in der oberen rechten Ecke eine Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf einen dieser Button drückt, gelangt man auf die jeweiligen Seiten.<br>
 In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Startpage befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Startpage nach unten navigiert zu der Seite "Räume". Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Scroll von Räumen".<br>
 
-**Räume**<br>
+2. **Räume**<br>
 Diese Übersicht ist Bestandteil davon, wenn man eine Buchung vornehmen möchte. Dies ist auf der oberen Navigationsleiste zu erkennen, denn "Zimmer" ist nun fettgedruckt. Über alle diese vier Button, "Home", "Zimmer", "Kontakt", "Über uns", lässt sich zu den jeweiligen Seiten navigieren. Wenn man auf "Home" drückt, gelangt man zu der oben beschriebenen "Homepage".
+
+3. **Scroll von Räume**<br>
 
 ***
 ## UI für das Hotel
