@@ -108,7 +108,7 @@ Unterhalb dessen befinden sich vier Felder, in denen man Angaben zu den Gästen 
 Diese Seite entspricht der Seite "Einzelner Raum Übersicht". Somit sind auch alle Möglichkeiten und Interaktionen auf diesen beiden Seiten identisch. Der einzige Unterschied ist, dass nun bei der Zimmerübersicht Informationen zu den Preisen stehen. Drückt man auf "Beschreibung" beziehungsweise "Rezension" gelangt man auf die Seite "Einzelner Raum Übersicht" beziehungsweise "Einzelner Raum Übersicht Rezension".<br>
 
 7. **Einzelner Raum Übersicht Rezension**<br>
-Diese Seite entspricht der Seite "Einzelner Raum Übersicht". Somit sind auch alle Möglichkeiten und Interaktionen auf diesen beiden Seiten identisch. Der einzige Unterschied ist, dass nun bei der Zimmerübersicht Rezensionen aufgelistet sind. Drückt man auf "Beschreibung" beziehungsweise "Preise" gelangt man auf die Seite "Einzelner Raum Übersicht" beziehungsweise "Einzelner Raum Übersicht Preise".<br>
+Diese Seite entspricht der Seite "Einzelner Raum Übersicht". Somit sind auch alle Möglichkeiten und Interaktionen auf diesen beiden Seiten identisch. Der einzige Unterschied ist, dass nun bei der Zimmerübersicht Rezensionen aufgelistet sind. Drückt man auf "Beschreibung" beziehungsweise "Preise" gelangt man auf die Seite "Einzelner Raum Übersicht" beziehungsweise "Einzelner Raum Übersicht Preise".<br> Oben in diesem Bereich sind die Bewertungen zu diesem Zimmer in sechs Kategorien aufgeteilt, wo für den Benutzer nichts weiter interaktiv ist. Im unteren Bereich sind Kundenbewertungen aufgelistet. Als Benutzer der Seite kann man auf den rechten blauen Pfeil drücken, um so durch die Bewertungen durch klicken zu können.
 
 
 10. **Kontakt**<br>
