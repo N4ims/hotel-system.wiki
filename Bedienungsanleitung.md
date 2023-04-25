@@ -88,16 +88,16 @@ Auf der Startpage der Internetseite des Hotels "Auf dem Weinberg" gibt es in der
 In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Startpage befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Startpage nach unten navigiert zu der Seite "Räume". Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Scroll von Räume".<br>
 
 2. **Räume**<br>
-Diese Übersicht ist Bestandteil davon, wenn man eine Buchung vornehmen möchte. Dies ist auf der oberen Navigationsleiste zu erkennen, denn "Zimmer" ist nun hervorgehoben. Über alle diese vier Button, "Home", "Zimmer", "Kontakt", "Über uns", lässt sich zu den jeweiligen Seiten navigieren. Wenn man auf "Home" drückt, gelangt man zu der oben beschriebenen "Homepage". Drückt man auf den Button "hier buchen", der sich in der unteren Hälfte des Bildschirms befindet, gelangt man auf die Seite "Scroll von Räume". Wenn man auf den Pfeil in der unteren Mitte drückt, gelangt man auf die Seite "Kontakt".<br>
+Diese Übersicht ist Bestandteil davon, wenn man eine Buchung vornehmen möchte. Dies ist auf der oberen Navigationsleiste zu erkennen, denn "Zimmer" ist nun hervorgehoben. Über alle diese vier Button, "Home", "Zimmer", "Kontakt", "Über uns", lässt sich zu den jeweiligen Seiten navigieren. Wenn man auf "Home" drückt, gelangt man zu der oben beschriebenen "Homepage". Drückt man auf den Button "hier buchen", der sich in der unteren Hälfte des Bildschirms befindet, gelangt man auf die Seite "Scroll von Räume 1". Wenn man auf den Pfeil in der unteren Mitte drückt, gelangt man auf die Seite "Kontakt".<br>
 
-3. **Scroll von Räume**<br>
+3. **Scroll von Räume 1**<br>
 Auf diese Seite gelangt man, sobald man auf den Seiten "Home" oder "Räume" auf den Button "hier buchen" gedrückt hat. Diese Seite liefert eine Übersicht über alle Räume, die man in dem Hotel buchen kann. Die Gesamtdarstellung der Zimmer gliedert sich jeweils in den Zimmernamen, eine kurze Beschreibung dessen, rechts ein Bild dazu und unter der Zimmerbeschreibung ein Button mit dem Namen "Explore". Wenn man auf diesen drückt, gelangt man auf die Seite "einzelner Raum Übersicht". <br>
 Rechts neben den Zimmern befindet sich ein Scrollregler. Wenn man diesen betätigt, gelangt man auf den unteren Teil der Seite, in diesem Fall "Scroll von Räume 2".
 In dem unteren dunkelblauen Fußbanner befindet sich rechts neben der Adresse verschiedene Buttons. Über alle diese gelangt man auf die entsprechende Seite. Der Button "Über uns" navigiert einen auf die Seite "Über uns". Wenn man auf den Button "Kontakt drückt", kommt man auf die Seite "Kontakt". Über den Button "Geschäftsbedingungen" auf die Seite, die die Geschäftsbedingungen des Hotels beinhaltet, ``nicht in diesem Mockup enthalten.`` Auch die Button "Facebook", "Twitter" und "Instagram" führen einen auf die jeweilige Facebook, Twitter beziehungsweise Instagram Seite des Hotels. ``Dies ist ebenfalls nicht Bestandteil des UI Mockups.`` Auf der rechten Seite des Fußbanners befindet sich ein Feld, in welches man seine Emailadresse angeben kann, wenn man sich für einen Newsletter des Hotels anmelden möchte. Der Prozess des Eintragen der Emails und die weiteren Schritte danach sind auch nicht Bestadteil des Mockups. Würde man seine Emailadresse eingeben, dann würde man, wenn man auf den "Ok" Button nebenan drückt, automatisch für den Newsletter angemeldet sein.<br>
 
 4. **Scroll von Räume 2**<br>
-
-
+Diese Seite verfügt über die gleichen Informationen und Fähigkeiten wie "Scroll von Räume 1". Für genauere Informationen den 3. Punkt lesen.<br>
+Wenn man den Schieberegler nach oben verschiebt, gelangt man auf die Seite "Scroll von Räume 1". Wenn man ihn nach unten verschiebt, erhält man die Zimmerdarstellung, wie sie auf dieser Seite ist noch zu Familienzimmern, die in dem Hotel angeboten werden, ``aber nicht Bestandteil dieses Mockups sind.``
 
 
 5. **Kontakt**<br>
