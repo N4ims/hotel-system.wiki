@@ -134,7 +134,8 @@ In dem unteren dunkelblauen Fußbanner befindet sich rechts neben der Adresse ve
 
 ### 11. **Pakete**<br>
 
-Diese Seite gibt einem einen Überblick über die angebotenen Pakete. <br>
+Diese Seite gibt einem einen Überblick über die angebotenen Pakete.<br> In der oberen rechten Ecke befindet sich die Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf einen dieser Button drückt, gelangt man auf die jeweiligen Seiten.<br>
+In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Seite befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Seite nach unten zu der Seite "Scroll von Pakete" navigiert. Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Räume".<br>
 
 
 
