@@ -85,7 +85,7 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 
 ### 1. **Homepage**<br>
 Auf der Startpage der Internetseite des Hotels "Auf dem Weinberg" gibt es in der oberen rechten Ecke eine Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf einen dieser Button drückt, gelangt man auf die jeweiligen Seiten.<br>
-In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Startpage befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Startpage nach unten navigiert zu der Seite "Scroll von Home". Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Räume".<br>
+In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Startpage befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Startpage nach unten navigiert zu der Seite "Scroll von Home". Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Scroll von Räume 1".<br>
 
 ### 2. **Scroll von Home**<br>
 Auf dieser Seite sind Kundenbewertungen zu dem Hotel gelistet. Die Interaktionen, die ein Besucher der Website vornehmen kann ist, dass er auf die Pfeile drücken kann. Drückt er auf einen der Pfeile, wird jeweils immer eine andere Kundenbewertung angezeigt. In diesem Zusammenhang ändert sich auch immer das Bild, welches oben drüber platziert ist. Drückt der Benutzer auf den linken Pfeil, wird automatisch zu dem Bild auf der linken Seite gewechselt. Drückt der Benutzer auf den Rechten Pfeil, wird automatisch auf das rechte Bild gewechselt.<br>
@@ -135,7 +135,7 @@ In dem unteren dunkelblauen Fußbanner befindet sich rechts neben der Adresse ve
 ### 11. **Pakete**<br>
 
 Diese Seite gibt einem einen Überblick über die angebotenen Pakete.<br> In der oberen rechten Ecke befindet sich die Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf einen dieser Button drückt, gelangt man auf die jeweiligen Seiten.<br>
-In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Seite befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Seite nach unten zu der Seite "Scroll von Pakete" navigiert. Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Räume".<br>
+In der Mitte der Seite befindet sich ein Schriftzug, der über keine weiteren Funktionen verfügt. Unten auf der Seite befindet sich ein Button "hier buchen" und ein Pfeil der nach unten zeigt. Sobald man auf diesen Pfeil drückt, wird man auf der Seite nach unten zu der Seite "Scroll von Pakete" navigiert. Wenn man auf den Button "hier buchen" drückt, gelangt man auf die Seite "Scroll von Räume 1".<br>
 
 
 
