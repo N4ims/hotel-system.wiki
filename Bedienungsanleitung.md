@@ -11,6 +11,7 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 * Was in zukünftigen Versionen dazukommen kann/dazukommt
 
 * Use Cases auflisten und kurz beschreiben (für später, wenn UI und Programm fertig: Bedienungsanleitung mit Screenshots)
+<img width="1440" alt="Bildschirmfoto 2023-04-27 um 11 28 52" src="https://user-images.githubusercontent.com/128059135/234821092-e44ab31e-8159-4207-8cc4-bfb4e7e79e8c.png">
 
 
 ***
