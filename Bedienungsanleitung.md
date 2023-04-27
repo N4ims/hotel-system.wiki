@@ -159,6 +159,9 @@ Auf diesem befinden sich rechts neben der Adresse verschiedene Buttons. Über al
 ***
 ## UI für das Hotel
 
+### **Login**<br>
+Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzername für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen". 
+
 ***
 ## Zukünftige Versionen
 In zukünftigen Versionen werden Bezahlmethoden in das System integriert werden. Weiter werden variable Preise für die jeweiligen Zimmer je nach Saison eingeführt werden, so dass beispielsweise in Wintermonaten der Zimmerpreis geringer ist als im Sommer. Aber auch, dass für die Gäste je nach Alter in einem Zimmer ein unterschiedlicher Preis anfällt.
