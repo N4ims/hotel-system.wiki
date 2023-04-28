@@ -82,6 +82,7 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 
 ***
 ## UI für den Kunden
+Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
 
 ### **Homepage**<br>
 Auf der Startseite der Internetseite des Hotels "Auf dem Weinberg" gibt es in der oberen rechten Ecke eine Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf eines dieser Wörter drückt, gelangt man auf die jeweiligen Seiten.<br>
@@ -158,6 +159,7 @@ Auf diesem befinden sich rechts neben der Adresse verschiedene Buttons. Über al
 
 ***
 ## UI für das Hotel
+Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des Hotels "Auf dem Weinberg" beschrieben. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
 
 ### **Login**<br>
 Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzername für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen". 
