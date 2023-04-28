@@ -176,8 +176,15 @@ Oben in der Leiste befindet sich ein Feld namens "Suche nach Buchungs-ID". Wenn 
 Im unteren Bereich befinden sich verschiedene Jahre, mit der Vorauswahl 2023, was sich an dem blau hervorgehobenen Feld erkennen lässt. Unten drunter sind die verschiedenen Monate gelistet, mit der Vorauswahl April, ebenfalls blau hervorgehoben. Der ausgewählte Zeitraum lässt sich an den farblich hervorgehobenen Tage erkennen. Über diese drei beschriebenen Zeilen lässt sich ebenfalls, der Zeitraum bestimmen, in welchem der Benutzer des Systems nach einem Zimmer suchen möchte. Dies kann er über das Anklicken auf ein Jahr, Monat beziehungsweise Zahlen/Daten tun. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``<br>
 Im linken unteren Bereich werden bei getroffener Auswahl an Zimmertyp, Daten und freiem Zustand, alle freien Zimmer angezeigt, die in diesem Zeitraum nicht belegt sind.
 
+### **Übersichtskalender frei Filter**<br>
+Möchte der Benutzer sich alle belegten Zimmer des Hotels gefiltert nach Zimmertyp und Datum anzeigen, wird er auf diese Seite navigiert, wo er die Auswahl zwischen "frei" und "belegt" hat.<br>
+Ansonsten sind alle Funktionen und Eigenschaften identisch zu denen auf der Seite "Übersichtskalender frei".
 
-  
+### **Übersichtskalender belegt**<br>
+Diese Seite zeigt dem Benutzer alle belegten Zimmer in dem gefilterten Zeitraum an.<br>
+Auf der linken Seite befindet sich die Navigationsleiste, über welche der Benutzer auf die verschiedenen Punkte gelangen kann. Dies bedeutet, wenn er eines der Wörter "Räume", "Gäste", "Putzkalender", "Einstellungen" oder "Mitarbeiter" drückt, wird er auf die passende Seite navigiert. Unten links hat befindet sich ein Button "Logout". Drückt der Benutzer auf diesen, gelangt er wieder auf den Startbildschirm "Login". <br>
+Über die obere Leiste hat der Benutzer die Möglichkeit nach verschiedenen Eigenschaften von den Zimmern zu filtern. Dies bedeutet, das er zwischen den verschiedenen Zimmertypen wechseln kann, indem er auf den Pfeil neben dem Wort "Einzelzimmer" drückt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Über die Buttons, in welchen jeweils ein Datum eingetragen ist, kann der Benutzer den Zeitraum auswählen, in welchem er nach Zimmern suchen möchte. Auch hier dienen die Pfeile dazu den passenden Zeitraum auszuwählen. ``Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups.``<br>
+Im unteren Bereich befinden sich verschiedene Jahre, mit der Vorauswahl 2023, was sich an dem blau hervorgehobenen Feld erkennen lässt. Unten drunter sind die verschiedenen Monate gelistet, mit der Vorauswahl April, ebenfalls blau hervorgehoben. Der ausgewählte Zeitraum lässt sich an den farblich hervorgehobenen Tage erkennen. Über diese drei beschriebenen Zeilen lässt sich ebenfalls, der Zeitraum bestimmen, in welchem der Benutzer des Systems nach einem Zimmer suchen möchte. Dies kann er über das Anklicken auf ein Jahr, Monat beziehungsweise Zahlen/Daten tun. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``<br>
 
 
 ***
