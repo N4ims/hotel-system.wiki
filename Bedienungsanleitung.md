@@ -198,7 +198,8 @@ Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskal
 Auf dieser Seite lässt sich die Buchung bearbeiten. Die Navigationsleiste auf der linken Seite verfügt über die gleichen Funktionen wie in den Seiten zuvor bereits beschrieben. In den oberen Feldern lässt sich das Datum ändern, indem man in dem Kalender neue Daten auswählt. Rechts ist ein Feld "Einzelzimmer". Über den Schriftzug "hier Übersicht Einzelzimmer" gelangt man auf die Seite "Einzelzimmer Beschreibung Buchung". Weiter lässt sich die Raumnummer, Anzahl der Erwachsenen und Kinder, sowie die Art der Verpflegung und das Zusatzpaket anpassen, indem man in den passenden Feldern über den Pfeil die Auswahl ändert. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``<br>
 In dem unteren Bereich der Seite lassen sich die persönlichen Daten von dem Kunden anpassen, in dem man durch ein Klick in das Feld und die anschließende Bearbeitung dessen, die Kundendaten verändert. ``Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups.`` Auf der rechten Seite wird die ausgewählte Zahlungsart angezeigt, welche sich wie die Kundendaten verändern lässt, ``was nicht Bestandteil des UI Mockups ist``. Möchte der Admin des Systems im Anschluss die Buchung speichern, gibt es einen Button unten rechts "Buchung speichern". Die möglichen Änderungen werden übernommen und der Kunde gelangt auf die Seite "Übersichtskalender belegt".
 
-
+### **Einzelzimmer Beschreibung Buchung**<br>
+Auf dieser Seite bekommt man Informationen über das Zimmer, welches ein Gast gebucht hat. Über ein Klick auf eines der Wörter auf der linken Navigationsleiste lässt es auf die verschiedenen Seiten navigieren. Rechts oben auf der Seite ist ein Pfeil nach links, über welchen man zurück zur Seite "Buchung bearbeiten" kommt. Unter den Bildern vom Zimmer gibt es die Möglichkeit auf Preise zu drücken, wodurch man auf die Seite "Einzelzimmer Preise" navigiert wird.
 
 
 ***
