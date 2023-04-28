@@ -184,8 +184,15 @@ Ansonsten sind alle Funktionen und Eigenschaften identisch zu denen auf der Seit
 Diese Seite zeigt dem Benutzer alle belegten Zimmer in dem gefilterten Zeitraum an.<br>
 Auf der linken Seite befindet sich die Navigationsleiste, über welche der Benutzer auf die verschiedenen Punkte gelangen kann. Dies bedeutet, wenn er eines der Wörter "Räume", "Gäste", "Putzkalender", "Einstellungen" oder "Mitarbeiter" drückt, wird er auf die passende Seite navigiert. Unten links hat befindet sich ein Button "Logout". Drückt der Benutzer auf diesen, gelangt er wieder auf den Startbildschirm "Login". <br>
 Über die obere Leiste hat der Benutzer die Möglichkeit nach verschiedenen Eigenschaften von den Zimmern zu filtern. Dies bedeutet, das er zwischen den verschiedenen Zimmertypen wechseln kann, indem er auf den Pfeil neben dem Wort "Einzelzimmer" drückt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Über die Buttons, in welchen jeweils ein Datum eingetragen ist, kann der Benutzer den Zeitraum auswählen, in welchem er nach Zimmern suchen möchte. Auch hier dienen die Pfeile dazu den passenden Zeitraum auszuwählen. ``Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups.``<br>
+Rechts befindet sich ein Plussymbol. Über dieses lässt sich eine neue Buchung hinzufügen. Der Benutzer gelangt so auf die Seite "Buchung anlegen Paypal".
 Im unteren Bereich befinden sich verschiedene Jahre, mit der Vorauswahl 2023, was sich an dem blau hervorgehobenen Feld erkennen lässt. Unten drunter sind die verschiedenen Monate gelistet, mit der Vorauswahl April, ebenfalls blau hervorgehoben. Der ausgewählte Zeitraum lässt sich an den farblich hervorgehobenen Tage erkennen. Über diese drei beschriebenen Zeilen lässt sich ebenfalls, der Zeitraum bestimmen, in welchem der Benutzer des Systems nach einem Zimmer suchen möchte. Dies kann er über das Anklicken auf ein Jahr, Monat beziehungsweise Zahlen/Daten tun. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``<br>
+Alle Zimmer, welche zur Zeit belegt sind, werden auf der linken Seite angezeigt. Nebendran sind die zu diesem Zeitpunkt eingecheckten Personen gelistet. Drückt man auf eine dieser Personen drauf, werden einem auf der Seite "Buchung bearbeiten" die Buchungsdetails angezeigt. Möchte ein Mitarbeiter eine Buchung löschen, kann er dies über das rechte Mülleimer Symbol machen.
 
+### **Übersichtskalender belegt und gelöscht R14**<br>
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.
+
+### **Übersichtskalender belegt und gelöscht Antonio**<br>
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.
 
 ***
 ## Zukünftige Versionen
