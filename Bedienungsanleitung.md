@@ -162,7 +162,18 @@ Auf diesem befinden sich rechts neben der Adresse verschiedene Buttons. Über al
 Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des Hotels "Auf dem Weinberg" beschrieben. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
 
 ### **Login**<br>
-Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzername für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen". 
+Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzername für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen".
+
+### **Passwort vergessen**<br>
+Auf diese Seite stößt der Benutzer des Systems, wenn er auf der Seite "Login" auf den Schriftzug "Passwort vergessen" gedrückt hat. <br>
+Auf dieser Seite hat er dann zwei Felder auszufüllen. Zum einen den Mädchennamen seiner Mutter und zum anderen seine Emailadresse. Wenn er beide Felder ausgefüllt hat, kann er auf den Button "Zurücksetzen" drücken. In diesem Moment bekommt der Benutzer des Systems auf seine angegebene Emailadresse einen Link, über welchen er sein Passwort zurücksetzen kann. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Wenn man auf den Button "Zurücksetzen" drückt, gelangt man ebenfalls auf die Seite "Login" zurück. Unten links auf der Seite befindet sich ein Pfeilsymbol. Wenn man dieses drückt, wird man ebenfalls zurück auf die Seite "Login" navigiert.
+
+### **Übersichtskalender frei**<br>
+Diese Seite stellt die Startseite dar, wenn der Benutzer des Systems sich erfolgreich angemeldet hat. Auf der linken Seite befindet sich die Navigationsleiste, über welche der Benutzer auf die verschiedenen Punkte gelangen kann. Dies bedeutet, wenn er eines der Wörter "Räume", "Gäste", "Putzkalender", "Einstellungen" oder "Mitarbeiter" drückt, wird er auf die passende Seite navigiert. Unten links hat befindet sich ein Button "Logout". Drückt der Benutzer auf diesen, gelangt er wieder auf den Startbildschirm "Login". <br>
+Im rechten Bereich der Seite ist eine Übersicht über alle freien Zimmer in dem Hotel dargestellt.<br>
+Über die obere Leiste hat der Benutzer die Möglichkeit nach verschiedenen Eigenschaften von den Zimmern zu filtern. Dies bedeutet, das er zwischen den verschiedenen Zimmertypen wechseln kann, indem er auf den Pfeil neben dem Wort "Einzelzimmer" drückt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Über die Buttons, in welchen jeweils ein Datum eingetragen ist, kann der Benutzer den Zeitraum auswählen, in welchem er nach Zimmern suchen möchte. Auch hier dienen die Pfeile dazu den passenden Zeitraum auszuwählen. ``Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups.`` Weiter gibt es den Button "frei". Über diesen kann der Benutzer sowohl nach freien, als auch belegten Zimmern in dem Hotel filtern.
+
+
 
 ***
 ## Zukünftige Versionen
