@@ -184,7 +184,7 @@ Auf der linken Seite befindet sich die Navigationsleiste, über welche der Benut
 Über die obere Leiste hat der Benutzer die Möglichkeit nach verschiedenen Eigenschaften von den Zimmern zu filtern. Dies bedeutet, das er zwischen den verschiedenen Zimmertypen wechseln kann, indem er auf den Pfeil neben dem Wort "Einzelzimmer" drückt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Über die Buttons, in welchen jeweils ein Datum eingetragen ist, kann der Benutzer den Zeitraum auswählen, in welchem er nach Zimmern suchen möchte. Auch hier dienen die Pfeile dazu den passenden Zeitraum auszuwählen. ``Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups.``<br>
 Rechts befindet sich ein Plussymbol. Über dieses lässt sich eine neue Buchung hinzufügen. Der Benutzer gelangt so auf die Seite "Buchung anlegen Paypal".
 Im unteren Bereich befinden sich verschiedene Jahre, mit der Vorauswahl 2023, was sich an dem blau hervorgehobenen Feld erkennen lässt. Unten drunter sind die verschiedenen Monate gelistet, mit der Vorauswahl April, ebenfalls blau hervorgehoben. Der ausgewählte Zeitraum lässt sich an den farblich hervorgehobenen Tage erkennen. Über diese drei beschriebenen Zeilen lässt sich ebenfalls, der Zeitraum bestimmen, in welchem der Benutzer des Systems nach einem Zimmer suchen möchte. Dies kann er über das Anklicken auf ein Jahr, Monat beziehungsweise Zahlen/Daten tun. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``<br>
-Alle Zimmer, welche zur Zeit belegt sind, werden auf der linken Seite angezeigt. Nebendran sind die zu diesem Zeitpunkt eingecheckten Personen gelistet. Drückt man auf eine dieser Personen drauf, werden einem auf der Seite "Buchung bearbeiten" die Buchungsdetails angezeigt. Möchte ein Mitarbeiter eine Buchung löschen, kann er dies über das rechte Mülleimer Symbol machen.
+Alle Zimmer, welche zur Zeit belegt sind, werden auf der linken Seite angezeigt. Nebendran sind die zu diesem Zeitpunkt eingecheckten Personen gelistet. Drückt man auf eine dieser Personen drauf, werden einem auf der Seite "Buchung bearbeiten" die Buchungsdetails angezeigt. Möchte der Administrator eine Buchung löschen, kann er dies über das rechte Mülleimer Symbol machen.
 
 ### **Übersichtskalender belegt und gelöscht R14**<br>
 Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.
@@ -259,12 +259,26 @@ Rechts davon befindet sich ein Kalender in Monatsansicht. Über den Button "Apri
 ### **Putzkalender Tag**<br>
 Auf dieser Seite erhält man für den ausgewählten Tag eine Übersicht welche Zimmer schon gereinigt wurden und welche noch nicht. Über das oben angezeigte Datum, lässt sich auch ein anderes auswählen, in dem der Benutzer des Systems auf die Pfeile neben den Angaben drückt und einen anderen Tag, Monat und Jahr auswählt. <br>
 Links auf der Tabelle wird einem die Raumnummer angezeigt. Nebendran der Raumtyp, die Putzart, den Verantwortlichen, den Status und die Uhrzeit. An den grau ausgefüllten Filtersymbolen lässt sich erkennen, dass in dieser Spalte bereits ein Filter gesetzt wurde. Der Status zeigt an, ob ein Zimmer schon gereinigt wurde oder noch nicht. Dieser ist abhängig davon, ob die Putzkraft über ihre App (unten beschrieben) schon eingecheckt hat, oder noch nicht. Offen bedeutet, dass die Putzkraft noch nicht anwesend war. Besetzt bedeutet, dass sie gerade das Zimmer reinigt. Die Uhrzeit rechts zeigt an, wann die Reinigungskraft eingecheckt beziehungsweise wieder ausgecheckt hat. Möchte der Administrator des Systems nach zusätzlichen Kriterien Filtern, so muss er auf das Filter Symbol drücken. Drückt er beispielsweise auf das Symbol neben dem Wort "Raumnummer" gelangt er auf die Seite "Putzkalender Tag Filter".
+Drückt man auf einen Raum, wird man auf die Seite "Putzkalender Details" navigiert.
 
 ### **Putzkalender Tag Filter**<br>
 Auf dieser Seite kann der Benutzer des Systems einen Filter hinzufügen. In diesem Fall kann er auf einen ausgewählten Raum filtern. Dies macht er durch ein Klick auf den jeweiligen Raum. In diesem Moment wird ein Haken neben dem ausgewählten Raum gesetzt und er wird automatisch auf die Seite "Putzkalender Tag Filter Raum 4" navigiert. Weiter hat der Benutzer die Möglichkeit über den Scroll Regler sich weitere Räume auszuwählen, die noch nicht auf dieser Auswahlseite zu sehen sind.
 
 ### **Putzkalender Tag Filter Raum 4**<br>
-Auf dieser Seite erhält man als Benutzer des Systems einen nach Raumnummer gefilterten Putzstatus. Über das Filtersymbol kann der Benutzer alle Filter wieder löschen. Hierfür muss er bestehende Filter wieder entfernen. `Dieser Prozess ist nicht Bestandteil des UI Mockups.`
+Auf dieser Seite erhält man als Benutzer des Systems einen nach Raumnummer gefilterten Putzstatus. Über das Filtersymbol kann der Benutzer alle Filter wieder löschen. Hierfür muss er bestehende Filter wieder entfernen. `Dieser Prozess ist nicht Bestandteil des UI Mockups.` Möchte der User sich die Details zum Reinigungsstaus des Zimmers anschauen, so kann er auf den gefilterten Raum drücken. So gelangt er auf die Seite "Putzkalender Details".
+
+
+### **Putzkalender Details**<br>
+Auf dieser Seite erhält der User alle Reinigungsinformationen zu dem ausgewählten Raum. Oben steht neben der Raumnummer der Verantwortliche, um welchen Zimmertyp es sich handelt und welche Reinigung anfällt. Über den Button zurück gelangt der User zurück auf die Seite von welcher er auf diese hier gestoßen ist. Beispielhaft landet er so auf die Seite "Putzkalender Tag Filter Raum 4".<br>
+Unten drunter befindet sich eine Beschreibung zu der anfallenden Reinigung. Unterhalb dessen sind alle To dos gelistet, die die Reinigungskraft bei anfallender Reinigung zu erledigen hat. Drückt der Administrator auf den Button "Speichern", gelangt er zurück auf die Seite von welcher er auf diese hier gestoßen ist. Beispielhaft landet er so auf die Seite "Putzkalender Tag Filter Raum 4".<br>
+Auch hat der Benutzer des Systems die Möglichkeit auf den Button "Erledigt" zu drücken, wenn die Reinigung abgeschlossen ist und die Putzkraft nicht mit ihrem Handy ausgecheckt hat, sodass es automatisch in dem System gespeichert wird, sondern an der Rezeption Bescheid gegeben hat. In diesem Fall wird man als Benutzer auf die Seite "Putzkalender Tag Filter Erledigt" weitergeleitet.
+
+### **Putzkalender Tag Filter Erledigt**<br>
+Diese Seite zeigt das gleiche an wie die Seite "Putzkalender Tag Filter Raum 4". Der Unterschied zu dieser ist allerdings, dass nun die Reinigung in dem Raum abgeschlossen ist und die Uhrzeit des Auscheckens der Putzkraft ist dem entsprechenden Feld vermerkt. Möchte der Benutzer des Systems sich Details zum erledigten Putzen des Raums ansehen, so kann er auf die entsprechende Raumnummer drücken und wird so auf die Seite "Putzkalender Details" navigiert. Möchte er zurück zur Startansicht des Putzkalenders, so kann er das mittels einem Klick auf "Putzkalender" auf der linken Navigationsleiste tun.
+
+
+
+
 
 
 
