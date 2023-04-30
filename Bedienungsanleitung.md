@@ -212,8 +212,14 @@ Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlege
 ### **Buchung anlegen vor Ort**<br>
 Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier als Zahlungsmethode "vor Ort"ausgewählt ist.
 
+### **Error Buchung anlegen**<br>
+Diese Seite zeigt ein Beispiel, was passiert wenn man eine ungültige Buchung auf Grund von zum Beispiel ungültigen Schriftzeichen anlegen möchte. Auf dieser Seite ist zu erkennen, dass die Handynummer zwei ungültige Zeichen enthält. Drückt der User auf Buchung anlegen, gelangt er auf die Seite "Errormeldung".
 
+### **Errormeldung**<br>
+Diese Seite zeigt einem eine Fehlermeldung an, wenn zuvor ungültige Daten bei der Buchung eingetragen wurden. Drückt man auf den Pfeil gelangt man auf die Seite "Error Buchung anlegen Fehler Anzeige".
 
+### **Error Buchung anlegen Fehler Anzeige**<br>
+Auf dieser Seite wird einem angezeigt, wo genau der Fehler gemacht wurde. Dies wird durch einen roten Unterstrich markiert. Sobald man diesen verbessert hat, kann man auf "Buchung anlegen" drücken, und die Buchung wird angelegt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Andernfalls kann man als Benutzer des Systems auf den Pfeil oben rechts in der Ecke drücken und gelangt zurück auf die Seite "Buchung anlegen Überweisung".
 
 ***
 ## Zukünftige Versionen
