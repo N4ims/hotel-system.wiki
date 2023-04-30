@@ -276,6 +276,11 @@ Auch hat der Benutzer des Systems die Möglichkeit auf den Button "Erledigt" zu 
 ### **Putzkalender Tag Filter Erledigt**<br>
 Diese Seite zeigt das gleiche an wie die Seite "Putzkalender Tag Filter Raum 4". Der Unterschied zu dieser ist allerdings, dass nun die Reinigung in dem Raum abgeschlossen ist und die Uhrzeit des Auscheckens der Putzkraft ist dem entsprechenden Feld vermerkt. Möchte der Benutzer des Systems sich Details zum erledigten Putzen des Raums ansehen, so kann er auf die entsprechende Raumnummer drücken und wird so auf die Seite "Putzkalender Details" navigiert. Möchte er zurück zur Startansicht des Putzkalenders, so kann er das mittels einem Klick auf "Putzkalender" auf der linken Navigationsleiste tun.
 
+### **Einstellungen**<br>
+Auf dieser Seite wird einem der angemeldete Benutzer des Systems angezeigt. Zu diesem werden alle systemrelevanten Daten hier abgebildet. Möchte dieser jene bearbeiten, kann er dies über ein Klick auf das Stift Symbol oben rechts in der Ecke tun. So gelangt er auf die Seite "Einstellungen bearbeiten". Auf der linken Navigationsleiste kann der Benutzer durch einen Klick auf das entsprechende Wort auf die jeweilige Seite wechseln.
+
+### **Einstellungen bearbeiten**<br>
+Auf dieser Seite kann der Benutzer des Systems seine Daten ändern indem er in das jeweilige Feld drückt und die Daten ändert beziehungsweise auf die Pfeile drückt und eine andere Rolle, Sprache beziehungsweise Zeitzone auswählt. Auswahlfelder stellen Dropdownmenüs dar. `Dieser Prozess ist nicht Bestandteil des UI Mockups`. Hat der Benutzer alle Felder, die er ändern möchte, aktualisiert, so kann er auf das Feld "Speichern" drücken und gelangt so zurück auf die Seite "Einstellungen". Hat er sich dazu entschieden doch nichts zu bearbeiten, wird er durch einen Klick auf "Zurück" auch zurück auf die Seite "Einstellung" navigiert.
 
 
 
