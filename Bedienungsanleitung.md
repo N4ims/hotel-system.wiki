@@ -221,6 +221,11 @@ Diese Seite zeigt einem eine Fehlermeldung an, wenn zuvor ungültige Daten bei d
 ### **Error Buchung anlegen Fehler Anzeige**<br>
 Auf dieser Seite wird einem angezeigt, wo genau der Fehler gemacht wurde. Dies wird durch einen roten Unterstrich markiert. Sobald man diesen verbessert hat, kann man auf "Buchung anlegen" drücken, und die Buchung wird angelegt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Andernfalls kann man als Benutzer des Systems auf den Pfeil oben rechts in der Ecke drücken und gelangt zurück auf die Seite "Buchung anlegen Überweisung".
 
+### **Räume**<br>
+Diese Seite bietet eine Übersicht über die verfügbaren Räume in dem Hotel. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts sind alle Zimmer aufgelistet mit grundlegenden Eigenschaften, die das Hotel anbietet dargestellt. Die Funktionen, welche dem Benutzer des Systems zur Verfügung stehen sind, dass er auf das Stiftsymbol neben dem Raumnamen drücken kann. So wird er auf die Seite "Einzelzimmer Beschreibung" navigiert.
+
+
+
 ***
 ## Zukünftige Versionen
 In zukünftigen Versionen werden Bezahlmethoden in das System integriert werden. Weiter werden variable Preise für die jeweiligen Zimmer je nach Saison eingeführt werden, so dass beispielsweise in Wintermonaten der Zimmerpreis geringer ist als im Sommer. Aber auch, dass für die Gäste je nach Alter in einem Zimmer ein unterschiedlicher Preis anfällt.
