@@ -160,7 +160,7 @@ Auf diesem befinden sich rechts neben der Adresse verschiedene Buttons. Über al
 Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des Hotels "Auf dem Weinberg" beschrieben. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
 
 ### **Login**<br>
-Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzername für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen".
+Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen".
 
 ### **Passwort vergessen**<br>
 Auf diese Seite stößt der Benutzer des Systems, wenn er auf der Seite "Login" auf den Schriftzug "Passwort vergessen" gedrückt hat. <br>
@@ -282,9 +282,42 @@ Auf dieser Seite wird einem der angemeldete Benutzer des Systems angezeigt. Zu d
 ### **Einstellungen bearbeiten**<br>
 Auf dieser Seite kann der Benutzer des Systems seine Daten ändern indem er in das jeweilige Feld drückt und die Daten ändert beziehungsweise auf die Pfeile drückt und eine andere Rolle, Sprache beziehungsweise Zeitzone auswählt. Auswahlfelder stellen Dropdownmenüs dar. `Dieser Prozess ist nicht Bestandteil des UI Mockups`. Hat der Benutzer alle Felder, die er ändern möchte, aktualisiert, so kann er auf das Feld "Speichern" drücken und gelangt so zurück auf die Seite "Einstellungen". Hat er sich dazu entschieden doch nichts zu bearbeiten, wird er durch einen Klick auf "Zurück" auch zurück auf die Seite "Einstellung" navigiert.
 
+### **Mitarbeiter**<br>
+Auf dieser Seite werden alle Mitarbeiter des Hotels angezeigt. Über ein Klick auf das jeweilige Wort auf der linken Navigationsleiste wird man auf die passende Seite navigiert.<br>
+Rechts davon sind die Mitarbeiter geordnet nach ihrer Personalnummer gelistet. Über eine Eingabe in das Feld "Suche nach Personalnummer" lässt sich eine Person über ihre Personalnummer suchen. Ist die Personalnummer ungültig, erscheint eine Fehlermeldung und der Benutzer wird erneut aufgefordert nach einer Personalnummer zu suchen.`Dieser Prozess ist nicht Bestandteil des UI Mockups.` Oben rechts in der Ecke kann man einen neuen Mitarbeiter hinzufügen, in dem man auf den Button "Hinzufügen" drückt. Über die Filtersymbole lässt es sich nach bestimmten Eigenschaften filtern. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``Wählt der Benutzer des Systems einen Mitarbeiter aus, so wird er auf die Seite "Mitarbeiter Details aktiv" geleitet.
 
+### **Mitarbeiter Details aktiv**<br>
+Auf dieser Seite sind detaillierte Informationen zu dem ausgewählten Mitarbeiter zu finden. Dies lassen sich über den Pfeil oben rechts bearbeiten. `Diese damit verbundenen Schritte sind nicht Bestandteil des UI Mockups`. Drückt der Benutzer auf jenen Pfeil, so wird er auf eine Seite geleitet, auf welcher sich alle Daten ändern lassen. Über den Button "Speichern" wird er zurück auf diese Seite "Mitarbeiter" geleitet. Ebenfalls, wenn er auf den Button "Zurück" drückt, gelangt er auf die Seite "Mitarbeiter". Möchte der Benutzer den Mitarbeiter als passiven Benutzer des Systems festlegen, so kann er das über den grünen Schieberegler neben dem Wort "active user" tun. In diesem Moment wird er auf die Seite "Mitarbeiter Details Inaktiv" geleitet.
 
+### **Mitarbeiter Details Inaktiv**<br>
+Diese Seite beinhaltet die gleichen Funktionen wie die Seite "Mitarbeiter Details aktiv". Der Unterschied zu dieser ist, dass nun der ausgewählte Mitarbeiter als inaktiver Benutzer angezeigt wird. Was sich an dem grauen Schieberegler erkennen lässt. Drückt man nun auf "Speichern", gelangt der Benutzer auf die Seite "Mitarbeiter inaktiv".
 
+### **Mitarbeiter Inaktiv**<br>
+Diese Seite beinhaltet die gleichen Funktionen wie die Seite "Mitarbeiter". Der einzige Unterschied ist, dass nun der so eben als inaktiv bestimmte Mitarbeiter ausgegraut ist.
+
+***
+## UI für das Hotel -- App für die Putzkraft
+Im folgenden werden die Funktionen der App beschrieben, die der Putzkraft zur Verfügung steht, wenn sie einen Raum reinigt.
+
+### **App Login**<br>
+Diese Seite ist die Startseite für die Putzkraft, auf welcher sie sich vor jeder Putzschicht anmelden muss.
+In das obere Feld muss die Putzkraft seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Scan in". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen App".
+
+### **Passwort vergessen App**<br>
+Auf diese Seite stößt die Putzkraft, wenn sie auf der Seite "App Login" auf den Schriftzug "Passwort vergessen" gedrückt hat. <br>
+Auf dieser Seite hat sie dann zwei Felder auszufüllen. Zum einen den Mädchennamen ihrer Mutter und zum anderen ihre Emailadresse. Wenn sie beide Felder ausgefüllt hat, kann sie auf den Button "Zurücksetzen" drücken. In diesem Moment bekommt sie auf ihre angegebene Emailadresse einen Link, über welchen sie ihr Passwort zurücksetzen kann. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Wenn man auf den Button "Zurücksetzen" drückt, gelangt man ebenfalls auf die Seite "App Login" zurück. Unten links auf der Seite befindet sich ein Pfeilsymbol. Wenn man dieses drückt, wird man ebenfalls zurück auf die Seite "App Login" navigiert.
+
+### **Scan In**<br>
+Dieser Screen erscheint sobald die Putzkraft sich erfolgreich angemeldet hat. Diese Ansicht zeigt die Perspektive, wenn die Putzkraft ihr Handy an den QR Code neben dem entsprechenden Zimmer hält. Dies bedeutet, dass die Kamera von ihrem Handy automatisch angeht und sie ihr Handy nur noch an den QR Code halten muss. Sobald dieser gescannt wurde, gelangt sie auf die Seite "Übersicht In". Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+
+### **Übersicht In**<br>
+Auf dieser Übersicht sieht die Putzkraft, dass sie in dem Raum eingecheckt hat. Das Datum und die Uhrzeit des Eincheckens werden auf dieser Seite angezeigt. Ebenfalls sieht die Putzkraft in welchem Raum sie sich befindet. Drückt sie auf den Button "Check out" wir sie auf die Seite "Scan Out" geleitet. Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+
+### **Scan Out**<br>
+Dieser Screen erscheint sobald die Putzkraft aus dem Zimmer auschecken möchte. Diese Ansicht zeigt die Perspektive, wenn die Putzkraft ihr Handy an den QR Code neben dem entsprechenden Zimmer hält. Dies bedeutet, dass die Kamera von ihrem Handy automatisch angeht und sie ihr Handy nur noch an den QR Code halten muss. Sobald dieser gescannt wurde, gelangt sie auf die Seite "Übersicht Out". Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+
+### **Übersicht Out**<br>
+Auf dieser Übersicht sieht die Putzkraft, dass sie erfolgreich aus dem Raum ausgecheckt hat. Das Datum und die Uhrzeit des Auschecken werden auf dieser Seite angezeigt. Ebenfalls sieht die Putzkraft in welchem Raum sie gereinigt hat. Drückt sie auf den Button "Check in" wir sie auf die Seite "Scan In" geleitet. Dies kann sie tun, sobald sie in einen neuen Raum einchecken möchte, um diesen zu reinigen. Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
 
 
 
