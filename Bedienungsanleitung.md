@@ -207,6 +207,13 @@ Dies beschreibt unsere Schnittstelle zu der Gruppe Merlot, die eine Software fü
 Sind alle Daten vollständig, so muss der Admin zum Schluss noch auf den Button Buchung anlegen drücken. In diesem Moment wird die Buchung in das System hinzugefügt.
 
 ### **Buchung anlegen Überweisung**<br>
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier eine Überweisung als Zahlungsmethode ausgewählt ist. Diese beinhaltet den Zahlungsempfänger, dessen IBAN und einen Verwendungszweck, der noch ausgefüllt werden muss.
+
+### **Buchung anlegen vor Ort**<br>
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier als Zahlungsmethode "vor Ort"ausgewählt ist.
+
+
+
 
 ***
 ## Zukünftige Versionen
