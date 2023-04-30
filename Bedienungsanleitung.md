@@ -252,6 +252,22 @@ Auf dieser Seite sind alle Details zu dem ausgewählten Gast gespeichert. Diese 
 ### **Buchungsverlauf**<br>
 Diese Seite zeigt eine Übersicht über eine schon von dem zuvor ausgewählten Kunden erstellte Buchung. Alle Informationen zu dieser Buchung sind hier abgebildet. Über den Button unten rechts in der Ecke "Zurück", gelangt man auf die Seite "Gäste Details".
 
+### **Putzkalender**<br>
+Auf dieser Seite ist der Putzkalender für das Hotel zu finden. Über ein Klick auf das jeweilige Wort auf der linken Navigationsleiste wird man auf die passende Seite navigiert.<br>
+Rechts davon befindet sich ein Kalender in Monatsansicht. Über den Button "April" beziehungsweise "2023" lässt sich durch ein Klick kauf das jeweilige Feld ein neuer Monat beziehungsweise Jahr auswählen. Hierfür erscheint ein Dropdownmenu, bei welchem man auf einen Monat beziehungsweise ein Jahr filtern kann. `Dieser Prozess ist nicht Bestandteil des UI Mockups.` Rechts davon lässt sich auf Wochenansicht und Tagesansicht wechseln, indem man auf das entsprechende Wort drauf drückt. ``Dieser Prozess beziehungsweise die anderen beiden Darstellungen sind nicht im UI Mockup dargestellt.``Oben rechts in der Ecke gibt es einen Button "Hinzufügen" und die Möglichkeit nach einer BuchungsID zu suchen. Wenn man auf ein Datum drauf drückt gelangt man auf die Seite "Putzkalender Tag".
+
+### **Putzkalender Tag**<br>
+Auf dieser Seite erhält man für den ausgewählten Tag eine Übersicht welche Zimmer schon gereinigt wurden und welche noch nicht. Über das oben angezeigte Datum, lässt sich auch ein anderes auswählen, in dem der Benutzer des Systems auf die Pfeile neben den Angaben drückt und einen anderen Tag, Monat und Jahr auswählt. <br>
+Links auf der Tabelle wird einem die Raumnummer angezeigt. Nebendran der Raumtyp, die Putzart, den Verantwortlichen, den Status und die Uhrzeit. An den grau ausgefüllten Filtersymbolen lässt sich erkennen, dass in dieser Spalte bereits ein Filter gesetzt wurde. Der Status zeigt an, ob ein Zimmer schon gereinigt wurde oder noch nicht. Dieser ist abhängig davon, ob die Putzkraft über ihre App (unten beschrieben) schon eingecheckt hat, oder noch nicht. Offen bedeutet, dass die Putzkraft noch nicht anwesend war. Besetzt bedeutet, dass sie gerade das Zimmer reinigt. Die Uhrzeit rechts zeigt an, wann die Reinigungskraft eingecheckt beziehungsweise wieder ausgecheckt hat. Möchte der Administrator des Systems nach zusätzlichen Kriterien Filtern, so muss er auf das Filter Symbol drücken. Drückt er beispielsweise auf das Symbol neben dem Wort "Raumnummer" gelangt er auf die Seite "Putzkalender Tag Filter".
+
+### **Putzkalender Tag Filter**<br>
+Auf dieser Seite kann der Benutzer des Systems einen Filter hinzufügen. In diesem Fall kann er auf einen ausgewählten Raum filtern. Dies macht er durch ein Klick auf den jeweiligen Raum. In diesem Moment wird ein Haken neben dem ausgewählten Raum gesetzt und er wird automatisch auf die Seite "Putzkalender Tag Filter Raum 4" navigiert. Weiter hat der Benutzer die Möglichkeit über den Scroll Regler sich weitere Räume auszuwählen, die noch nicht auf dieser Auswahlseite zu sehen sind.
+
+### **Putzkalender Tag Filter Raum 4**<br>
+Auf dieser Seite erhält man als Benutzer des Systems einen nach Raumnummer gefilterten Putzstatus. Über das Filtersymbol kann der Benutzer alle Filter wieder löschen. Hierfür muss er bestehende Filter wieder entfernen. `Dieser Prozess ist nicht Bestandteil des UI Mockups.`
+
+
+
 
 
 ***
