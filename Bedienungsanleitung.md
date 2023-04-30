@@ -206,7 +206,7 @@ Auf dieser Seite hat der Admin des Systems die Möglichkeit eine Buchung anzuleg
 Dies beschreibt unsere Schnittstelle zu der Gruppe Merlot, die eine Software für ein Weingut entwickeln. Wenn man auf das Feld "Paket" drückt, dann erscheint ein Feld mit einer Auswahlseite, welchen Wein man bestellen möchte. ``Dies ist nicht Bestandteil des Mockups.`` ``Sobald der Admin die Buchung abgeschlossen hat, wird automatisch eine Mail an das Weingut geschickt, bei welchem das Hotel den entsprechenden Wein bestellt. Diese Mail beinhaltet den Wein der angefordert wurde, und den Zeitpunkt zu welchem der Wein benötigt wird, sprich das Anreisedatum des Gastes. Sobald das Weingut eine Nachricht vom Hotel mit dem georderten Wein erhalten hat, verschickt es den bestellten Wein zwei Tage vorm benötigten Zeitpunkt zum Hotel.``<br> Im unteren Bereich muss der Admin den Vor- sowie Nachnamen des Gastes eintragen, sein Geburtsdatum, seine Handynummer, Emailadresse, und den Wohnort. Auf der rechten Seite kann er die passende Bezahlmethode für den Gast auswählen. Möchte er mit Paypal zahlen, sind bereits die Daten des Hotels angegeben, an wen der Gast das Geld schicken kann. Er könnte aber auch den QR Code scannen und erhält somit auch direkt gleich alle nötigen Informationen für die Zahlung. Eine andere Zahlungsmethode kann der Admin auwählen, indem er auf "Überweisung" beziehungsweise "Vor Ort" drückt. Über den Button "Als Zahlungsart festlegen" bestätigt der Benutzer das Systems, dass das die gewählte Zahlmethode vom Kunden ist.<br> 
 Sind alle Daten vollständig, so muss der Admin zum Schluss noch auf den Button Buchung anlegen drücken. In diesem Moment wird die Buchung in das System hinzugefügt.
 
-
+### **Buchung anlegen Überweisung**<br>
 
 ***
 ## Zukünftige Versionen
