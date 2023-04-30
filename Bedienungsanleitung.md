@@ -222,7 +222,28 @@ Diese Seite zeigt einem eine Fehlermeldung an, wenn zuvor ungültige Daten bei d
 Auf dieser Seite wird einem angezeigt, wo genau der Fehler gemacht wurde. Dies wird durch einen roten Unterstrich markiert. Sobald man diesen verbessert hat, kann man auf "Buchung anlegen" drücken, und die Buchung wird angelegt. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Andernfalls kann man als Benutzer des Systems auf den Pfeil oben rechts in der Ecke drücken und gelangt zurück auf die Seite "Buchung anlegen Überweisung".
 
 ### **Räume**<br>
-Diese Seite bietet eine Übersicht über die verfügbaren Räume in dem Hotel. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts sind alle Zimmer aufgelistet mit grundlegenden Eigenschaften, die das Hotel anbietet dargestellt. Die Funktionen, welche dem Benutzer des Systems zur Verfügung stehen sind, dass er auf das Stiftsymbol neben dem Raumnamen drücken kann. So wird er auf die Seite "Einzelzimmer Beschreibung" navigiert.
+Diese Seite bietet eine Übersicht über die verfügbaren Räume in dem Hotel. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts sind alle Zimmer aufgelistet mit grundlegenden Eigenschaften, die das Hotel anbietet dargestellt. Die Funktionen, welche dem Benutzer des Systems zur Verfügung stehen sind, dass er auf das Stiftsymbol neben dem jeweiligen Raumnamen drücken kann. So wird er auf die Seite "Einzelzimmer Beschreibung" navigiert.
+
+### **Einzelzimmer Beschreibung**<br>
+Diese Seite beinhaltet alle Informationen zu dem ausgewählten Zimmer. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts ist ein Überblick zu dem jeweiligen Zimmer. Nebenan ist ein Pfeilsymbol über welches sich die Bilder bearbeiten lassen. ``Dies ist nicht Bestandteil des UI Mockups.`` Im unteren Teil ist eine Beschreibung zu dem Zimmer, welche man ebenfalls bearbeiten kann. Über ein Klick auf den Button "speichern" gelangt man zurück auf die Seite "Einzelzimmer Beschreibung". Drückt man auf das Wort "Preise" wird man auf die Seite "Einzelzimmer Preise" navigiert. Drückt man auf das Plussymbol nebenan, kann man eine weitere Kategorie hinzufügen, zu welcher das Zimmer Informationen bereithält. Wenn man auf den Stift neben der Beschreibung drückt, kann man diese bearbeiten.
+
+### **Einzelzimmer Preise**<br>
+Diese Seite beinhaltet alle Preisinformationen zu dem ausgewählten Zimmer. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts ist ein Überblick zu dem jeweiligen Zimmer. Nebenan ist ein Pfeilsymbol über welches sich die Bilder bearbeiten lassen. ``Dies ist nicht Bestandteil des UI Mockups.`` Im unteren Teil sind die Preise zu dem Zimmer gelistet, welche man ebenfalls bearbeiten kann. Über ein Klick auf den Button "speichern" gelangt man zurück auf die Seite "Einzelzimmer Beschreibung". Drückt man auf das Wort "Beschreibung" wird man auf die Seite "Einzelzimmer Beschreibung" navigiert. Wenn man auf den Stift neben der Preisübersicht drückt, kann man diese bearbeiten.
+
+### **Räume Dashboard Besetzt**<br>
+Diese Seite bietet eine Gesamtübersicht gefiltert nach Besetzten und unbesetzten Zimmern. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. <br>
+Rechts auf dem Dashboard lässt sich in dem obersten Feld ein Datum auswählen, für welches man eine Übersicht haben möchte. Drückt man auf den Pfeil neben dem ausgewählten Datum, wird ein Kalender ausgeklappt und man kann das Datum ändern. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Rechts nebenan ist die Vorauswahl auf besetzte Zimmer getroffen. Drückt man hier auf den Pfeil, wird man auf die Seite "Räume Dashboard Anzahl Filter" navigiert.<br>
+Unten drunter befindet sich eine Übersicht über die besetzten und freien Zimmer in dem Hotel. Rechts unten sind alle Zimmer, gefiltert auf besetzt und frei, in Form eines Kreisdiagramms zusammengefasst.
+
+
+### **Räume Dashboard Besetzt Filter**<br>
+Auf dieser Seite kann man neben dem Navigieren auf andere Seiten über die Navigationsleiste lediglich den Status auf eine Übersicht für geputzte Zimmer sich anzeigen lassen. Hierfür drückt man auf das Kästchen neben dem Wort "Geputzt" neben der Dropdownauswahl. Somit wird ein Haken gesetzt (bereits im UI Mockup geschehen) und man wird auf die Seite "Räume Dashboard Putzen" navigiert.
+
+### **Räume Dashboard Putzen**<br>
+Diese Seite bietet eine Gesamtübersicht gefiltert nach ungeputzten und schon gereinigten Zimmern. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. <br>
+Rechts auf dem Dashboard lässt sich in dem obersten Feld ein Datum auswählen, für welches man eine Übersicht haben möchte. Drückt man auf den Pfeil neben dem ausgewählten Datum, wird ein Kalender ausgeklappt und man kann das Datum ändern. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.`` Rechts nebenan ist die Auswahl auf gereinigte Zimmer getroffen. Drückt man hier auf den Pfeil, kann man über ein Dropdownmenu sich für eine Übersicht für besetzte und unbesetzte Zimmer anzeigen lassen. ``Dieser Prozess ist nicht Bestandteil des UI Mockups.``<br>
+Unten drunter befindet sich eine Übersicht über die schon gereinigten und noch nicht geputzten Zimmer in dem Hotel. Rechts unten sind alle Zimmer, gefiltert auf geputzt und und ungeputzt, in Form eines Kreisdiagramms zusammengefasst.
+
 
 
 
