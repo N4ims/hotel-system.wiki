@@ -62,7 +62,12 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 * wenn es das Endreisedatum ist, dann kommt es zu einer Endreinigung
 * wenn es nicht dem Endreisedatum entspricht, dann wird eine Tagesreinigung gemacht
 
-... bestätigen, dass sie ein Zimmer gereinigt haben 
+... bestätigen, dass sie ein Zimmer gereinigt haben
+
+***
+
+## Schnittstelle
+Unsere Hotelsoftware verfügt über eine Schnittstelle zu dem Weingut von Herr und Frau Merlot. Dies bedeutet, dass wir bei entsprechendem Wunsch der Gäste Ihnen ein Weinpaket zur Verfügung stellen. Wenn man auf das Feld "Paket" drückt, dann erscheint ein Feld mit einer Auswahlseite welchen Wein man bestellen möchte. ``Dies ist nicht Bestandteil des Mockups.`` ``Sobald der Kunde seine Buchung abgeschlossen hat, wird nachdem die Buchung in dem Hotel eingegangen ist, automatisch eine Mail an das Weingut geschickt, bei welchem das Hotel den entsprechenden Wein bestellt. Diese Mail beinhaltet den Wein der angefordert wurde, und den Zeitpunkt zu welchem der Wein benötigt wird, sprich das Anreisedatum des Gastes. Sobald das Weingut eine Nachricht vom Hotel mit dem georderten Wein erhalten hat, verschickt es den bestellten Wein zwei Tage vorm benötigten Zeitpunkt zum Hotel.``<br> 
 
 ***
 ## UI für den Kunden
