@@ -1,20 +1,4 @@
 Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
-
-## TODO bis Freitag:
-
-* Gestaltung des Bedienungsanleitungsdokuments, Draft 
-
-* Vorwort Draft. Wofür ist das Programm, für welchen Anwender, was ist das Hotel (wie groß usw.) und warum brauchen wir dieses Programm (kurz)
-* Warum wir das Programm brauchen und was es für Mehrwert bietet
-
-* Beschreibung vom Umfang des Programms
-* Was in zukünftigen Versionen dazukommen kann/dazukommt
-
-* Use Cases auflisten und kurz beschreiben (für später, wenn UI und Programm fertig: Bedienungsanleitung mit Screenshots)
-
-
-***
-
 ## Vorwort
 
 Diese Software ermöglicht Hotelangestellten wie Rezeptionisten und Adminkräften eine übersichtliche Verwaltung von ihren Hotelzimmern, Buchungen und Reinigungsstaus. 
