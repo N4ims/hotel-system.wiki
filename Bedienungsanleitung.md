@@ -67,7 +67,9 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 ***
 
 ## Schnittstelle
-Unsere Hotelsoftware verfügt über eine Schnittstelle zu dem Weingut von Herr und Frau Merlot. Dies bedeutet, dass wir bei entsprechendem Wunsch der Gäste Ihnen ein Weinpaket zur Verfügung stellen. Wenn man auf das Feld "Paket" drückt, dann erscheint ein Feld mit einer Auswahlseite welchen Wein man bestellen möchte. ``Dies ist nicht Bestandteil des Mockups.`` ``Sobald der Kunde seine Buchung abgeschlossen hat, wird nachdem die Buchung in dem Hotel eingegangen ist, automatisch eine Mail an das Weingut geschickt, bei welchem das Hotel den entsprechenden Wein bestellt. Diese Mail beinhaltet den Wein der angefordert wurde, und den Zeitpunkt zu welchem der Wein benötigt wird, sprich das Anreisedatum des Gastes. Sobald das Weingut eine Nachricht vom Hotel mit dem georderten Wein erhalten hat, verschickt es den bestellten Wein zwei Tage vorm benötigten Zeitpunkt zum Hotel.``<br> 
+Unsere Hotelsoftware verfügt über eine Schnittstelle zu dem Weingut von Herr und Frau Merlot. Dies bedeutet, dass wir bei entsprechendem Wunsch der Gäste Ihnen ein Weinpaket zur Verfügung stellen. <br>
+Im Detail funktioniert dies folgendermaßen:
+Sobald man eine neue Buchung anlegen möchte, wird man neben den Kontaktdaten des Kunden dazu aufgefordert in ein Notizfeld einzugeben, ob und welches Weinpaket der Kunde gerne haben möchte. Das Hotel stellt hierbei verschiedene Weinpakete zur Verfügung zwischen denen der Kunde sich entscheiden kann. Sobald die Buchung abgeschlossen ist, wird automatisch an das Weingut eine Mail versendet. Diese enthält den Wein, welchen sich der Kunde ausgesucht hat sowie den Zeitpunkt zu welchem der Wein benötigt wird, sprich dem Anreisedatum des Kunden. Sobald die Mail bei dem Weingut eingegangen ist, verschickt es den bestellten Wein zwei Tage vor dem benötigten Zeitpunkt.
 
 ***
 ## UI für den Kunden
