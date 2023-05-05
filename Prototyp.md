@@ -4,29 +4,30 @@
 ## Datenbank einrichten
 
 ### Datenbanksystem installieren
-* Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
-* Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package und nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen).
-* Starten Sie die Installation
-* Drücken Sie weiter und stimmen Sie den Lizenzvereinbarungen zu
-* Drücken Sie bei Sicht 'benutzerdefinierte Einstellung' einfach weiter
+1. Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
+2. Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package und nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen).
+3. Starten Sie die Installation
+4. Drücken Sie weiter und stimmen Sie den Lizenzvereinbarungen zu
+5. Drücken Sie bei Sicht 'benutzerdefinierte Einstellung' einfach weiter
 ' Wählen Sie ein Passwort für den Datenbankserver aus und setzen Sie einen Haken bei: "UTF8 als Standard Zeichensatz verwenden"
-* Überprüfen Sie, dass der TCP Port auf 3306 gesetzt ist und drücken Sie weiter
-* Drücken Sie auf "Installieren"
-* Drücken Sie auf "Beenden"
-* Der Datenbankserver sollte nun auf ihrem Gerät installiert sein
+5. Überprüfen Sie, dass der TCP Port auf 3306 gesetzt ist und drücken Sie weiter
+6. Drücken Sie auf "Installieren"
+7. Drücken Sie auf "Beenden"
+8. Der Datenbankserver sollte nun auf ihrem Gerät installiert sein
 
 > Sie können sich nun mit dem Programm "HeidiSQL" mit dem Datenbankserver verbinden und diesen verwalten
 
 
 
 ### Datenbankserver aufsetzen
-Öffnen Sie HeidiSQL
+1. Öffnen Sie HeidiSQL, sie sollten dies mithilfe der Windows Suchleiste nach Installation des Datenbankservers finden können
+*
 
 ### Datenbank einrichten
-* Öffnen Sie HeidiSQL und loggen Sie sich beim Datenbankserver ein.
-* Drücken Sie mit Rechtsklick auf den Datenbankserver und klicken Sie 'Datenbank erstellen'
-* Nennen Sie die Datenbank 'hotel-system' und klicken sie auf erstellen.
-* Drücken Sie mit Doppelklick auf die neu erstellte Datenbank. Eine Ansicht zum Ausführen von SQL Code sollte sich nun öffnen.
+1. Öffnen Sie HeidiSQL und loggen Sie sich beim Datenbankserver ein.
+2. Drücken Sie mit Rechtsklick auf den Datenbankserver und klicken Sie 'Datenbank erstellen'
+3. Nennen Sie die Datenbank 'hotel-system' und klicken sie auf erstellen.
+4. Drücken Sie mit Doppelklick auf die neu erstellte Datenbank. Eine Ansicht zum Ausführen von SQL Code sollte sich nun öffnen.
 
 
 
