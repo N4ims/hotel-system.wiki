@@ -150,6 +150,14 @@ Auf diesem befinden sich rechts neben der Adresse verschiedene Buttons. Über al
 ## UI für das Hotel
 Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des Hotels "Auf dem Weinberg" beschrieben. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
 
+
+### **Login Falsch**<br>
+Diese Seite zeigt symbolisch was passiert wenn man sich mit seinem falschen Benutzernamen beziehungsweise Passwort anmelden möchte. Drückt man auf den Button "Login" gelangt man auf die Seite "Login Falsch Warnung".
+
+### **Login Falsch Warnung**<br>
+Diese Seite zeigt einem, dass man bei falscher Eingabe des Benutzernamens beziehungsweise Passworts einen neuen Versuch starten muss, um sich anzumelden.
+Über einen Klick auf "Versuchen Sie es erneut" wird man zurück auf die Seite "Login" navigiert. Über einen Klick auf "Passwort vergessen" gelangt man auf die Seite "Passwort vergessen".
+
 ### **Login**<br>
 Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen".
 
