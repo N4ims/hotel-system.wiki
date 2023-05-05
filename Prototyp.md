@@ -35,9 +35,12 @@ Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und w
 # Beschreibung
 Dieser Prototyp gibt den Benutzern des Systems die Möglichkeit eine neue Buchung anzulegen. Die Benutzer können in diesem Fall Admins sowie Rezeptionisten sein. Dies lässt daran erkennen, dass an der linken Navigationsleiste der Punkt "Mitarbeiter" fehlt, siehe Bedienungsanleitung. 
 
-# Scope
-# Mocking
-Auf der ersten Seite dieses Mockups wird dem Benutzer eine Übersicht über alle freien Zimmer zum ausgewählten Zeitpunkt angezeigt. In der oberen Leiste lässt es sich nach verschiedenen Daten filtern. So hat der Benutzer die Möglichkeit in dem ersten Auswahlfeld die Zimmerart auszuwählen, für welche er eine Buchung vornehmen möchte. Nebenan wählt er ein Check-in sowie ein Check-out Datum aus, sprich den Zeitraum zu welchem der Gast in dem Hotel übernachten möchte. Rechts davon kann der Benutzer nach freien beziehungsweise belegten Zimmern filtern. Die ausgewählten Daten werden in der sich untendrunter befindlichen graphischen Übersicht zusammengefasst. Beispielhaft wurde hier der Zeitraum vom 18.04.2023 bis zum 20.04.2023 ausgewählt, in welchem alle freien Zimmer angezeigt werden. Dies lässt sich an den dunkelblau markierten Daten erkennen.<br>
+# Scope & Mocking
+
+# Bedienung
+Auf der ersten Seite dieses Mockups wird dem Benutzer eine Übersicht über alle freien Zimmer zum ausgewählten Zeitpunkt angezeigt. In der oberen Leiste lässt es sich nach verschiedenen Daten filtern. So hat der Benutzer die Möglichkeit in dem ersten Auswahlfeld die Zimmerart auszuwählen, für welche er eine Buchung vornehmen möchte. Nebenan wählt er ein Check-in sowie ein Check-out Datum aus, sprich den Zeitraum zu welchem der Gast in dem Hotel übernachten möchte. Rechts davon kann der Benutzer nach freien beziehungsweise belegten Zimmern filtern. Die ausgewählten Daten werden in dem sich untendrunter befindlichen graphischen Übersichtkalender zusammengefasst. Beispielhaft wurde hier der Zeitraum vom 18.04.2023 bis zum 20.04.2023 ausgewählt, in welchem alle freien Zimmer angezeigt werden. Dies lässt sich an den dunkelblau markierten Daten erkennen.
+Diese Auswahlfelder sind nur beispielhaft dargestellt und haben im Prototypen keine Funktion. Genauso ist der Übersichtskalender gemockt und nur ein Bild, da dieser nicht relevant für den Use-Case 'Buchung anlegen' ist und der Aufwand für dessen Implementierung den Nutzen zur Darstellung des Use-Cases bei weitem übersteigt.
+<br>
 Möchte der Benutzer eine neue Buchung hinzufügen, so muss er auf den Button "Buchung anlegen" in der rechten oberen Ecke drücken.
 Dies bringt ihn auf die Seite, auf welcher er die Möglichkeit hat eine neue Buchung anzulegen.<br>
 In der oberen Leiste kann der Benutzer die Sprache von deutsch auf englisch wechseln, indem er auf den dafür passenden Button drückt. Anschließend wird ihm der Screen in der ausgewählten Sprache angezeigt.<br>
