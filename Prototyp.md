@@ -5,8 +5,18 @@
 
 ### Datenbanksystem installieren
 * Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
-
 * Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package und nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen).
+* Starten Sie die Installation
+* Drücken Sie weiter und stimmen Sie den Lizenzvereinbarungen zu
+* Drücken Sie bei Sicht 'benutzerdefinierte Einstellung' einfach weiter
+' Wählen Sie ein Passwort für den Datenbankserver aus und setzen Sie einen Haken bei: "UTF8 als Standard Zeichensatz verwenden"
+* Überprüfen Sie, dass der TCP Port auf 3306 gesetzt ist und drücken Sie weiter
+* Drücken Sie auf "Installieren"
+* Drücken Sie auf "Beenden"
+* Der Datenbankserver sollte nun auf ihrem Gerät installiert sein
+
+> Sie können sich nun mit dem Programm "HeidiSQL" mit dem Datenbankserver verbinden und diesen verwalten
+
 
 
 ### Datenbankserver aufsetzen
