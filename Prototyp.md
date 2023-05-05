@@ -1,7 +1,7 @@
 # Setup
 
 
-## Datenbank
+## Datenbank einrichten
 
 ### Datenbanksystem installieren
 Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
@@ -20,7 +20,7 @@ Drücken Sie mit Doppelklick auf die neu erstellte Datenbank. Eine Ansicht zum A
 
 
 
-## Prototyp
+## Prototyp einrichten
 ### Repository laden
 Öffnen Sie sich die IDE (Integrated Development Environment).
 Dazu empfehlen wir [IntelliJ](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC)
@@ -29,13 +29,30 @@ Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Q
 `https://github.com/N4ims/hotel-system.git`
 Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus.
 
-
 ### Maven Plugin ausführen
 
-# Beschreibung
+
+***
+
+
+## Beschreibung
 Dieser Prototyp gibt den Benutzern des Systems die Möglichkeit eine neue Buchung anzulegen. Die Benutzer können in diesem Fall Admins sowie Rezeptionisten sein. Dies lässt daran erkennen, dass an der linken Navigationsleiste der Punkt "Mitarbeiter" fehlt, siehe Bedienungsanleitung. 
 
+
+***
+
 # Scope & Mocking
+Im Prototypen wird der Prozess des Buchung anlegens ermöglicht. 
+Nicht alle Funktionen des späteren Produktes wurden hier implementiert, besonders die Anfangs Sicht mit dem Übersichtskalender wurde gemockt, nur der Button "Buchung anlegen" löst eine Aktion aus. Die anderen Auswahlelemente sind nicht gefüllt, der Übersichtskalender ein statisches Bild und mit der Navigationsleiste kann man nur von der Sicht "Buchung anlegen" mit Klicken auf "Übersicht" zurück navigieren. Mit einem Hinzufügen eines Navigationsbefehls kann man aber leicht weitere Navigationen hinzuschalten. 
+
+Im Prototypen wurde die UI leicht verändert, besonders in der tatsächlichen 'Buchung anlegen' Sicht. Dort sind die Eingabefelder im Vergleich zum UI Mockup unterschiedlich positioniert. Hier wurden die Felder mit Informationen zur Bezahlung weggelassen, weil diese Schnittstelle zum Bezahlungssystem erst in einer späteren Version verfügbar sein soll. Somit fehlt eine Komponente des Views und die anderen Komponenten wurden umgeordnet, um die Übersichtlichkeit weiterhin zu bewahren. Auch ist der Kalender zum Auswählen eines Zeitraumes ein undynamisches Bild anstatt eines verwendbaren Elementes.
+
+Diese Sicht ist funktionsfähig, ihre Auswahlelemente werden mit tatsächlichen Datenbankabfragen dynamisch befüllt, Auswahlen überprüft und Zimmerbuchungen und Gäste können tatsächlich in der Datenbank angelegt werden.
+
+Fehlermeldungen für Unverfügbarkeit der Datenbank und falsche Nutzereingaben werden mithilfe eines erscheinden Hinweisfeldes angezeigt.
+
+***
+
 
 # Bedienung
 Auf der ersten Seite dieses Mockups wird dem Benutzer eine Übersicht über alle freien Zimmer zum ausgewählten Zeitpunkt angezeigt. In der oberen Leiste lässt es sich nach verschiedenen Daten filtern. So hat der Benutzer die Möglichkeit in dem ersten Auswahlfeld die Zimmerart auszuwählen, für welche er eine Buchung vornehmen möchte. Nebenan wählt er ein Check-in sowie ein Check-out Datum aus, sprich den Zeitraum zu welchem der Gast in dem Hotel übernachten möchte. Rechts davon kann der Benutzer nach freien beziehungsweise belegten Zimmern filtern. Die ausgewählten Daten werden in dem sich untendrunter befindlichen graphischen Übersichtkalender zusammengefasst. Beispielhaft wurde hier der Zeitraum vom 18.04.2023 bis zum 20.04.2023 ausgewählt, in welchem alle freien Zimmer angezeigt werden. Dies lässt sich an den dunkelblau markierten Daten erkennen.
