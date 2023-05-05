@@ -26,8 +26,9 @@ Drücken Sie mit Doppelklick auf die neu erstellte Datenbank. Eine Ansicht zum A
 Dazu empfehlen wir [IntelliJ](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC)
 Öffnen Sie IntelliJ und drücken auf 'Projekt erstellen mit VCS'
 Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:
->https://github.com/N4ims/hotel-system.git
 `https://github.com/N4ims/hotel-system.git`
+Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus.
+
 
 ### Maven Plugin ausführen
 
