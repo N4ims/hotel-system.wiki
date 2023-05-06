@@ -7,25 +7,25 @@
 1. Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
 2. Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package und nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen). Downloaden Sie die Datei.
 3. Starten Sie die Installation indem Sie auf die gedownloadete Datei klicken.
-4. Klicken Sie weiter und stimmen Sie den Lizenzvereinbarungen zu
+4. Klicken Sie weiter und stimmen Sie den Lizenzvereinbarungen zu.
 5. Klicken Sie bei Sicht 'benutzerdefinierte Einstellung' auf das Festplattenicon neben "HeidiSQL" und wählen sie "Komplette Funktion auf Festplatte speichern". Klicken Sie nun weiter.
-6. Wählen Sie ein Passwort für den Datenbankserver aus und setzen Sie einen Haken bei: "UTF8 als Standard Zeichensatz verwenden"
-7. Überprüfen Sie, dass der TCP Port auf 3306 gesetzt ist und drücken Sie weiter
-8. Klicken Sie auf "Installieren"
-9. Klicken Sie auf "Beenden"
-10. Der Datenbankserver sollte nun auf ihrem Gerät installiert sein
+6. Wählen Sie ein Passwort für den Datenbankserver aus und setzen Sie einen Haken bei: "UTF8 als Standard Zeichensatz verwenden".
+7. Überprüfen Sie, dass der TCP Port auf 3306 gesetzt ist und drücken Sie weiter.
+8. Klicken Sie auf "Installieren".
+9. Klicken Sie auf "Beenden".
+10. Der Datenbankserver sollte nun auf ihrem Gerät installiert sein.
 
-> Sie können sich nun mit dem Programm "HeidiSQL" mit dem Datenbankserver verbinden und diesen verwalten
+> Sie können sich nun mit dem Programm "HeidiSQL" mit dem Datenbankserver verbinden und diesen verwalten.
 
 
 ### Datenbank einrichten
-Downloaden Sie folgende Datei: [setup_tables.sql](https://github.com/N4ims/hotel-system/blob/data-architecture/setup_tables.sql)
-1. Öffnen Sie HeidiSQL, sie sollten dies mithilfe der Windows Suchleiste nach Installation des Datenbankservers finden können
-2. Geben Sie das Passwort ein und loggen sich auf dem Datenbankserver ein
-3. Drücken Sie mit Rechtsklick auf die Seerobbe ;), die Datenbankserver Verbindung (diese können Sie gerne in z.B. "Techlodge" umbenennen) und klicken "Erstellen..."->"Datenbank"
-4. Nennen Sie die Datenbank 'hotel-system' und klicken sie auf erstellen
-5. Drücken Sie mit einem Klick links auf die neu erstellte Datenbank "hotel-system"
-6. Wählen Sie nun in der oberen Navigationsleiste "Datei"->"Run SQL file..." aus und wählen sie die eben installierte Datei `setup_tables.sql` aus
+Downloaden Sie folgende Datei: [setup_tables.sql](https://github.com/N4ims/hotel-system/blob/data-architecture/setup_tables.sql).
+1. Öffnen Sie HeidiSQL, sie sollten dies mithilfe der Windows Suchleiste nach Installation des Datenbankservers finden können.
+2. Geben Sie das Passwort ein und loggen sich auf dem Datenbankserver ein.
+3. Drücken Sie mit Rechtsklick auf die Seerobbe ;), die Datenbankserver Verbindung (diese können Sie gerne in z.B. "Techlodge" umbenennen) und klicken "Erstellen..."->"Datenbank".
+4. Nennen Sie die Datenbank 'hotel-system' und klicken sie auf erstellen.
+5. Drücken Sie mit einem Klick links auf die neu erstellte Datenbank "hotel-system".
+6. Wählen Sie nun in der oberen Navigationsleiste "Datei"->"Run SQL file..." aus und wählen sie die eben installierte Datei `setup_tables.sql` aus.
 
 Nun sollte der SQL Code ausgeführt werden und die Datenbank aufgesetzt und die benötigten Tabellen mit Beispieldaten befüllt werden.
 
@@ -34,11 +34,11 @@ Nun sollte der SQL Code ausgeführt werden und die Datenbank aufgesetzt und die 
 ## Prototyp einrichten
 ### Repository laden
 * Öffnen Sie sich die IDE (Integrated Development Environment).
-* Dazu empfehlen wir [IntelliJ](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC)
-* Öffnen Sie IntelliJ und drücken auf 'Projekt erstellen mit VCS'
-* Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:
-`https://github.com/N4ims/hotel-system.git`
-* Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus.
+* Dazu empfehlen wir [IntelliJ](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC).
+* Öffnen Sie IntelliJ und drücken auf 'Projekt erstellen mit VCS'.
+* Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:.
+`https://github.com/N4ims/hotel-system.git`.
+* Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus..
 
 ### Maven Plugin ausführen
 
