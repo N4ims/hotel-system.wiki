@@ -5,7 +5,7 @@
 
 ### DBMS und Datenbankserver installieren
 1. Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
-2. Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package und nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen). Downloaden Sie die Datei.
+2. Nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen). Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package aus und downloaden Sie die Datei.
 3. Starten Sie die Installation indem Sie auf die gedownloadete Datei klicken.
 4. Klicken Sie weiter und stimmen Sie den Lizenzvereinbarungen zu.
 5. Klicken Sie bei Sicht 'benutzerdefinierte Einstellung' auf das Festplattenicon neben "HeidiSQL" und wählen sie "Komplette Funktion auf Festplatte speichern". Klicken Sie nun weiter.
