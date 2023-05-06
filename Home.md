@@ -12,7 +12,7 @@ Hier finden Sie alle weiteren Informationen zum System, genauer Folgendes:
 > * Leitfaden zur Nutzung
 
 
-* [Technische Dokumentation](https://github.com/N4ims/hotel-system/wiki/Technische_Dokumentation)
+* [Technische Dokumentation](https://github.com/N4ims/hotel-system/wiki/Technische-Dokumentation)
 > * Architekturdiagramm inklusive Klassendiagramm und Erläuterung
 > * Datenschema und Erläuterung
 > * Erläuterung des Programmablaufes
