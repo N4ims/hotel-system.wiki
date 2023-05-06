@@ -3,7 +3,7 @@
 
 ## Datenbank einrichten
 
-### Datenbanksystem installieren
+### DBMS und Datenbankserver installieren
 1. Bitte downloaden und installieren sie das Datenbankmanagementsystem MariaDB und Benutzeroberfläche HeidiSQL.
 2. Bitte wählen Sie die Version MariaDB Server 10.12.2 und das MSI Package und nutzen Sie dazu folgenden [Link](https://mariadb.org/download/?t=mariadb&p=mariadb&r=10.11.2&os=windows&cpu=x86_64&pkg=msi&m=hs-esslingen). Downloaden Sie die Datei.
 3. Starten Sie die Installation indem Sie auf die gedownloadete Datei klicken.
@@ -18,19 +18,16 @@
 > Sie können sich nun mit dem Programm "HeidiSQL" mit dem Datenbankserver verbinden und diesen verwalten
 
 
-
-### Datenbankserver aufsetzen
-1.
-*
-
 ### Datenbank einrichten
-Downloaden Sie folgende Datei: 
+Downloaden Sie folgende Datei: [setup_tables.sql](https://github.com/N4ims/hotel-system/blob/data-architecture/setup_tables.sql)
 1. Öffnen Sie HeidiSQL, sie sollten dies mithilfe der Windows Suchleiste nach Installation des Datenbankservers finden können
 2. Geben Sie das Passwort ein und loggen sich auf dem Datenbankserver ein
 3. Drücken Sie mit Rechtsklick auf die Seerobbe ;), die Datenbankserver Verbindung (diese können Sie gerne in z.B. "Techlodge" umbenennen) und klicken "Erstellen..."->"Datenbank"
 4. Nennen Sie die Datenbank 'hotel-system' und klicken sie auf erstellen
 5. Drücken Sie mit einem Klick links auf die neu erstellte Datenbank "hotel-system"
-6. Wählen Sie nun in der oberen Navigationsleiste "Datei"->"Run SQL file..." aus 
+6. Wählen Sie nun in der oberen Navigationsleiste "Datei"->"Run SQL file..." aus und wählen sie die eben installierte Datei `setup_tables.sql` aus
+
+Nun sollte der SQL Code ausgeführt werden und die Datenbank aufgesetzt und die benötigten Tabellen mit Beispieldaten befüllt werden.
 
 
 
