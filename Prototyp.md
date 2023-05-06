@@ -58,14 +58,14 @@ Nicht alle Funktionen des späteren Produktes wurden hier implementiert, besonde
 
 Im Prototypen wurde die UI leicht verändert, besonders in der tatsächlichen 'Buchung anlegen' Sicht. Dort sind die Eingabefelder im Vergleich zum UI Mockup unterschiedlich positioniert, auch die Paketauswahl wurde zwecks zuätzlichem Implementierungsaufwand weggelassen. Hier wurden die Felder mit Informationen zur Bezahlung weggelassen, weil diese Schnittstelle zum Bezahlungssystem erst in einer späteren Version verfügbar sein soll. Somit fehlt eine Komponente des Views und die anderen Komponenten wurden umgeordnet, um die Übersichtlichkeit weiterhin zu bewahren. Auch ist der Kalender zum Auswählen eines Zeitraumes ein undynamisches Bild anstatt eines verwendbaren Elementes.
 
-Diese Sicht ist funktionsfähig, ihre Auswahlelemente werden mit tatsächlichen Datenbankabfragen dynamisch befüllt, Auswahlen überprüft und Zimmerbuchungen und Gäste können tatsächlich in der Datenbank angelegt werden.
+Diese Sicht ist funktionsfähig, ihre Auswahlelemente werden mit tatsächlichen Datenbankabfragen dynamisch befüllt, Eingaben werden überprüft und Zimmerbuchungen und Gäste können tatsächlich in der Datenbank angelegt werden.
 
 Fehlermeldungen für Unverfügbarkeit der Datenbank und falsche Nutzereingaben werden mithilfe eines erscheinden Hinweisfeldes angezeigt.
 
 ***
 
 
-# Bedienung
+# Ablauf und Bedienung
 Auf der ersten Seite dieses Mockups wird dem Benutzer eine Übersicht über alle freien Zimmer zum ausgewählten Zeitpunkt angezeigt. In der oberen Leiste lässt es sich nach verschiedenen Daten filtern. So hat der Benutzer die Möglichkeit in dem ersten Auswahlfeld die Zimmerart auszuwählen, für welche er eine Buchung vornehmen möchte. Nebenan wählt er ein Check-in sowie ein Check-out Datum aus, sprich den Zeitraum zu welchem der Gast in dem Hotel übernachten möchte. Rechts davon kann der Benutzer nach freien beziehungsweise belegten Zimmern filtern. Die ausgewählten Daten werden in dem sich untendrunter befindlichen graphischen Übersichtkalender zusammengefasst. Beispielhaft wurde hier der Zeitraum vom 18.04.2023 bis zum 20.04.2023 ausgewählt, in welchem alle freien Zimmer angezeigt werden. Dies lässt sich an den dunkelblau markierten Daten erkennen.
 Diese Auswahlfelder sind nur beispielhaft dargestellt und haben im Prototypen keine Funktion. Genauso ist der Übersichtskalender gemockt und nur ein Bild, da dieser nicht relevant für den Use-Case 'Buchung anlegen' ist und der Aufwand für dessen Implementierung den Nutzen zur Darstellung des Use-Cases bei weitem übersteigt.
 <br>
@@ -81,5 +81,5 @@ Wenn Check-In und Check-Out Datum angelegt sind, sowie ein Zimmertyp ausgewählt
 Auf der rechten Hälfte dieser Seite kann der Benutzer die Kontaktdaten des Kunden anlegen. Dies macht er durch die jeweils passende Eingabe der Daten in das entsprechende Feld. Sind alle Daten vollständig, so muss der Benutzer auf den Button "Buchung anlegen" in der rechten unteren Ecke drücken. Das System prüft dabei im Hintergrund, ob alle Daten für ein erfolgreiches Anlegen der Buchung vorhanden und korrekt sind. Wenn Daten unvollständig oder unkorrekt sind, wird eine Warnmeldung ausgegeben und der Benutzer kann keine Buchung anlegen. Dies passiert z.B. wenn das Check-Out Datum vor auf dem Check-In Datum liegen, zu viele Gäste für den Raum angegeben werden, Check-In oder Check-Out Datum fehlen.
 <br>
 
-Sind alle Daten korrekt angegeben, wird die Buchung in der Datenbank gespeichert. Sollte hierbei ein Fehler auftreten und die Datenbank nicht erreichbar sein, wird dies mithilfe einer Fehlermeldung angezeigt und die Buchung dementsprechend nicht angelegt. Dieser Datenbankfehler kann auch beim Laden der 'Buchung anlegen' Seite auftreten und beim Ändern der Check-In und Check-Out Daten, bei dem die freien Räume neu aus der Datenbank geladen werden.
+Sind alle Daten korrekt angegeben, wird die Zimmerbuchung, Verpflegungsbuchungen und (falls der Gast noch keine vorherige Buchung hatte) ein neuer Gast samt Adresse in der Datenbank angelegt. Sollte hierbei ein Fehler auftreten und die Datenbank nicht erreichbar sein, wird dies mithilfe einer Fehlermeldung angezeigt und die Buchung dementsprechend nicht angelegt. Dieser Datenbankfehler kann auch beim Laden der 'Buchung anlegen' Seite auftreten und beim Ändern der Check-In und Check-Out Daten, bei dem die freien Räume neu aus der Datenbank geladen werden.
 Der Nutzer wird dazu aufgefordert, seine Aktion neu auszuführen und bei wiederholtem Auftreten des Fehlers den Support zu kontaktieren.
