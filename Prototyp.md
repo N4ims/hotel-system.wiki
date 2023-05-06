@@ -1,4 +1,4 @@
-# Setup
+# Installationsanleitung
 
 
 ## Datenbank einrichten
