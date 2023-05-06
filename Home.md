@@ -8,8 +8,8 @@ Hier finden Sie alle weiteren Informationen zum System, genauer Folgendes:
 
 * [Bedienungsanleitung](https://github.com/N4ims/hotel-system/wiki/Bedienungsanleitung)
 > * Spezifikation und Darstellung der Use-Cases
-* Erläuterung der UI 
-* Leitfaden zur Nutzung
+> * Erläuterung der UI 
+> * Leitfaden zur Nutzung
 
 
 * [Technische Dokumentation](https://github.com/N4ims/hotel-system/wiki/Technische_Dokumentation)
