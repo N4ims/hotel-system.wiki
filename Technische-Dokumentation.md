@@ -1,10 +1,10 @@
-## Architektur
+### Einführung
+### Architektur
 
-### Klassendiagramm
+Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Architektur. Diese ist in etwas abgewandelter Form implementiert: Im Paket "views" gibt es Views, die durch .FXML Dateien beschrieben werden, im Paket "controller" Controller die die Logik der Views bereitstellen. Im Paket "entities" liegen Entitätsklassen, die Datenbankentabellen in Java abbilden und ergänzt werden durch einen BookingDataService im Paket "persistence", der die Abfragelogik bereitstellt. Zusammen bilden die Entitätsklassen und der BookingDataService die "Model" Komponente, auch wenn sie im Quellcode nicht so genant wird.
 
-### 
+### Datenmodell
 
-### Datenschema
 Unten folgt das Datenbankschema des Buchungssystems in Form eines ERM in Krähenfußnotation.
 Alle Dateien rund um die Datenbank und Datenarchitektur finden sie unter dem Branch [data-architecture](https://github.com/N4ims/hotel-system/tree/data-architecture)
 
@@ -12,5 +12,8 @@ Alle Tabellen die mit blauen Linien miteinander verknüpft sind, sind die Tabell
 Die Tabellen, die rechts unten im Bild gruppiert sind, zeichnen Skizzen oder einfach nur undefinierte Tabellen auf, die für neue Funktionen in kommenden Versionen des Systems vorbehalten werden. Sie müssen zu einem späteren weiter ausgearbeitet werden und Änderungen können auftreten. Sie dienen nur als vorläufige, nicht vollends ausgereifte Skizzen.
 ![Datenschema](https://github.com/N4ims/hotel-system/blob/data-architecture/hotel_booking_datascheme.png "Datenschema für das Buchungssystem")
 
-### Architektur
-Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Architektur. Diese ist in etwas abgewandelter Form implementiert: Im Paket "views" gibt es Views, die durch .FXML Dateien beschrieben werden, im Paket "controller" Controller die die Logik der Views bereitstellen. Im Paket "entities" liegen Entitätsklassen, die Datenbankentabellen in Java abbilden und ergänzt werden durch einen BookingDataService im Paket "persistence", der die Abfragelogik bereitstellt. Zusammen bilden die Entitätsklassen und der BookingDataService die "Model" Komponente, auch wenn sie im Quellcode nicht so genant wird.
+### Benutzerhandbuch
+Siehe (Prototyp)[https://github.com/N4ims/hotel-system/wiki/Prototyp)
+
+### Testanleitung
+
