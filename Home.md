@@ -17,7 +17,7 @@ Hier finden Sie alle weiteren Informationen zum System, genauer Folgendes:
 > Erläuterung des Programmablaufes
 > JavaDoc hochladen?
 
-* [Prototyp](https://github.com/N4ims/hotel-system/wiki/Bedienungsanleitung)
+* [Prototyp](https://github.com/N4ims/hotel-system/wiki/Prototyp)
 > UI Prototypen
 > Beschreibung des Umfangs
 > Abgrenzung des Scopes (was wird entwickelt, was gemockt)
