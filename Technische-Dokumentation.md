@@ -13,7 +13,13 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 
 
 ### Programmablauf
-Der Prototyp wird durch das Ausführen des Maven Plugins "javafx:run" und dem Laden der Klasse "MainApplication" gestartet. Die Startklasse wird, genau wie die Dependencies in der "pom.xml" definiert. Beim Starten der Applikation wird durch den FXML Loader zuerst eine Stage (das Fenster der UI) und danach eine Scene mit dem FXML View "overviewCalenderView" geladen. Gleichzeitig wird zur Localisation ein ResourceBundle geladen. ISt dies erledigt wird die Applikation und der View angezeigt.
+Der Prototyp wird durch das Ausführen des Maven Plugins "javafx:run" und dem Laden der Klasse "MainApplication" gestartet. Die Startklasse wird, genau wie die Dependencies in der "pom.xml" definiert. Beim Starten der Applikation wird durch den FXML Loader zuerst eine Stage (das Fenster der UI) und danach eine Scene mit dem FXML View "overviewCalenderView" geladen. Gleichzeitig wird zur Localisation ein ResourceBundle geladen. Ist dies erledigt wird die Applikation und der View angezeigt.
+
+Dem in einer .fxml Datei spezifizierte View wird mit dem Attribut fx:controller eine Instanz des dazugehörigen "OverviewCalenderController", die wiederum von der Oberklasse "BasicController" erbt, zugewiesen. Dieser Controller stellt Logik bereit und steuert die Komponenten des Views. Indem man den Kompontenten in der .fxml Datei ein Attribut fx:id="<id>" zuweist, kann man auf diese mithilfe der Annotation @FXML als Variable speichern und auf diese zugreifen.
+> Wenn man den SceneBuilder zur Erstellung der GUI benutzt ist Folgendes zu beachten:
+Wenn man die ID einer Komponente im SceneBuilder in den "Properties" definiert, so ist diese nicht im Controller ansprechbar. Dies kann zu Verwirrung und dem langen Suchen des Fehlers führen, da die geworfene LoadException sehr generisch ist. Um dies zu verhindern, muss man in der .fxml Datei das Attribut "id" mit dem Attribut "fx:id" ersetzen.
+
+
 
 ### Datenmodell
 
