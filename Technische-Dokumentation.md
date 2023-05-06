@@ -17,7 +17,12 @@ Der Prototyp wird durch das Ausführen des Maven Plugins "javafx:run" und dem La
 
 Dem in einer .fxml Datei spezifizierte View wird mit dem Attribut fx:controller eine Instanz des dazugehörigen "OverviewCalenderController", die wiederum von der Oberklasse "BasicController" erbt, zugewiesen. Dieser Controller stellt Logik bereit und steuert die Komponenten des Views. Indem man den Kompontenten in der .fxml Datei ein Attribut fx:id="<id>" zuweist, kann man auf diese mithilfe der Annotation @FXML als Variable speichern und auf diese zugreifen.
 > Wenn man den SceneBuilder zur Erstellung der GUI benutzt ist Folgendes zu beachten:
-Wenn man die ID einer Komponente im SceneBuilder in den "Properties" definiert, so ist diese nicht im Controller ansprechbar. Dies kann zu Verwirrung und dem langen Suchen des Fehlers führen, da die geworfene LoadException sehr generisch ist. Um dies zu verhindern, muss man in der .fxml Datei das Attribut "id" mit dem Attribut "fx:id" ersetzen.
+Wenn man die ID einer Komponente im SceneBuilder in den "Properties" definiert, so ist diese nicht im Controller ansprechbar. Dies kann zu Verwirrung und dem langen Suchen des Fehlers führen, da die geworfene LoadException sehr generisch ist. Um dies zu verhindern, muss man in der .fxml Datei statt dem generierten Attribut "id" das Attribut "fx:id" verwenden.
+
+Wenn man beim geladenen View "OverviewBookingView" nun auf den Button "Buchung anlegen" drückt, so wird die eine Scene mit dem View "BookingCreationView" generiert und die in der stage angezeigt. In diesem View befindet sich nun die Hauptfunktionalität des Prototypen. 
+
+Dem Nutzer werden im View verschiedenste Eingabe- und Auswahlfelder angezeigt.
+Beim Starten des Views werden für die Auswahlfelder "Zimmertypen" und "Verpflegungstypen"
 
 
 
