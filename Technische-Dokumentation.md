@@ -1,7 +1,17 @@
 ### Einführung
 ### Architektur 
+#### Beschreibung
+Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Architektur. Diese ist in etwas abgewandelter Form implementiert: Im Paket "views" gibt es Views, die durch .FXML Dateien beschrieben werden, im Paket "controller" Controller die die Logik der Views bereitstellen. Im Paket "entities" liegen Entitätsklassen, die Datenbankentabellen in Java abbilden und ergänzt werden durch einen BookingDataService im Paket "persistence", der die Abfragelogik bereitstellt. Zusammen bilden die Entitätsklassen und der BookingDataService die "Model" Komponente, auch wenn sie im Quellcode nicht so genannt wird, sondern aufgeteilt in "entities" und "persistence" ist.
 
-Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Architektur. Diese ist in etwas abgewandelter Form implementiert: Im Paket "views" gibt es Views, die durch .FXML Dateien beschrieben werden, im Paket "controller" Controller die die Logik der Views bereitstellen. Im Paket "entities" liegen Entitätsklassen, die Datenbankentabellen in Java abbilden und ergänzt werden durch einen BookingDataService im Paket "persistence", der die Abfragelogik bereitstellt. Zusammen bilden die Entitätsklassen und der BookingDataService die "Model" Komponente, auch wenn sie im Quellcode nicht so genant wird.
+#### Technologien
+* Programmiersprache: Java 17 SapMachine LTS (Long term support)
+* Framework: JavaFX (Framework zur Erstellung von GUI gestützten Java Applikationen)
+* Build-Management-Tool: Apache Maven (Zur Verwaltung von Dependencies und Building der Applikation)
+* Unit-Testing: JUnit 5 (Unit Testing Framework), Mockito (Mocking von Objekten und Methoden)
+
+
+
+#### Programmablauf
 
 ### Datenmodell
 
