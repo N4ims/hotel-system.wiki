@@ -1,5 +1,5 @@
 ### Einführung
-### Architektur
+### Architektur 
 
 Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Architektur. Diese ist in etwas abgewandelter Form implementiert: Im Paket "views" gibt es Views, die durch .FXML Dateien beschrieben werden, im Paket "controller" Controller die die Logik der Views bereitstellen. Im Paket "entities" liegen Entitätsklassen, die Datenbankentabellen in Java abbilden und ergänzt werden durch einen BookingDataService im Paket "persistence", der die Abfragelogik bereitstellt. Zusammen bilden die Entitätsklassen und der BookingDataService die "Model" Komponente, auch wenn sie im Quellcode nicht so genant wird.
 
@@ -16,4 +16,6 @@ Die Tabellen, die rechts unten im Bild gruppiert sind, zeichnen Skizzen oder ein
 Siehe (Prototyp)[https://github.com/N4ims/hotel-system/wiki/Prototyp)
 
 ### Testanleitung
+JUnit5 Unittests sind vorhanden und können ausgeführt werden.
+Dies kann z.B. durch Rechtsklick auf die den tests/java Ordner und auswählen des "Run 'All Tests'" Feldes gestartet werden.
 
