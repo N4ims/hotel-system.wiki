@@ -1,2 +1,5 @@
-Welcome to the hotel-system wiki!
-
+## Architektur
+### Klassendiagram
+### 
+## Datenschema
+### 
