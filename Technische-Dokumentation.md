@@ -15,7 +15,7 @@ Die Tabellen, die rechts unten im Bild gruppiert sind, zeichnen Skizzen oder ein
 ### Benutzerhandbuch
 Siehe (Prototyp)[https://github.com/N4ims/hotel-system/wiki/Prototyp)
 
-### Testanleitung
+### Tests
 JUnit5 Unittests sind vorhanden und können ausgeführt werden.
 Dies kann z.B. durch Rechtsklick auf die den tests/java Ordner und auswählen des "Run 'All Tests'" Feldes gestartet werden.
 
