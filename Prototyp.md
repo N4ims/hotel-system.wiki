@@ -20,14 +20,15 @@
 
 
 ### Datenbankserver aufsetzen
-1. Öffnen Sie HeidiSQL, sie sollten dies mithilfe der Windows Suchleiste nach Installation des Datenbankservers finden können
+1.
 *
 
 ### Datenbank einrichten
-1. Öffnen Sie HeidiSQL und loggen Sie sich beim Datenbankserver ein.
-2. Drücken Sie mit Rechtsklick auf den Datenbankserver und klicken Sie 'Datenbank erstellen'
+1. Öffnen Sie HeidiSQL, sie sollten dies mithilfe der Windows Suchleiste nach Installation des Datenbankservers finden können
+2. Geben Sie das Passwort ein und loggen sich auf dem Datenbankserver ein
+3. Drücken Sie mit Rechtsklick auf die Seerobbe ;), die Datenbankserver Verbindung (diese können Sie gerne in z.B. "Techlodge" umbenennen) und klicken "Erstellen..."->"Datenbank"
 3. Nennen Sie die Datenbank 'hotel-system' und klicken sie auf erstellen.
-4. Drücken Sie mit Doppelklick auf die neu erstellte Datenbank. Eine Ansicht zum Ausführen von SQL Code sollte sich nun öffnen.
+4. Drücken Sie mit Doppelklick auf die neu erstellte Datenbank. Eine Ansicht zum Ausführen von SQL Code sollte sich nun öffnen
 
 
 
