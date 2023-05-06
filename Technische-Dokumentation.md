@@ -12,7 +12,7 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 * Datenbank: MariaDB Windows Server
 
 
-#### Programmablauf
+### Programmablauf
 
 ### Datenmodell
 
