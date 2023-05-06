@@ -13,6 +13,7 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 
 
 ### Programmablauf
+Beim Starten des Prototypen
 
 ### Datenmodell
 
@@ -21,6 +22,7 @@ Alle Dateien rund um die Datenbank und Datenarchitektur finden sie unter dem Bra
 
 Alle Tabellen die mit blauen Linien miteinander verknüpft sind, sind die Tabellen aus der aktuellen Version des Buchungssystem.
 Die Tabellen, die rechts unten im Bild gruppiert sind, zeichnen Skizzen oder einfach nur undefinierte Tabellen auf, die für neue Funktionen in kommenden Versionen des Systems vorbehalten werden. Sie müssen zu einem späteren weiter ausgearbeitet werden und Änderungen können auftreten. Sie dienen als vorläufige, noch unausgereifte Skizzen.
+
 ![Datenschema](https://github.com/N4ims/hotel-system/blob/data-architecture/hotel_booking_datascheme.png "Datenschema für das Buchungssystem")
 
 ### Benutzerhandbuch
