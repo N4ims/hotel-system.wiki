@@ -8,7 +8,7 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 * UI: JavaFX (Framework zur Erstellung von GUI gestützten Java Applikationen)
 * Build-Management-Tool: Apache Maven (Zur Verwaltung von Dependencies und Building der Applikation)
 * Unit-Testing: JUnit 5 (Unit Testing Framework), Mockito (Mocking von Objekten und Methoden)
-* Persistenz: JPA
+* Persistenz: Hibernate als JPA Implementation
 * Datenbank: MariaDB Windows Server
 
 
