@@ -13,12 +13,12 @@ Hier finden Sie alle weiteren Informationen zum System, genauer Folgendes:
 
 
 * [Technische Dokumentation](https://github.com/N4ims/hotel-system/wiki/Technische_Dokumentation)
-> Architekturdiagramm inklusive Klassendiagramm und Erläuterung
-> Datenschema und Erläuterung
-> Erläuterung des Programmablaufes
-> JavaDoc hochladen?
+> * Architekturdiagramm inklusive Klassendiagramm und Erläuterung
+> * Datenschema und Erläuterung
+> * Erläuterung des Programmablaufes
+> * JavaDoc hochladen?
 
 * [Prototyp](https://github.com/N4ims/hotel-system/wiki/Prototyp)
-> UI Prototypen
-> Beschreibung des Umfangs
-> Abgrenzung des Scopes (was wird entwickelt, was gemockt)
+> * UI Prototypen
+> * Beschreibung des Umfangs
+> * Abgrenzung des Scopes 
