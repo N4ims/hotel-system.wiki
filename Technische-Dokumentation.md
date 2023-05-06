@@ -5,9 +5,11 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 
 #### Technologien
 * Programmiersprache: Java 17 SapMachine LTS (Long term support)
-* Framework: JavaFX (Framework zur Erstellung von GUI gestützten Java Applikationen)
+* UI: JavaFX (Framework zur Erstellung von GUI gestützten Java Applikationen)
 * Build-Management-Tool: Apache Maven (Zur Verwaltung von Dependencies und Building der Applikation)
 * Unit-Testing: JUnit 5 (Unit Testing Framework), Mockito (Mocking von Objekten und Methoden)
+* Persistenz: JPA
+* Datenbank: MariaDB Windows Server
 
 
 
