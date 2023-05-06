@@ -13,7 +13,7 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 
 
 ### Programmablauf
-Beim Starten des Prototypen
+Der Prototyp wird durch das Ausführen des Maven Plugins "javafx:run" und dem Laden der Klasse "MainApplication" gestartet. Die Startklasse wird, genau wie die Dependencies in der "pom.xml" definiert. Beim Starten der Applikation wird durch den FXML Loader zuerst eine Stage (das Fenster der UI) und danach eine Scene mit dem FXML View "overviewCalenderView" geladen. Gleichzeitig wird zur Localisation ein ResourceBundle geladen. ISt dies erledigt wird die Applikation und der View angezeigt.
 
 ### Datenmodell
 
