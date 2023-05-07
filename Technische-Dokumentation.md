@@ -104,16 +104,17 @@ Dieses Datenschema ist für eine Hotelbuchungssoftware konzipiert. Die Datenbank
 > room_left_behind_acceptable (boolesch): Gibt an, ob das Zimmer vom Gast in einem akzeptablen Zustand hinterlassen wurde.
 > notes (Text, optional): Zusätzliche Notizen zur Zimmerbelegung.
 
-zimmer_typen: Diese Tabelle beschreibt die verschiedenen Zimmertypen, die im Hotel verfügbar sind.
+* `room_types`: Diese Tabelle beschreibt die verschiedenen Zimmertypen, die im Hotel verfügbar sind.
 
 id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Zimmertyp.
 type (varchar(255)): Der Name des Zimmertyps (z. B. Einzelzimmer, Doppelzimmer, Suite).
-Beschreibung (Text): Eine Beschreibung des Zimmertyps.
+description (Text): Eine Beschreibung des Zimmertyps.
 number_of_beds (ganze Zahl): Die Anzahl der Betten im Zimmertyp.
 max_persons (ganze Zahl): Die maximale Anzahl von Gästen, die im Zimmertyp zugelassen sind.
 base_price (ganze Zahl): Der Grundpreis für den Zimmertyp.
 size (ganze Zahl, Größe in m²): Die Größe des Zimmertyps in Quadratmetern.
-Annehmlichkeiten: Diese Tabelle enthält Informationen über die verschiedenen Annehmlichkeiten, die im Hotel verfügbar sind.
+
+* `ammenities` : Diese Tabelle enthält Informationen über die verschiedene Annehmlichkeiten von Zimmertypen wie zum Beispiel Vorhandensein einer Fußbodenheizung, Minibar oder Klimaanlage
 
 id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Annehmlichkeit.
 name (varchar(255)): Der Name der Annehmlichkeit.
