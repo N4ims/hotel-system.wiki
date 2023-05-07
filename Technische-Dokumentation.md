@@ -26,9 +26,18 @@ Beim Laden des Views werden in der "initialize()" Methode des Controllers "Booki
 Die Datenbankzugriffe geschehen durch den "BookingDataService", von dem beim Erstellen des View eine Instanz generiert wird. 
 
 Der Nutzer kann nun jeweils einen Zimmer- und Verpflegungstypen für die Buchung auswählen. Wählt er einen ein Check-In Datum, ein Check-Out Datum und einen Zimmertypen aus, so werden aus der Datenbank alle Zimmer vom ausgewählten Zimmertypen geladen und als Auswahlmöglichkeiten in die ChoiceBox "Zimmer" geladen, die in diesem Zeitraum noch komplett frei sind, bei denen also kein Tag im Zeitraum bereits verbucht ist.
-Wechselt man Check-In Datum, Check-Out Datum oder Zimmertyp, so werden erneut freie Zimmer aus der Datenbank geladen und die Auswahlmöglichkeiten der ChoiceBox "Zimmer" aktualisiert. Um die Typen nutzerfreundlich in den ChoiceBoxes darzustellen zu können, wird der jeweiligen ChoiceBox ein String- bzw. EntityConverter hinzugefügt, der die Objekte in ChoiceBoxen in übersichtliche Strings als Auswahlelemente in der ChoiceBox darstellt.
+Wechselt man Check-In Datum, Check-Out Datum oder Zimmertyp, so werden erneut freie Zimmer aus der Datenbank geladen und die Auswahlmöglichkeiten der ChoiceBox "Zimmer" aktualisiert. 
 
-Wenn nun auf den Button "Buchung erstellen" geklickt wird, so werden die
+Um die Typen nutzerfreundlich in den ChoiceBoxes darzustellen zu können, wird der jeweiligen ChoiceBox ein String- bzw. EntityConverter hinzugefügt, der die Objekte in ChoiceBoxen in übersichtliche Strings als Auswahlelemente in der ChoiceBox darstellt.
+Um Sicherzustellen, dass in manchen Textfelder nur Zahlen eingegeben werden können, so wird den entsprechenden Textfeldern ein "DecimalTextFormatter" zugewiesen.
+
+Wenn nun auf den Button "Buchung erstellen" geklickt wird, so wird die Gültigkeit der eingegebenen und ausgewählten Daten geprüft. Unter anderem, dass das Check-Out Datum nach dem Check-In Datum liegt, oder dass die maximale Personenanzahl für den Raum nicht überschritten wird.
+
+Sollte alles korrekt sein, so wird in einer Transaktion der Gast, seine Adresse, und die Verpflegungsbuchungen in der Datenbank persistiert.
+Da der Gast seine Gästenummer im Prototypen nicht angeben kann, und somit nicht direkt mit Hilfe der ID überprüft werden kann, ob er schon in der Datenbank existiert, wird erst noch anderweitig gecheckt, ob dieser Gast bereits in der Datenbank angelegt ist.
+Hierzu wird gesucht, ob es schon einen Gast mit dem angegebenen Vornamen, Nachnamen, Geburtsdatum und Email ODER Telefonnummer (falls sich eines geändert haben sollte) existiert. Falls ja, so werden die Telefonnummer oder Email des Gastes geupdated, sollten sie sich verändert haben. Ansonsten wird ein neuer Gast in der Datenbank angelegt. Das selbe Prinzip wird bei der Adresse angewendet.
+
+
 
 
 
