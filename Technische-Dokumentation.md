@@ -202,7 +202,8 @@ amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verw
 > price (varchar(255)): Der Preis für den Kurs.
 > tutor_id (varchar(255)): Der Fremdschlüssel, der auf die Tabelle "tutors" verweist und den Kursleiter repräsentiert.
 
-
+Weitere Tabellen auf der bildlichen Ansicht des Datenschemas sind Skizzen für Tabellen, die mit zukünftigen Funktionen des Hotelsystems gebraucht werden.
+Sie werden in dieser Dokumentaion nicht genauer erklärt, da sie für die aktuelle Version des Systems nicht benötigt werden und auch nicht in der produktiven Datenbank angelegt werden.
 
 
 ### Benutzerhandbuch
