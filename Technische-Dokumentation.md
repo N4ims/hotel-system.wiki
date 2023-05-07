@@ -11,8 +11,10 @@ Der Prototyp ist eine JavaFx Anwendung und folgt der Model-View-Controller Archi
 * Persistenz: Hibernate als JPA Implementation
 * Datenbank: MariaDB Windows Server
 
+#### Klassendiagramm
+![Klassendiagramm](https://github.com/N4ims/hotel-system/blob/models/class_diagram.svg?)
 
-### Programmablauf
+#### Programmablauf
 Der Prototyp wird durch das Ausführen des Maven Plugins "javafx:run" und dem Laden der Klasse "MainApplication" gestartet. Die Startklasse wird, genau wie die Dependencies in der "pom.xml" definiert. Beim Starten der Applikation wird durch den FXML Loader zuerst eine Stage (das Fenster der UI) und danach eine Scene mit dem FXML View "overviewCalenderView" geladen. Gleichzeitig wird zur Localisation ein ResourceBundle geladen. Ist dies erledigt wird die Applikation und der View angezeigt.
 
 Dem in einer .fxml Datei spezifizierte View wird mit dem Attribut fx:controller eine Instanz des dazugehörigen "OverviewCalenderController", die wiederum von der Oberklasse "BasicController" erbt, zugewiesen. Dieser Controller stellt Logik bereit und steuert die Komponenten des Views. Indem man den Kompontenten in der .fxml Datei ein Attribut fx:id="<id>" zuweist, kann man auf diese mithilfe der Annotation @FXML als Variable speichern und auf diese zugreifen.
