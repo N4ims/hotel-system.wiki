@@ -177,7 +177,7 @@ Auf diesem befinden sich rechts neben der Adresse verschiedene Buttons. Über al
 
 ***
 ## UI für das Hotel
-Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des Hotels "Auf dem Weinberg" beschrieben. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
+Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des Hotels "Auf dem Weinberg" beschrieben. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden. [Figma UI Mockup für das Hotel](https://www.figma.com/file/BJrwWyqqZSeGQ480g8mPsx/UI-für-das-Hotel?type=design&node-id=0-1&t=YhvmmbQB1MKSeV7y-0)
 
 
 ### **Login Falsch**<br>
