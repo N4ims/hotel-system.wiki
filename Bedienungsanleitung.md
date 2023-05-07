@@ -112,7 +112,7 @@ Sobald man eine neue Buchung anlegen möchte, wird man neben der Eingabe der Kon
 
 
 ***
-##Figma
+## Figma
 Dieses Tool wurde verwendet, um die UI Mockups sowohl für den Kunden als auch das Hotel zu erstellen. Möchte man auf das Figma zugreifen, kann man dies über folgende Links tun.<br>
 [Figma UI Mockup für den Kunden](https://www.figma.com/file/hhO61RNBmAl3NCIWRuU5Ln/UI-für-den-Kunden?type=design&node-id=0-1&t=bfAbAQrmI9RoydTA-0) Über diesen Link gelangt man auf das UI Mockup für den Kunden<br>
 [Figma UI Mockup für das Hotel](https://www.figma.com/file/BJrwWyqqZSeGQ480g8mPsx/UI-für-das-Hotel?type=design&node-id=0-1&t=YhvmmbQB1MKSeV7y-0) Über diesen Link gelangt man auf das UI Mockup für die Hotelsoftware<br>
