@@ -4,7 +4,7 @@ Hier wird das Programm erklärt mit vielen nutzerfreundlichen Screenshots :)
 Diese Software ermöglicht Hotelangestellten wie Rezeptionisten und Adminkräften eine übersichtliche Verwaltung von ihren Hotelzimmern, Buchungen und Reinigungsstaus. 
 Dies bedeutet, dass genannte Mitarbeiter*innen des Hotels nun leicht Eigenschaften von Räumen ändern, oder neue Räume in ihrem System hinzufügen können. Weiter ermöglicht die Software das Hinzufügen, Verändern und Löschen von Buchungen. Eine Gesamtübersicht aller Räume in Kalenderdarstellung hilft den Benutzern des Systems einen Überblick über gebuchte und freie Zimmer zu bekommen und somit schnell neue Buchungen vornehmen zu können.<br> 
 Ob eine Tages- oder Endreinigung für ein Zimmer anfällt beziehungsweise, ob dieses schon gereinigt wurden, lässt sich ebenfalls über die neue Software anzeigen. Das Reinigungspersonal erhält Zugriff auf den Reinigungsstatus, so dass es immer die entsprechende Reinigung vornehmen kann. Dem Admin des Systems wird die Möglichkeit erteilt sein Reinigungspersonal zu verwalten, sprich neue Kräfte hinzuzufügen, welche zu entfernen sowie sie zu bearbeiten, im Falle, dass sich beispielsweise etwas an den Mitarbeiterdaten geändert hat.<br>
-Der Fokus der entwickelten Software liegt auf dem Suchen nach freien Zimmern in einem selbst ausgewählten Zeitraum. Hiermit sollen neu eingehende Anfragen von Kunden für Zimmer schneller bearbeitet werden können.
+Der Fokus der entwickelten Software liegt auf dem Suchen nach freien Zimmern in einem selbst ausgewählten Zeitraum und das anschließende Hinzufügen einer Buchung. Hiermit sollen neu eingehende Anfragen von Kunden für freie Zimmer schneller bearbeitet werden können.
 
 ***
 
