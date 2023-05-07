@@ -33,11 +33,11 @@ Um Sicherzustellen, dass in manchen Textfelder nur Zahlen eingegeben werden kön
 
 Wenn nun auf den Button "Buchung erstellen" geklickt wird, so wird die Gültigkeit der eingegebenen und ausgewählten Daten geprüft. Unter anderem, dass das Check-Out Datum nach dem Check-In Datum liegt, oder dass die maximale Personenanzahl für den Raum nicht überschritten wird.
 
-Sollte alles korrekt sein, so wird in einer Transaktion der Gast, seine Adresse, und die Verpflegungsbuchungen in der Datenbank persistiert.
+Sollte alles korrekt sein, so wird in einer Transaktion der Gast, seine Adresse, und die Verpflegungsbuchungen in der Datenbank transaktional persistiert.
 Da der Gast seine Gästenummer im Prototypen nicht angeben kann, und somit nicht direkt mit Hilfe der ID überprüft werden kann, ob er schon in der Datenbank existiert, wird erst noch anderweitig gecheckt, ob dieser Gast bereits in der Datenbank angelegt ist.
 Hierzu wird gesucht, ob es schon einen Gast mit dem angegebenen Vornamen, Nachnamen, Geburtsdatum und Email ODER Telefonnummer (falls sich eines geändert haben sollte) existiert. Falls ja, so werden die Telefonnummer oder Email des Gastes geupdated, sollten sie sich verändert haben. Ansonsten wird ein neuer Gast in der Datenbank angelegt. Das selbe Prinzip wird bei der Adresse angewendet.
 
-
+Sollte bei einem der Datenbankzugriff ein Fehler auftreten, so wird dem Nutzer ein Nachrichtenfenster mit einer Fehlermeldung angezeigt. Sollte eine Eingabe des Nutzers nicht vorschriftsgemäß sein, so wird dieser mithilfe einer Warnmeldung darüber informiert und die Buchungsanlegung nicht gestartet.
 
 
 
@@ -60,4 +60,5 @@ Siehe [Prototyp](https://github.com/N4ims/hotel-system/wiki/Prototyp)
 ### Tests
 JUnit5 Unittests sind vorhanden und können ausgeführt werden.
 Dies kann z.B. durch Rechtsklick auf die den tests/java Ordner und auswählen des "Run 'All Tests'" Feldes gestartet werden.
+
 
