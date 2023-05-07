@@ -66,6 +66,42 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 
 ***
 
+## Use Case Dokument
+
+Name und ID: Rezeptionist sucht auf Anfrage eines Kunden ein freies Zimmer in einem bestimmten Zeitraum, ID1<br>
+Status: in Arbeit<br>
+Version: 1.0; Nikos Orth, Katharina Schlembach, Angelina Schwarzkopf, Lennart Schönen<br>
+Description: Rezeptionist kann im System nach Zimmern suchen, die für einen vorher angegebenen Zeitraum frei sind<br>
+Actors: Rezeptionist, Admin<br>
+
+Basic Flow:	
+1. Benutzer ruft das System auf
+2. Benutzer drück auf der linken Navigationsbar auf den Button Übersichtskalender
+3. Übersichtskalender erscheint. Er zeigt eine Übersicht über alle Zimmer und deren voreingestellten Buchungsstatus an
+4. Benutzer wählt über Filterfunktion aus, nach welchen Zimmerkriterien er suchen möchte: insbesondere Zeitraum, Anzahl Personen
+5. Benutzer klickt Checkbox an, dass nur im ausgewählten Zeitraum freie Zimmer angezeigt werden sollen
+6. Kalender, der vorher noch Buchungen für alle Zimmer angezeigt hat, zeigt den Zeitraum, der definiert wurde, markiert diesen farblich, und zeigt nur noch Zimmer an, die der Auswahl entsprechen
+7. Nutzer kann dem Kunden freie Zimmer präsentieren
+8. Use Case endet erfolgreich
+
+Trigger:	Rezeptionist erhält die Anfrage eines Kunden, ob es zu einem bestimmten Zeitraum noch ein freies Zimmer gibt
+
+Alternate Flow:	1. Nutzer kann nach Schritt 6 über Auswahlleiste nach Zimmertyp filtern, weiter bei Schritt 7
+2. Nutzer kann nach Rücksprache mit Kunden Zimmerdaten (Zeitraum, Anzahl der Personen) ändern, weiter bei Schritt 6
+
+Precondition:	Benutzer ist angemeldet
+		Der angemeldete Benutzer hat für den Use Case alle nötigen Rechte
+		Datenverbindung ist stabil
+
+Postcondition:	Unbelegte Zimmer gefunden
+
+Related Use Cases:	Nutzer kann sich Intervalle anzeigen lassen, zu denen Zimmer frei sind
+Zimmer in einem bestimmten Zeitraum auswählen/ anzeigen lassen
+
+
+
+***
+
 ## Schnittstelle
 Unsere Hotelsoftware verfügt über eine Schnittstelle zu dem Weingut von Herr und Frau Merlot. Dies bedeutet, dass wir bei entsprechendem Wunsch der Gäste Ihnen ein Weinpaket zur Verfügung stellen. <br>
 Im Detail funktioniert dies folgendermaßen:
