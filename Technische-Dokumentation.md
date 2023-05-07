@@ -22,7 +22,13 @@ Wenn man die ID einer Komponente im SceneBuilder in den "Properties" definiert, 
 Wenn man beim geladenen View "OverviewBookingView" nun auf den Button "Buchung anlegen" drückt, so wird die eine Scene mit dem View "BookingCreationView" generiert und die in der stage angezeigt. In diesem View befindet sich nun die Hauptfunktionalität des Prototypen. 
 
 Dem Nutzer werden im View verschiedenste Eingabe- und Auswahlfelder angezeigt.
-Beim Starten des Views werden für die Auswahlfelder "Zimmertypen" und "Verpflegungstypen" die verfügbaren Typen aus der Datenbank geladen. Diese Zugriffe geschehen durch den "BookingDataService", von dem beim erstellen des View eine Instanz generiert wird. Der Nutzer kann nun jeweils einen Zimmer- und Verpflegungstypen für die Buchung auswählen. Wählt er einen ein Check-In Datum, ein Check-Out Datum und einen Zimmertypen aus, so werden aus der Datenbank alle Zimmer vom ausgewählten Zimmertypen geladen, die in diesem Zeitraum noch komplett frei sind, bei denen also kein Tag im Zeitraum bereits verbucht ist.
+Beim Laden des Views werden in der "initialize()" Methode des Controllers "BookingViewControllers" handler für die UI Komponenten gesetzt und für die Auswahlfelder "Zimmertypen" und "Verpflegungstypen" die verfügbaren Typen aus der Datenbank geladen. Das Laden der Komponenten geschieht durch den "ContentLoader".
+Die Datenbankzugriffe geschehen durch den "BookingDataService", von dem beim Erstellen des View eine Instanz generiert wird. 
+
+Der Nutzer kann nun jeweils einen Zimmer- und Verpflegungstypen für die Buchung auswählen. Wählt er einen ein Check-In Datum, ein Check-Out Datum und einen Zimmertypen aus, so werden aus der Datenbank alle Zimmer vom ausgewählten Zimmertypen geladen und als Auswahlmöglichkeiten in die ChoiceBox "Zimmer" geladen, die in diesem Zeitraum noch komplett frei sind, bei denen also kein Tag im Zeitraum bereits verbucht ist.
+Wechselt man Check-In Datum, Check-Out Datum oder Zimmertyp, so werden erneut freie Zimmer aus der Datenbank geladen und die Auswahlmöglichkeiten der ChoiceBox "Zimmer" aktualisiert. Um die Typen nutzerfreundlich in den ChoiceBoxes darzustellen zu können, wird der jeweiligen ChoiceBox ein String- bzw. EntityConverter hinzugefügt, der die Objekte in ChoiceBoxen in übersichtliche Strings als Auswahlelemente in der ChoiceBox darstellt.
+
+Wenn nun auf den Button "Buchung erstellen" geklickt wird, so werden die
 
 
 
