@@ -111,7 +111,7 @@ type (varchar(255)): Der Name des Zimmertyps (z. B. Einzelzimmer, Doppelzimmer, 
 description (Text): Eine Beschreibung des Zimmertyps.
 number_of_beds (ganze Zahl): Die Anzahl der Betten im Zimmertyp.
 max_persons (ganze Zahl): Die maximale Anzahl von Gästen, die im Zimmertyp zugelassen sind.
-base_price (ganze Zahl): Der Grundpreis für den Zimmertyp.
+base_price (ganze Zahl): Der Grundpreis für den Zimmertyp in Cent
 size (ganze Zahl, Größe in m²): Die Größe des Zimmertyps in Quadratmetern.
 
 
@@ -134,7 +134,7 @@ amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verw
 > id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Verpflegungstyp.
 > type (varchar(255)): Der Name des Verpflegungstyps.
 > description (varchar(255)): Eine Beschreibung des Verpflegungstyps.
-> price (ganze Zahl, pro Tag und Person): Der Preis für die Verpflegungsart pro Tag und Person.
+> price (ganze Zahl, pro Tag und Person): Der Preis für die Verpflegungsart pro Tag und Person in Cent
 
 
 * `catering_bookings`: In dieser Tabelle werden Buchungen für Verpflegungsdienstleistungen erfasst.
@@ -153,6 +153,21 @@ amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verw
 > description (Text): Eine Beschreibung des Pakettyps.
 > price (ganze Zahl): Der Preis für die Paketart.
 > amount (ganze Zahl): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
+
+
+> 'package_bookings': Diese Tabelle beschreibt die verschiedenen Paketbuchungen die ein Nutzer für seinen Aufenthalt dazubuchen kann.
+
+> id (integer, primary key): Der eindeutige Bezeichner für einen Paketbuchnug.
+> package_type_id (integer): The foreign key referencing the package_types table, representing the package type associated with the booking.
+> room_booking_id (integer): The foreign key referencing the room_bookings table, representing the room booking associated with the package booking.
+> for_date (date, optional): The specific date for which the package is booked, if applicable.
+> timestamp (timestamp): The timestamp of when the package booking was made.
+
+
+> 'room_cleanings': This table stores information about room cleaning events.
+
+> id (integer, primary key): The unique identifier for a room cleaning.
+room
 
 
 
