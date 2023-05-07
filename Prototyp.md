@@ -33,14 +33,18 @@ Nun sollte der SQL Code ausgeführt werden und die Datenbank aufgesetzt und die 
 
 ## Prototyp einrichten
 ### Repository laden
-* Öffnen Sie sich die IDE (Integrated Development Environment).
-* Dazu empfehlen wir [IntelliJ](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC).
-* Öffnen Sie IntelliJ und drücken auf 'Projekt erstellen mit VCS'.
-* Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:.
+1. Öffnen Sie sich die IDE (Integrated Development Environment).
+2. Dazu empfehlen wir [IntelliJ](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC).
+3. Öffnen Sie IntelliJ und drücken auf 'Projekt erstellen mit VCS'.
+4. Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:.
 `https://github.com/N4ims/hotel-system.git`.
-* Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus..
+5. Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus..
 
-### Maven Plugin ausführen
+### Maven javafx:run Plugin ausführen
+1. Falls Ihnen IntelliJ nun vorschlägt, ein Maven Projekt aus dem Repository aufzusetzen, so stimmen sie dem zu.
+2. Öffnen Sie nach Laden des Repositories in IntelliJ die pom.xml und falls ihnen im Quelltextfenster ein "m" mit einem "Laden" Symbol angezeigt wird, so klicken Sie darauf. Dadurch Laden Sie die benötigten Dependencies ins Projekt.
+3. Klicken Sie nun auf der Navigationsleiste an der rechten Seite auf "Maven" und dann auf "Alle maven Projekte laden"
+4. Öffnen Sie nun die darunter liegende Ordnerstruktur "hotelsystem"->"Plugins"->"javafx" und lösen Sie mit einem Doppelklick "javafx:run" aus. Die Applikation sollte nun starten
 
 
 ***
