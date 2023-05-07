@@ -22,7 +22,10 @@ Wenn man die ID einer Komponente im SceneBuilder in den "Properties" definiert, 
 Wenn man beim geladenen View "OverviewBookingView" nun auf den Button "Buchung anlegen" drückt, so wird die eine Scene mit dem View "BookingCreationView" generiert und die in der stage angezeigt. In diesem View befindet sich nun die Hauptfunktionalität des Prototypen. 
 
 Dem Nutzer werden im View verschiedenste Eingabe- und Auswahlfelder angezeigt.
-Beim Starten des Views werden für die Auswahlfelder "Zimmertypen" und "Verpflegungstypen"
+Beim Starten des Views werden für die Auswahlfelder "Zimmertypen" und "Verpflegungstypen" die verfügbaren Typen aus der Datenbank geladen. Diese Zugriffe geschehen durch den "BookingDataService", von dem beim erstellen des View eine Instanz generiert wird. Der Nutzer kann nun jeweils einen Zimmer- und Verpflegungstypen für die Buchung auswählen. Wählt er einen ein Check-In Datum, ein Check-Out Datum und einen Zimmertypen aus, so werden aus der Datenbank alle Zimmer vom ausgewählten Zimmertypen geladen, die in diesem Zeitraum noch komplett frei sind, bei denen also kein Tag im Zeitraum bereits verbucht ist.
+
+
+
 
 
 
