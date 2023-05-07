@@ -120,6 +120,11 @@ Hat man diese Links geöffnet, werden alle einzelne Screens angezeigt. Möchte m
 
 <img width="1439" alt="image" src="https://user-images.githubusercontent.com/128059135/236671646-3a86a9d9-d9ed-4464-9a0d-9b1fb28e7ab5.png">
 
+<br>
+Auf dem UI Mockup für das Hotel gibt es zwei Flows, welche man bedienen kann. Um zwischen diesen zu wechseln, drückt man auf den jeweils anderen Flow. Der eine Flow beschreibt die Hotelsoftware, der andere Flow die App für die Reinigungskräfte.
+<img width="1434" alt="image" src="https://user-images.githubusercontent.com/128059135/236672087-136fed37-7002-4927-915e-c8f1ef434f62.png">
+
+
 
 ## UI für den Kunden
 Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Diese Website wird erst in späteren Versionen zur Verfügung stehen. Zurzeit ist es nur möglich Buchungen per Telefon oder vor Ort vorzunehmen. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden. [Figma UI Mockup für den Kunden](https://www.figma.com/file/hhO61RNBmAl3NCIWRuU5Ln/UI-für-den-Kunden?type=design&node-id=0-1&t=bfAbAQrmI9RoydTA-0)
