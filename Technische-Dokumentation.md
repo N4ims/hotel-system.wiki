@@ -164,6 +164,43 @@ amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verw
 > timestamp (timestamp): Der Zeitpunkt an dem das Paket gebucht wurde.
 
 
+* `room_cleanings`: Diese Tabelle speichert Informationen über Zimmerreinigungsereignisse.
+
+> id (integer, primary key): Die eindeutige Kennung für eine Zimmerreinigung.
+> room_id (integer): Der Fremdschlüssel, der auf die Tabelle "rooms" verweist und das gereinigte Zimmer repräsentiert.
+> cleaning_personnel_id (integer): Der Fremdschlüssel, der auf die Tabelle "users" verweist und das Reinigungspersonal repräsentiert.
+> date (date): Das Datum der Zimmerreinigung.
+> start_time (timestamp): Die Startzeit der Zimmerreinigung.
+> end_time (timestamp, optional): Die Endzeit der Zimmerreinigung, leer, wenn die Reinigung noch aktiv ist.
+> cleaning_type_id (integer): Der Fremdschlüssel, der auf die Tabelle "cleaning_type" verweist und den Reinigungstyp repräsentiert.
+> cleaning_type (Reinigungsarten): Diese Tabelle speichert Informationen über verschiedene Reinigungsarten.
+> id (integer, primary key): Die eindeutige Kennung für einen Reinigungstyp.
+> type (varchar(255)): Der Name des Reinigungstyps.
+> description (text): Eine Beschreibung des Reinigungstyps.
+
+
+* `users`: Diese Tabelle speichert Informationen über Benutzer der Hotelbuchungssoftware, wie Mitarbeiter oder Reinigungspersonal.
+
+> id (integer, primary key): Die eindeutige Kennung für einen Benutzer.
+> first_name (String): Der Vorname des Benutzers.
+> last_name (String): Der Nachname des Benutzers.
+> email (String, optional): Die E-Mail-Adresse des Benutzers, nur erforderlich für die Möglichkeit, das Passwort per E-Mail zurückzusetzen.
+> telephone_number (String, optional): Die Telefonnummer des Benutzers.
+> password (String, hashed): Das gehashte Passwort des Benutzers.
+> security_question_answer (String, hashed): Die gehashte Antwort auf die Sicherheitsfrage des Benutzers.
+> user_role_id (integer): Der Fremdschlüssel, der auf die Tabelle "user_roles" verweist und die Rolle des Benutzers repräsentiert.
+
+
+* `user_roles`: Diese Tabelle speichert Informationen über verschiedene Benutzerrollen in der Hotelbuchungssoftware.
+> id (integer, primary key): Die eindeutige Kennung für eine Benutzerrolle.
+> role (String): Der Name der Benutzerrolle.
+> description (String, optional): Eine Beschreibung der Benutzerrolle.
+> courses (Kurse): Diese Tabelle speichert Informationen über Kurse oder Aktivitäten, die vom Hotel angeboten werden.
+> id (integer, primary key): Die eindeutige Kennung für einen Kurs.
+> name (varchar(255)): Der Name des Kurses.
+> description (text): Eine Beschreibung des Kurses.
+> price (varchar(255)): Der Preis für den Kurs.
+> tutor_id (varchar(255)): Der Fremdschlüssel, der auf die Tabelle "tutors" verweist und den Kursleiter repräsentiert.
 
 
 
