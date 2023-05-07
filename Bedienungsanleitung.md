@@ -86,7 +86,8 @@ Basic Flow:
 
 Trigger:	Rezeptionist erhält die Anfrage eines Kunden, ob es zu einem bestimmten Zeitraum noch ein freies Zimmer gibt
 
-Alternate Flow:	1. Nutzer kann nach Schritt 6 über Auswahlleiste nach Zimmertyp filtern, weiter bei Schritt 7<br>
+Alternate Flow:<br>
+1. Nutzer kann nach Schritt 6 über Auswahlleiste nach Zimmertyp filtern, weiter bei Schritt 7<br>
 2. Nutzer kann nach Rücksprache mit Kunden Zimmerdaten (Zeitraum, Anzahl der Personen) ändern, weiter bei Schritt 6
 
 Precondition:	Benutzer ist angemeldet
