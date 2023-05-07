@@ -1,10 +1,15 @@
-## Willkommen auf der Wiki Seite des Hotel Systems!
+## Willkommen auf der Wiki Seite des  Techlodge Hotelsystems!
 
 Hier finden Sie alle weiteren Informationen zum System, genauer Folgendes: 
 
 ***
+* Github Branches
+> In den verschiedenen Branches liegen die verschiedenen Resourcen zum System. Hierbei sind zu erwähnen
+> * `main` Hier liegt der ausführbare Prototyp des Projekts
+> * `data-architecture` Hier liegt alles rund ums Thema Datenarchitektur. Das Datenschema und die SQL Datei zum Erstellen der Datenbank
+> * `models` Hier liegen Diagramme und Modelle, die das System beschreiben
+> * `mockups` Hier liegen die UI Mockups
 
-*Vorwort und Beschreibung des Hotels*
 
 * [Bedienungsanleitung](https://github.com/N4ims/hotel-system/wiki/Bedienungsanleitung)
 > * Spezifikation und Darstellung der Use-Cases
