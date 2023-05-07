@@ -155,19 +155,16 @@ amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verw
 > amount (ganze Zahl): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
 
 
-> 'package_bookings': Diese Tabelle beschreibt die verschiedenen Paketbuchungen die ein Nutzer für seinen Aufenthalt dazubuchen kann.
+> 'package_bookings': Diese Tabelle beschreibt die verschiedenen Paketbuchungen die ein Nutzer für seinen Aufenthalt dazubuchen kann. Z.B ein Wellnesspaket oder ein Weinpaket.
 
 > id (integer, primary key): Der eindeutige Bezeichner für einen Paketbuchnug.
-> package_type_id (integer): The foreign key referencing the package_types table, representing the package type associated with the booking.
-> room_booking_id (integer): The foreign key referencing the room_bookings table, representing the room booking associated with the package booking.
-> for_date (date, optional): The specific date for which the package is booked, if applicable.
-> timestamp (timestamp): The timestamp of when the package booking was made.
+> package_type_id (integer): Der Fremdschlüssel, der auf die Tabelle package_types verweist und die mit der Buchung verbundene Paketart darstellt.
+> room_booking_id (integer): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Paketbuchung verbundene Raumbuchung darstellt.
+> for_date (date, optional): Das konkrete Datum, für das das Paket gebucht wird. Hier muss kein Datum angegeben werden, weil nicht alle
+> timestamp (timestamp): Der Zeitpunkt an dem das Paket gebucht wurde.
 
 
-> 'room_cleanings': This table stores information about room cleaning events.
 
-> id (integer, primary key): The unique identifier for a room cleaning.
-room
 
 
 
