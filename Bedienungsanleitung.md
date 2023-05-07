@@ -180,18 +180,26 @@ Im folgenden wird die Benutzeroberfläche des Systems für den Administrator des
 
 
 ### **Login Falsch**<br>
-Diese Seite zeigt symbolisch was passiert wenn man sich mit seinem falschen Benutzernamen beziehungsweise Passwort anmelden möchte. Drückt man auf den Button "Login" gelangt man auf die Seite "Login Falsch Warnung".
+Diese Seite zeigt symbolisch was passiert wenn man sich mit seinem falschen Benutzernamen beziehungsweise Passwort anmelden möchte. Drückt man auf den Button "Login" gelangt man auf die Seite "Login Falsch Warnung".<br>
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/128059135/236660943-a0c4227d-7d0f-44f4-b0b0-9eab50ddd6d7.png">
+
 
 ### **Login Falsch Warnung**<br>
 Diese Seite zeigt einem, dass man bei falscher Eingabe des Benutzernamens beziehungsweise Passworts einen neuen Versuch starten muss, um sich anzumelden.
-Über einen Klick auf "Versuchen Sie es erneut" wird man zurück auf die Seite "Login" navigiert. Über einen Klick auf "Passwort vergessen" gelangt man auf die Seite "Passwort vergessen".
+Über einen Klick auf "Versuchen Sie es erneut" wird man zurück auf die Seite "Login" navigiert. Über einen Klick auf "Passwort vergessen" gelangt man auf die Seite "Passwort vergessen".<br>
+<img width="298" alt="image" src="https://user-images.githubusercontent.com/128059135/236660979-a57ebf05-6a53-4baf-8898-a6d414f54ead.png">
+
 
 ### **Login**<br>
-Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen".
+Dies ist die Startseite des Systems, wenn der Admin auf jenes zugreifen möchte. In das obere Feld muss der Admin seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Übersichtskalender frei". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen".<br>
+<img width="296" alt="image" src="https://user-images.githubusercontent.com/128059135/236661007-dd217f6a-4f4a-4db8-9fc4-e8300931b68b.png">
+
 
 ### **Passwort vergessen**<br>
 Auf diese Seite stößt der Benutzer des Systems, wenn er auf der Seite "Login" auf den Schriftzug "Passwort vergessen" gedrückt hat. <br>
-Auf dieser Seite hat er dann zwei Felder auszufüllen. Zum einen den Mädchennamen seiner Mutter und zum anderen seine Emailadresse. Wenn er beide Felder ausgefüllt hat, kann er auf den Button "Zurücksetzen" drücken. In diesem Moment bekommt der Benutzer des Systems auf seine angegebene Emailadresse einen Link, über welchen er sein Passwort zurücksetzen kann. Dieser Prozess ist nicht Bestandteil des UI Mockups. Wenn man auf den Button "Zurücksetzen" drückt, gelangt man ebenfalls auf die Seite "Login" zurück. Unten links auf der Seite befindet sich ein Pfeilsymbol. Wenn man dieses drückt, wird man ebenfalls zurück auf die Seite "Login" navigiert.
+Auf dieser Seite hat er dann zwei Felder auszufüllen. Zum einen den Mädchennamen seiner Mutter und zum anderen seine Emailadresse. Wenn er beide Felder ausgefüllt hat, kann er auf den Button "Zurücksetzen" drücken. In diesem Moment bekommt der Benutzer des Systems auf seine angegebene Emailadresse einen Link, über welchen er sein Passwort zurücksetzen kann. Dieser Prozess ist nicht Bestandteil des UI Mockups. Wenn man auf den Button "Zurücksetzen" drückt, gelangt man ebenfalls auf die Seite "Login" zurück. Unten links auf der Seite befindet sich ein Pfeilsymbol. Wenn man dieses drückt, wird man ebenfalls zurück auf die Seite "Login" navigiert.<br>
+<img width="298" alt="image" src="https://user-images.githubusercontent.com/128059135/236661017-8106bb63-0ca1-4671-8f6e-882129b4100a.png">
+
 
 ### **Übersichtskalender frei**<br>
 Diese Seite stellt die Startseite dar, wenn der Benutzer des Systems sich erfolgreich angemeldet hat. Auf der linken Seite befindet sich die Navigationsleiste, über welche der Benutzer auf die verschiedenen Punkte gelangen kann. Dies bedeutet, wenn er eines der Wörter "Räume", "Gäste", "Putzkalender", "Einstellungen" oder "Mitarbeiter" drückt, wird er auf die passende Seite navigiert. Unten links hat befindet sich ein Button "Logout". Drückt der Benutzer auf diesen, gelangt er wieder auf den Startbildschirm "Login". <br>
@@ -199,11 +207,15 @@ Im rechten Bereich der Seite ist eine Übersicht über alle freien Zimmer in dem
 Über die obere Leiste hat der Benutzer die Möglichkeit nach verschiedenen Eigenschaften von den Zimmern zu filtern. Dies bedeutet, das er zwischen den verschiedenen Zimmertypen wechseln kann, indem er auf den Pfeil neben dem Wort "Einzelzimmer" drückt. Dieser Prozess ist nicht Bestandteil des UI Mockups. Über die Buttons, in welchen jeweils ein Datum eingetragen ist, kann der Benutzer den Zeitraum auswählen, in welchem er nach Zimmern suchen möchte. Auch hier dienen die Pfeile dazu den passenden Zeitraum auszuwählen. Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups. Weiter gibt es den Button "frei". Über diesen kann der Benutzer sowohl nach freien, als auch belegten Zimmern in dem Hotel filtern. Drückt der Benutzer auf den Pfeil, wird er auf die Seite "Übersichtskalender frei Filter" geleitet. <br>
 Oben in der Leiste befindet sich ein Feld namens "Suche nach Buchungs-ID". Wenn der Benutzer in jenes Feld eine Buchungs-ID eingibt, wird ihm das Zimmer, welches der Buchungs-ID zugeordnet ist, angezeigt. Dieser Prozess ist nicht Bestandteil des UI-Mockups. Rechts auf der Seite oben befindet sich ein Button mit einem Plussymbol. Wird dieses gedrückt, hat der Benutzer die Möglichkeit eine neue Buchung anzulegen. Der Benutzer wird auf die Seite "Buchung anlegen Paypal" navigiert.<br>
 Im unteren Bereich befinden sich verschiedene Jahre, mit der Vorauswahl 2023, was sich an dem blau hervorgehobenen Feld erkennen lässt. Unten drunter sind die verschiedenen Monate gelistet, mit der Vorauswahl April, ebenfalls blau hervorgehoben. Der ausgewählte Zeitraum lässt sich an den farblich hervorgehobenen Tage erkennen. Über diese drei beschriebenen Zeilen lässt sich ebenfalls, der Zeitraum bestimmen, in welchem der Benutzer des Systems nach einem Zimmer suchen möchte. Dies kann er über das Anklicken auf ein Jahr, Monat beziehungsweise Zahlen/Daten tun. Dieser Prozess ist nicht Bestandteil des UI Mockups.<br>
-Im linken unteren Bereich werden bei getroffener Auswahl an Zimmertyp, Daten und freiem Zustand, alle freien Zimmer angezeigt, die in diesem Zeitraum nicht belegt sind.
+Im linken unteren Bereich werden bei getroffener Auswahl an Zimmertyp, Daten und freiem Zustand, alle freien Zimmer angezeigt, die in diesem Zeitraum nicht belegt sind.<br>
+<img width="340" alt="image" src="https://user-images.githubusercontent.com/128059135/236661032-fb3c7ffd-038d-4267-9cba-081c8b405871.png">
+
 
 ### **Übersichtskalender frei Filter**<br>
 Möchte der Benutzer sich alle belegten Zimmer des Hotels gefiltert nach Zimmertyp und Datum anzeigen, wird er auf diese Seite navigiert, wo er die Auswahl zwischen "frei" und "belegt" hat.<br>
-Ansonsten sind alle Funktionen und Eigenschaften identisch zu denen auf der Seite "Übersichtskalender frei".
+Ansonsten sind alle Funktionen und Eigenschaften identisch zu denen auf der Seite "Übersichtskalender frei".<br>
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/128059135/236661162-3c74a136-5b7c-4c21-ad30-d86b7091a3ba.png">
+
 
 ### **Übersichtskalender belegt**<br>
 Diese Seite zeigt dem Benutzer alle belegten Zimmer in dem gefilterten Zeitraum an.<br>
@@ -211,67 +223,108 @@ Auf der linken Seite befindet sich die Navigationsleiste, über welche der Benut
 Über die obere Leiste hat der Benutzer die Möglichkeit nach verschiedenen Eigenschaften von den Zimmern zu filtern. Dies bedeutet, das er zwischen den verschiedenen Zimmertypen wechseln kann, indem er auf den Pfeil neben dem Wort "Einzelzimmer" drückt. Dieser Prozess ist nicht Bestandteil des UI Mockups. Über die Buttons, in welchen jeweils ein Datum eingetragen ist, kann der Benutzer den Zeitraum auswählen, in welchem er nach Zimmern suchen möchte. Auch hier dienen die Pfeile dazu den passenden Zeitraum auszuwählen. Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups.<br>
 Rechts befindet sich ein Plussymbol. Über dieses lässt sich eine neue Buchung hinzufügen. Der Benutzer gelangt so auf die Seite "Buchung anlegen Paypal".
 Im unteren Bereich befinden sich verschiedene Jahre, mit der Vorauswahl 2023, was sich an dem blau hervorgehobenen Feld erkennen lässt. Unten drunter sind die verschiedenen Monate gelistet, mit der Vorauswahl April, ebenfalls blau hervorgehoben. Der ausgewählte Zeitraum lässt sich an den farblich hervorgehobenen Tage erkennen. Über diese drei beschriebenen Zeilen lässt sich ebenfalls, der Zeitraum bestimmen, in welchem der Benutzer des Systems nach einem Zimmer suchen möchte. Dies kann er über das Anklicken auf ein Jahr, Monat beziehungsweise Zahlen/Daten tun. Dieser Prozess ist nicht Bestandteil des UI Mockups.<br>
-Alle Zimmer, welche zur Zeit belegt sind, werden auf der linken Seite angezeigt. Nebendran sind die zu diesem Zeitpunkt eingecheckten Personen gelistet. Drückt man auf eine dieser Personen drauf, werden einem auf der Seite "Buchung bearbeiten" die Buchungsdetails angezeigt. Möchte der Administrator eine Buchung löschen, kann er dies über das rechte Mülleimer Symbol machen.
+Alle Zimmer, welche zur Zeit belegt sind, werden auf der linken Seite angezeigt. Nebendran sind die zu diesem Zeitpunkt eingecheckten Personen gelistet. Drückt man auf eine dieser Personen drauf, werden einem auf der Seite "Buchung bearbeiten" die Buchungsdetails angezeigt. Möchte der Administrator eine Buchung löschen, kann er dies über das rechte Mülleimer Symbol machen.<br>
+<img width="486" alt="image" src="https://user-images.githubusercontent.com/128059135/236661138-b77fe399-d370-4198-ab3b-eded1f37ca63.png">
+
 
 ### **Übersichtskalender belegt und gelöscht R14**<br>
-Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.<br>
+<img width="545" alt="image" src="https://user-images.githubusercontent.com/128059135/236661203-1fe95b89-a610-41ce-a2e1-c03f5ee71e6c.png">
+
 
 ### **Übersichtskalender belegt und gelöscht Antonio**<br>
-Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Übersichtskalender belegt". Auf diese Seite gelangt man, sobald man eine Buchung auf der Seite "Übersichtskalender belegt" gedrückt hat.<br>
+<img width="544" alt="image" src="https://user-images.githubusercontent.com/128059135/236661217-7bf018cc-6911-494b-9af1-baf98986eb8a.png">
+
 
 ### **Buchung bearbeiten**<br>
 Auf dieser Seite lässt sich die Buchung bearbeiten. Die Navigationsleiste auf der linken Seite verfügt über die gleichen Funktionen wie in den Seiten zuvor bereits beschrieben. In den oberen Feldern lässt sich das Datum ändern, indem man in dem Kalender neue Daten auswählt. Rechts ist ein Feld "Einzelzimmer". Über den Schriftzug "hier Übersicht Einzelzimmer" gelangt man auf die Seite "Einzelzimmer Beschreibung Buchung". Weiter lässt sich die Raumnummer, Anzahl der Erwachsenen und Kinder, sowie die Art der Verpflegung und das Zusatzpaket anpassen, indem man in den passenden Feldern über den Pfeil die Auswahl ändert. Dieser Prozess ist nicht Bestandteil des UI Mockups.<br>
-In dem unteren Bereich der Seite lassen sich die persönlichen Daten von dem Kunden anpassen, in dem man durch ein Klick in das Feld und die anschließende Bearbeitung dessen, die Kundendaten verändert. Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups. Auf der rechten Seite wird die ausgewählte Zahlungsart angezeigt, welche sich wie die Kundendaten verändern lässt, was nicht Bestandteil des UI Mockups ist. Möchte der Admin des Systems im Anschluss die Buchung speichern, gibt es einen Button unten rechts "Buchung speichern". Die möglichen Änderungen werden übernommen und der Kunde gelangt auf die Seite "Übersichtskalender belegt".
+In dem unteren Bereich der Seite lassen sich die persönlichen Daten von dem Kunden anpassen, in dem man durch ein Klick in das Feld und die anschließende Bearbeitung dessen, die Kundendaten verändert. Dieser Prozess ist ebenfalls nicht Bestandteil des UI Mockups. Auf der rechten Seite wird die ausgewählte Zahlungsart angezeigt, welche sich wie die Kundendaten verändern lässt, was nicht Bestandteil des UI Mockups ist. Möchte der Admin des Systems im Anschluss die Buchung speichern, gibt es einen Button unten rechts "Buchung speichern". Die möglichen Änderungen werden übernommen und der Kunde gelangt auf die Seite "Übersichtskalender belegt".<br>
+<img width="547" alt="image" src="https://user-images.githubusercontent.com/128059135/236661182-eafe7eb4-6c17-4ad1-966b-8b8f49f2c69e.png">
+
 
 ### **Einzelzimmer Beschreibung Buchung**<br>
-Auf dieser Seite bekommt man Informationen über das Zimmer, welches ein Gast gebucht hat. Über ein Klick auf eines der Wörter auf der linken Navigationsleiste lässt es auf die verschiedenen Seiten navigieren. Rechts oben auf der Seite ist ein Pfeil nach links, über welchen man zurück zur Seite "Buchung bearbeiten" kommt. Unter den Bildern vom Zimmer gibt es die Möglichkeit auf Preise zu drücken, wodurch man auf die Seite "Einzelzimmer Preise" navigiert wird.
+Auf dieser Seite bekommt man Informationen über das Zimmer, welches ein Gast gebucht hat. Über ein Klick auf eines der Wörter auf der linken Navigationsleiste lässt es auf die verschiedenen Seiten navigieren. Rechts oben auf der Seite ist ein Pfeil, der nach links ausgerichtet ist, über welchen man zurück zur Seite "Buchung bearbeiten" kommt. Unter den Bildern vom Zimmer gibt es die Möglichkeit auf Preise zu drücken, wodurch man auf die Seite "Einzelzimmer Beschreibung Buchung Preis" navigiert wird.<br>
+<img width="545" alt="image" src="https://user-images.githubusercontent.com/128059135/236661230-f22db30f-4f5f-4f92-ba94-9f0d0c326d26.png">
+
+### **Einzelzimmer Beschreibung Buchung Preis**<br>
+Auf dieser Seite bekommt man bei der Buchung eine Übersicht über die Preise für das ausgewählte Zimmer. Über den Pfeil oben rechts zurück kommt man wieder auf die Seite "Buchung bearbeiten". Drückt man auf "Beschreibung", wird man auf die Seite "Einzelzimmer Bescheibung Buchung" navigiert.<br>
+<img width="493" alt="image" src="https://user-images.githubusercontent.com/128059135/236661426-b7a0765d-fa6f-4a37-9a33-5ae7896dee78.png">
+
+
 
 ### **Buchung anlegen Paypal**<br>
 Auf dieser Seite hat der Admin des Systems die Möglichkeit eine Buchung anzulegen. Auf der linken Navigationsleiste wird man durch ein Klick auf das jeweilige Wort auf die dazugehörige Seite navigiert. Rechts kann der Benutzer das Check-in sowie das Check-out Datum für die neue Buchung festlegen. Dies bedeutet, dass er entweder zwei Daten in dem Kalender anklickt oder in dem Feld Check-in sowie Check-out ein Datum hineinschreibt. Ebenso hat er die Möglichkeit den Raumtyp auszuwählen, in dem er auf das entsprechende Feld drückt. Diese beiden Prozesse sind nicht Bestandteil des UI Mockups. Weiter kann der Admin die Raumnummer, sowie die Anzahl der Erwachsenen und der Kinder bestimmen. Er hat zusätzlich die Möglichkeit ein Verpflegungspaket für den Gast anzugeben sowie ob und welches Weinpaket der Gast haben möchte. <br>
 Dies beschreibt unsere Schnittstelle zu der Gruppe Merlot, die eine Software für ein Weingut entwickeln. Wenn man auf das Feld "Paket" drückt, dann erscheint ein Feld mit einer Auswahlseite, welchen Wein man bestellen möchte. Dies ist nicht Bestandteil des Mockups. Sobald der Admin die Buchung abgeschlossen hat, wird automatisch eine Mail an das Weingut geschickt, bei welchem das Hotel den entsprechenden Wein bestellt. Diese Mail beinhaltet den Wein der angefordert wurde, und den Zeitpunkt zu welchem der Wein benötigt wird, sprich das Anreisedatum des Gastes. Sobald das Weingut eine Nachricht vom Hotel mit dem georderten Wein erhalten hat, verschickt es den bestellten Wein zwei Tage vorm benötigten Zeitpunkt zum Hotel.<br> Im unteren Bereich muss der Admin den Vor- sowie Nachnamen des Gastes eintragen, sein Geburtsdatum, seine Handynummer, Emailadresse, und den Wohnort. Auf der rechten Seite kann er die passende Bezahlmethode für den Gast auswählen. Möchte er mit Paypal zahlen, sind bereits die Daten des Hotels angegeben, an wen der Gast das Geld schicken kann. Er könnte aber auch den QR Code scannen und erhält somit auch direkt gleich alle nötigen Informationen für die Zahlung. Eine andere Zahlungsmethode kann der Admin auwählen, indem er auf "Überweisung" beziehungsweise "Vor Ort" drückt. Über den Button "Als Zahlungsart festlegen" bestätigt der Benutzer das Systems, dass das die gewählte Zahlmethode vom Kunden ist.<br> 
-Sind alle Daten vollständig, so muss der Admin zum Schluss noch auf den Button Buchung anlegen drücken. In diesem Moment wird die Buchung in das System hinzugefügt.
+Sind alle Daten vollständig, so muss der Admin zum Schluss noch auf den Button Buchung anlegen drücken. In diesem Moment wird die Buchung in das System hinzugefügt.<br>
+<img width="337" alt="image" src="https://user-images.githubusercontent.com/128059135/236661058-d0048ab2-3d87-4b50-9c43-67cc52a51b6b.png">
+
 
 ### **Buchung anlegen Überweisung**<br>
-Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier eine Überweisung als Zahlungsmethode ausgewählt ist. Diese beinhaltet den Zahlungsempfänger, dessen IBAN und einen Verwendungszweck, der noch ausgefüllt werden muss.
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier eine Überweisung als Zahlungsmethode ausgewählt ist. Diese beinhaltet den Zahlungsempfänger, dessen IBAN und einen Verwendungszweck, der noch ausgefüllt werden muss.<br>
+<img width="607" alt="image" src="https://user-images.githubusercontent.com/128059135/236661110-a756e583-b056-4210-8e07-7f0d22168fac.png">
+
 
 ### **Buchung anlegen vor Ort**<br>
-Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier als Zahlungsmethode "vor Ort"ausgewählt ist.
+Diese Seite verfügt über die gleichen Funktionen wie die Seite "Buchung anlegen Paypal". Der einzige Unterschied ist, dass hier als Zahlungsmethode "vor Ort"ausgewählt ist.<br>
+<img width="609" alt="image" src="https://user-images.githubusercontent.com/128059135/236661123-1eab265a-bf86-483b-9ce9-c0312124398c.png">
+
 
 ### **Error Buchung anlegen**<br>
-Diese Seite zeigt ein Beispiel, was passiert wenn man eine ungültige Buchung auf Grund von zum Beispiel ungültigen Schriftzeichen anlegen möchte. Auf dieser Seite ist zu erkennen, dass die Handynummer zwei ungültige Zeichen enthält. Drückt der User auf Buchung anlegen, gelangt er auf die Seite "Errormeldung".
+Diese Seite zeigt ein Beispiel, was passiert wenn man eine ungültige Buchung auf Grund von zum Beispiel ungültigen Schriftzeichen anlegen möchte. Auf dieser Seite ist zu erkennen, dass die Handynummer zwei ungültige Zeichen enthält. Drückt der User auf Buchung anlegen, gelangt er auf die Seite "Errormeldung".<br>
+<img width="495" alt="image" src="https://user-images.githubusercontent.com/128059135/236661439-97f38faf-b338-4f2f-8ae3-1cb091d19f15.png">
+
 
 ### **Errormeldung**<br>
-Diese Seite zeigt einem eine Fehlermeldung an, wenn zuvor ungültige Daten bei der Buchung eingetragen wurden. Drückt man auf den Pfeil gelangt man auf die Seite "Error Buchung anlegen Fehler Anzeige".
+Diese Seite zeigt einem eine Fehlermeldung an, wenn zuvor ungültige Daten bei der Buchung eingetragen wurden. Drückt man auf den Pfeil gelangt man auf die Seite "Error Buchung anlegen Fehler Anzeige".<br>
+<img width="494" alt="image" src="https://user-images.githubusercontent.com/128059135/236661452-1d27578a-b4c7-4dbd-a205-b107f3fc54bd.png">
+
 
 ### **Error Buchung anlegen Fehler Anzeige**<br>
-Auf dieser Seite wird einem angezeigt, wo genau der Fehler gemacht wurde. Dies wird durch einen roten Unterstrich markiert. Sobald man diesen verbessert hat, kann man auf "Buchung anlegen" drücken, und die Buchung wird angelegt. Dieser Prozess ist nicht Bestandteil des UI Mockups. Andernfalls kann man als Benutzer des Systems auf den Pfeil oben rechts in der Ecke drücken und gelangt zurück auf die Seite "Buchung anlegen Überweisung".
+Auf dieser Seite wird einem angezeigt, wo genau der Fehler gemacht wurde. Dies wird durch einen roten Unterstrich markiert. Sobald man diesen verbessert hat, kann man auf "Buchung anlegen" drücken, und die Buchung wird angelegt. Dieser Prozess ist nicht Bestandteil des UI Mockups. Andernfalls kann man als Benutzer des Systems auf den Pfeil oben rechts in der Ecke drücken und gelangt zurück auf die Seite "Buchung anlegen Überweisung".<br>
+<img width="493" alt="image" src="https://user-images.githubusercontent.com/128059135/236661461-3d5c4a46-2de1-4ff5-896c-fccc9bd3d232.png">
+
 
 ### **Räume**<br>
-Diese Seite bietet eine Übersicht über die verfügbaren Räume in dem Hotel. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts sind alle Zimmer aufgelistet mit grundlegenden Eigenschaften, die das Hotel anbietet dargestellt. Die Funktionen, welche dem Benutzer des Systems zur Verfügung stehen sind, dass er auf das Stiftsymbol neben dem jeweiligen Raumnamen drücken kann. So wird er auf die Seite "Einzelzimmer Beschreibung" navigiert.
+Diese Seite bietet eine Übersicht über die verfügbaren Räume in dem Hotel. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts sind alle Zimmer aufgelistet mit grundlegenden Eigenschaften, die das Hotel anbietet dargestellt. Die Funktionen, welche dem Benutzer des Systems zur Verfügung stehen sind, dass er auf das Stiftsymbol neben dem jeweiligen Raumnamen drücken kann. So wird er auf die Seite "Einzelzimmer Beschreibung" navigiert.<br>
+<img width="590" alt="image" src="https://user-images.githubusercontent.com/128059135/236661479-9c4a0078-6b3d-4b87-91e6-e099efe4f7e8.png">
+
 
 ### **Einzelzimmer Beschreibung**<br>
-Diese Seite beinhaltet alle Informationen zu dem ausgewählten Zimmer. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts ist ein Überblick zu dem jeweiligen Zimmer. Nebenan ist ein Pfeilsymbol über welches sich die Bilder bearbeiten lassen. Dies ist nicht Bestandteil des UI Mockups. Im unteren Teil ist eine Beschreibung zu dem Zimmer, welche man ebenfalls bearbeiten kann. Über ein Klick auf den Button "speichern" gelangt man zurück auf die Seite "Einzelzimmer Beschreibung". Drückt man auf das Wort "Preise" wird man auf die Seite "Einzelzimmer Preise" navigiert. Drückt man auf das Plussymbol nebenan, kann man eine weitere Kategorie hinzufügen, zu welcher das Zimmer Informationen bereithält. Wenn man auf den Stift neben der Beschreibung drückt, kann man diese bearbeiten.
+Diese Seite beinhaltet alle Informationen zu dem ausgewählten Zimmer. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts ist ein Überblick zu dem jeweiligen Zimmer. Nebenan ist ein Pfeilsymbol über welches sich die Bilder bearbeiten lassen. Dies ist nicht Bestandteil des UI Mockups. Im unteren Teil ist eine Beschreibung zu dem Zimmer, welche man ebenfalls bearbeiten kann. Über ein Klick auf den Button "speichern" gelangt man zurück auf die Seite "Einzelzimmer Beschreibung". Drückt man auf das Wort "Preise" wird man auf die Seite "Einzelzimmer Preise" navigiert. Drückt man auf das Plussymbol nebenan, kann man eine weitere Kategorie hinzufügen, zu welcher das Zimmer Informationen bereithält. Wenn man auf den Stift neben der Beschreibung drückt, kann man diese bearbeiten.<br>
+<img width="442" alt="image" src="https://user-images.githubusercontent.com/128059135/236661485-59942868-277d-47bc-923d-c9b58429e718.png">
+
 
 ### **Einzelzimmer Preise**<br>
-Diese Seite beinhaltet alle Preisinformationen zu dem ausgewählten Zimmer. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts ist ein Überblick zu dem jeweiligen Zimmer. Nebenan ist ein Pfeilsymbol über welches sich die Bilder bearbeiten lassen. Dies ist nicht Bestandteil des UI Mockups. Im unteren Teil sind die Preise zu dem Zimmer gelistet, welche man ebenfalls bearbeiten kann. Über ein Klick auf den Button "speichern" gelangt man zurück auf die Seite "Einzelzimmer Beschreibung". Drückt man auf das Wort "Beschreibung" wird man auf die Seite "Einzelzimmer Beschreibung" navigiert. Wenn man auf den Stift neben der Preisübersicht drückt, kann man diese bearbeiten.
+Diese Seite beinhaltet alle Preisinformationen zu dem ausgewählten Zimmer. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. Rechts ist ein Überblick zu dem jeweiligen Zimmer. Nebenan ist ein Pfeilsymbol über welches sich die Bilder bearbeiten lassen. Dies ist nicht Bestandteil des UI Mockups. Im unteren Teil sind die Preise zu dem Zimmer gelistet, welche man ebenfalls bearbeiten kann. Über ein Klick auf den Button "speichern" gelangt man zurück auf die Seite "Einzelzimmer Beschreibung". Drückt man auf das Wort "Beschreibung" wird man auf die Seite "Einzelzimmer Beschreibung" navigiert. Wenn man auf den Stift neben der Preisübersicht drückt, kann man diese bearbeiten.<br>
+<img width="446" alt="image" src="https://user-images.githubusercontent.com/128059135/236661495-b5d71a54-a2d8-43c3-9366-e74b28de80e4.png">
+
 
 ### **Räume Dashboard Besetzt**<br>
 Diese Seite bietet eine Gesamtübersicht gefiltert nach Besetzten und unbesetzten Zimmern. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. <br>
 Rechts auf dem Dashboard lässt sich in dem obersten Feld ein Datum auswählen, für welches man eine Übersicht haben möchte. Drückt man auf den Pfeil neben dem ausgewählten Datum, wird ein Kalender ausgeklappt und man kann das Datum ändern. Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts nebenan ist die Vorauswahl auf besetzte Zimmer getroffen. Drückt man hier auf den Pfeil, wird man auf die Seite "Räume Dashboard Anzahl Filter" navigiert.<br>
-Unten drunter befindet sich eine Übersicht über die besetzten und freien Zimmer in dem Hotel. Rechts unten sind alle Zimmer, gefiltert auf besetzt und frei, in Form eines Kreisdiagramms zusammengefasst.
+Unten drunter befindet sich eine Übersicht über die besetzten und freien Zimmer in dem Hotel. Rechts unten sind alle Zimmer, gefiltert auf besetzt und frei, in Form eines Kreisdiagramms zusammengefasst.<br>
+<img width="446" alt="image" src="https://user-images.githubusercontent.com/128059135/236661507-8dc32a14-580d-466b-9cf2-6e5817d3ee8f.png">
+
 
 
 ### **Räume Dashboard Besetzt Filter**<br>
-Auf dieser Seite kann man neben dem Navigieren auf andere Seiten über die Navigationsleiste lediglich den Status auf eine Übersicht für geputzte Zimmer sich anzeigen lassen. Hierfür drückt man auf das Kästchen neben dem Wort "Geputzt" neben der Dropdownauswahl. Somit wird ein Haken gesetzt (bereits im UI Mockup geschehen) und man wird auf die Seite "Räume Dashboard Putzen" navigiert.
+Auf dieser Seite kann man neben dem Navigieren auf andere Seiten über die Navigationsleiste lediglich den Status auf eine Übersicht für geputzte Zimmer sich anzeigen lassen. Hierfür drückt man auf das Kästchen neben dem Wort "Geputzt" neben der Dropdownauswahl. Somit wird ein Haken gesetzt (bereits im UI Mockup geschehen) und man wird auf die Seite "Räume Dashboard Putzen" navigiert.<br>
+<img width="445" alt="image" src="https://user-images.githubusercontent.com/128059135/236661542-51f5e88d-a9b8-4746-a6a0-a796595fafec.png">
+
 
 ### **Räume Dashboard Putzen**<br>
 Diese Seite bietet eine Gesamtübersicht gefiltert nach ungeputzten und schon gereinigten Zimmern. Wenn man auf der linken Navigationsseite auf einen Punkt drauf drückt, wird man auf die entsprechende Seite navigiert. <br>
 Rechts auf dem Dashboard lässt sich in dem obersten Feld ein Datum auswählen, für welches man eine Übersicht haben möchte. Drückt man auf den Pfeil neben dem ausgewählten Datum, wird ein Kalender ausgeklappt und man kann das Datum ändern. Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts nebenan ist die Auswahl auf gereinigte Zimmer getroffen. Drückt man hier auf den Pfeil, kann man über ein Dropdownmenu sich für eine Übersicht für besetzte und unbesetzte Zimmer anzeigen lassen. Dieser Prozess ist nicht Bestandteil des UI Mockups.<br>
-Unten drunter befindet sich eine Übersicht über die schon gereinigten und noch nicht geputzten Zimmer in dem Hotel. Rechts unten sind alle Zimmer, gefiltert auf geputzt und und ungeputzt, in Form eines Kreisdiagramms zusammengefasst.
+Unten drunter befindet sich eine Übersicht über die schon gereinigten und noch nicht geputzten Zimmer in dem Hotel. Rechts unten sind alle Zimmer, gefiltert auf geputzt und und ungeputzt, in Form eines Kreisdiagramms zusammengefasst.<br>
+<img width="445" alt="image" src="https://user-images.githubusercontent.com/128059135/236661531-31b1ca9c-81d0-4282-9c59-29003f14a0a1.png">
+
 
 ### **Gäste**<br>
 Auf dieser Seite ist eine Übersicht über alle sich in dem Hotel befindlichen Gäste. Über ein Klick auf das jeweilige Wort auf der linken Navigationsleiste wird man auf die passende Seite navigiert.<br>
-Rechts davon sind alle Gäste gelistet, die zur Zeit im Hotel eingecheckt sind. In der oberen linken Ecke gibt es ein Feld, über welches man nach einen Gast suchen kann. Wenn man auf dieses draufdrückt, kann man eine Gast-ID eingeben und das System zeigt einem automatisch den Gast, welchem die ID zugeordnet ist, an. Dieser Prozess ist nicht Bestandteil des UI Mockups. In der Tabelle werden neben der Gäste ID, der Vorname, Nachname, das Geburtsdatum, die Adresse, Email und eine Telefonnummer angegeben. Drückt man auf die entsprechende Gäste ID wird man auf die Seite "Gäste Details" navigiert. Es lässt sich ebenfalls nach Vornamen sowie Nachnamen, Geburtsdatum, Adresse, Email und Telefonnummer filtern. Dies kann der Administrator über ein Klick auf das Filter Symbol machen. Anschließend erscheint eine Dropdownauswahl, wo er nach einem Vor-/Nachnamen beziehungsweise Geburtsdatum, Adresse, Email und Telefonnummer filtern kann.
+Rechts davon sind alle Gäste gelistet, die zur Zeit im Hotel eingecheckt sind. In der oberen linken Ecke gibt es ein Feld, über welches man nach einen Gast suchen kann. Wenn man auf dieses draufdrückt, kann man eine Gast-ID eingeben und das System zeigt einem automatisch den Gast, welchem die ID zugeordnet ist, an. Dieser Prozess ist nicht Bestandteil des UI Mockups. In der Tabelle werden neben der Gäste ID, der Vorname, Nachname, das Geburtsdatum, die Adresse, Email und eine Telefonnummer angegeben. Drückt man auf die entsprechende Gäste ID wird man auf die Seite "Gäste Details" navigiert. Es lässt sich ebenfalls nach Vornamen sowie Nachnamen, Geburtsdatum, Adresse, Email und Telefonnummer filtern. Dies kann der Administrator über ein Klick auf das Filter Symbol machen. Anschließend erscheint eine Dropdownauswahl, wo er nach einem Vor-/Nachnamen beziehungsweise Geburtsdatum, Adresse, Email und Telefonnummer filtern kann.<br>
+<img width="514" alt="image" src="https://user-images.githubusercontent.com/128059135/236661561-c8bd3b71-83fd-4366-81f3-6ed5b38f7bb1.png">
+
 
 ### **Gäste Details**<br>
 Auf dieser Seite sind alle Details zu dem ausgewählten Gast gespeichert. Diese Informationen lassen sich auf der linken Seit der Darstellung finden. Oben rechts befindet sich ein Stiftsymbol. Über dieses lassen sich die persönlichen Informationen zu dem Gast bearbeiten, im Falle, dass er zum Beispiel eine neue Handynummer hat.Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts neben den Kontaktdetails befindet sich eine Übersicht welche Buchungen der Gast bereits vorgenommen hat. Drückt man auf eine diese drauf, gelangt man auf die Seite "Buchungsverlauf". Über den Button "Zurück" in der unteren rechten Ecke gelangt man auf die Seite "Gäste".
