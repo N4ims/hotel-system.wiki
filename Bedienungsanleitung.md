@@ -73,7 +73,7 @@ Sobald man eine neue Buchung anlegen möchte, wird man neben der Eingabe der Kon
 
 ***
 ## UI für den Kunden
-Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
+Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Diese Website wird erst in späteren Versionen zur Verfügung stehen. Zurzeit ist es nur möglich Buchungen per Telefon oder vor Ort vorzunehmen. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
 
 ### **Homepage**<br>
 Auf der Startseite der Internetseite des Hotels "Auf dem Weinberg" gibt es in der oberen rechten Ecke eine Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf eines dieser Wörter drückt, gelangt man auf die jeweiligen Seiten.<br>
@@ -444,5 +444,7 @@ Auf dieser Übersicht sieht die Putzkraft, dass sie erfolgreich aus dem Raum aus
 ***
 ## Zukünftige Versionen
 In zukünftigen Versionen werden Bezahlmethoden in das System integriert werden. Weiter werden variable Preise für die jeweiligen Zimmer je nach Saison eingeführt werden, so dass beispielsweise in Wintermonaten der Zimmerpreis geringer ist als im Sommer. Aber auch, dass für die Gäste je nach Alter in einem Zimmer ein unterschiedlicher Preis anfällt.
-Bei einer Erweiterung des Systems werden Pakete angeboten werden, die man als Gast zusätzlich buchen kann sowie die Möglichkeit Parkplätze auf dem sich vor dem Hotel befindlichen Parkplatz vor zu reservieren.
+Bei einer Erweiterung des Systems werden noch weitere Pakete, wie Angebote für das Fitnessstudio oder dem Wellnessbereich des Hotels,  hinzukommen, die man als Gast zusätzlich buchen kann sowie die Möglichkeit Parkplätze auf dem sich vor dem Hotel befindlichen Parkplatz im Voraus zu reservieren.<br>
+Weiter wird die Homepage in späteren Versionen veröffentlicht werden, so dass Kunden in Zukunft Buchungen nicht nur per Telefon oder vor Ort sondern auch über die Website vornehmen können.<br>
+Zusätzlich wird ein HR System in die Software integriert werden. Über dieses haben die Admins der Software dann die Möglichkeit genauere Informationen zu ihren Mitarbeitern zu sehen, wie zum Beispiel ein Überblick darüber zu bekommen, wann ihre Mitarbeiter im Urlaub sind.
 
