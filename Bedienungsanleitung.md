@@ -89,7 +89,7 @@ In dem unteren dunkelblauen Fußbanner befinden sich rechts neben der Adresse ve
 
 ### **Räume**<br>
 Diese Übersicht ist Bestandteil davon, wenn man eine Buchung vornehmen möchte. Dies ist auf der oberen Navigationsleiste zu erkennen, denn "Zimmer" ist nun hervorgehoben. Über alle diese vier Button, "Home", "Zimmer", "Kontakt", "Über uns", lässt sich zu den jeweiligen Seiten navigieren. Wenn man beispielsweise auf "Home" drückt, gelangt man zu der oben beschriebenen "Homepage". Links oben in der Ecke befinden sich die deutsch und amerikanische Flagge. Drückt man auf die deutsche Flagge erscheint die selbe Seite in deutsch und drückt man auf die amerikanische Flagge, dann erscheint die Seite in englischer Sprache. Standardmäßig wird die Seite in deutsch geladen. Dieser Prozess ist nicht Bestandteil des UI-Mockups.Drückt man auf den Button "hier buchen", der sich in der unteren Hälfte des Bildschirms befindet, gelangt man auf die Seite "Scroll von Räume 1". Wenn man auf den Pfeil in der unteren Mitte drückt, gelangt man auf die Seite "Kontakt".<br>
-<img width="398" alt="image" src="https://user-images.githubusercontent.com/128059135/236660614-3ea81c3c-cabb-49fb-8308-9a86285c733e.png">
+<img width="317" alt="image" src="https://user-images.githubusercontent.com/128059135/236661746-d51008c1-1379-4dad-8093-366060801965.png">
 
 
 ### **Scroll von Räume 1**<br>
@@ -327,53 +327,81 @@ Rechts davon sind alle Gäste gelistet, die zur Zeit im Hotel eingecheckt sind. 
 
 
 ### **Gäste Details**<br>
-Auf dieser Seite sind alle Details zu dem ausgewählten Gast gespeichert. Diese Informationen lassen sich auf der linken Seit der Darstellung finden. Oben rechts befindet sich ein Stiftsymbol. Über dieses lassen sich die persönlichen Informationen zu dem Gast bearbeiten, im Falle, dass er zum Beispiel eine neue Handynummer hat.Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts neben den Kontaktdetails befindet sich eine Übersicht welche Buchungen der Gast bereits vorgenommen hat. Drückt man auf eine diese drauf, gelangt man auf die Seite "Buchungsverlauf". Über den Button "Zurück" in der unteren rechten Ecke gelangt man auf die Seite "Gäste".
+Auf dieser Seite sind alle Details zu dem ausgewählten Gast gespeichert. Diese Informationen lassen sich auf der linken Seit der Darstellung finden. Oben rechts befindet sich ein Stiftsymbol. Über dieses lassen sich die persönlichen Informationen zu dem Gast bearbeiten, im Falle, dass er zum Beispiel eine neue Handynummer hat.Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts neben den Kontaktdetails befindet sich eine Übersicht welche Buchungen der Gast bereits vorgenommen hat. Drückt man auf eine diese drauf, gelangt man auf die Seite "Buchungsverlauf". Über den Button "Zurück" in der unteren rechten Ecke gelangt man auf die Seite "Gäste".<br>
+<img width="590" alt="image" src="https://user-images.githubusercontent.com/128059135/236661795-8d4ce569-8e9f-47d6-85b0-8d4db0ef165c.png">
+
 
 ### **Buchungsverlauf**<br>
-Diese Seite zeigt eine Übersicht über eine schon von dem zuvor ausgewählten Kunden erstellte Buchung. Alle Informationen zu dieser Buchung sind hier abgebildet. Über den Button unten rechts in der Ecke "Zurück", gelangt man auf die Seite "Gäste Details".
+Diese Seite zeigt eine Übersicht über eine schon von dem zuvor ausgewählten Kunden erstellte Buchung. Alle Informationen zu dieser Buchung sind hier abgebildet. Über den Button unten rechts in der Ecke "Zurück", gelangt man auf die Seite "Gäste Details".<br>
+<img width="591" alt="image" src="https://user-images.githubusercontent.com/128059135/236661805-9ae1787e-3882-4e5e-a131-05c72d761140.png">
+
 
 ### **Putzkalender**<br>
 Auf dieser Seite ist der Putzkalender für das Hotel zu finden. Über ein Klick auf das jeweilige Wort auf der linken Navigationsleiste wird man auf die passende Seite navigiert.<br>
-Rechts davon befindet sich ein Kalender in Monatsansicht. Über den Button "April" beziehungsweise "2023" lässt sich durch ein Klick kauf das jeweilige Feld ein neuer Monat beziehungsweise Jahr auswählen. Hierfür erscheint ein Dropdownmenu, bei welchem man auf einen Monat beziehungsweise ein Jahr filtern kann. Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts davon lässt sich auf Wochenansicht und Tagesansicht wechseln, indem man auf das entsprechende Wort drauf drückt. Dieser Prozess beziehungsweise die anderen beiden Darstellungen sind nicht im UI Mockup dargestellt. Oben rechts in der Ecke gibt es einen Button "Hinzufügen" und die Möglichkeit nach einer BuchungsID zu suchen. Wenn man auf ein Datum drauf drückt gelangt man auf die Seite "Putzkalender Tag".
+Rechts davon befindet sich ein Kalender in Monatsansicht. Über den Button "April" beziehungsweise "2023" lässt sich durch ein Klick kauf das jeweilige Feld ein neuer Monat beziehungsweise Jahr auswählen. Hierfür erscheint ein Dropdownmenu, bei welchem man auf einen Monat beziehungsweise ein Jahr filtern kann. Dieser Prozess ist nicht Bestandteil des UI Mockups. Rechts davon lässt sich auf Wochenansicht und Tagesansicht wechseln, indem man auf das entsprechende Wort drauf drückt. Dieser Prozess beziehungsweise die anderen beiden Darstellungen sind nicht im UI Mockup dargestellt. Oben rechts in der Ecke gibt es einen Button "Hinzufügen" und die Möglichkeit nach einer BuchungsID zu suchen. Wenn man auf ein Datum drauf drückt gelangt man auf die Seite "Putzkalender Tag".<br>
+<img width="671" alt="image" src="https://user-images.githubusercontent.com/128059135/236661810-e317ba4b-e160-41ec-86e5-68b19b4be389.png">
+
 
 ### **Putzkalender Tag**<br>
 Auf dieser Seite erhält man für den ausgewählten Tag eine Übersicht welche Zimmer schon gereinigt wurden und welche noch nicht. Über das oben angezeigte Datum, lässt sich auch ein anderes auswählen, in dem der Benutzer des Systems auf die Pfeile neben den Angaben drückt und einen anderen Tag, Monat und Jahr auswählt. <br>
 Links auf der Tabelle wird einem die Raumnummer angezeigt. Nebendran der Raumtyp, die Putzart, den Verantwortlichen, den Status und die Uhrzeit. An den grau ausgefüllten Filtersymbolen lässt sich erkennen, dass in dieser Spalte bereits ein Filter gesetzt wurde. Der Status zeigt an, ob ein Zimmer schon gereinigt wurde oder noch nicht. Dieser ist abhängig davon, ob die Putzkraft über ihre App (unten beschrieben) schon eingecheckt hat, oder noch nicht. Offen bedeutet, dass die Putzkraft noch nicht anwesend war. Besetzt bedeutet, dass sie gerade das Zimmer reinigt. Die Uhrzeit rechts zeigt an, wann die Reinigungskraft eingecheckt beziehungsweise wieder ausgecheckt hat. Möchte der Administrator des Systems nach zusätzlichen Kriterien Filtern, so muss er auf das Filter Symbol drücken. Drückt er beispielsweise auf das Symbol neben dem Wort "Raumnummer" gelangt er auf die Seite "Putzkalender Tag Filter".
-Drückt man auf einen Raum, wird man auf die Seite "Putzkalender Details" navigiert.
+Drückt man auf einen Raum, wird man auf die Seite "Putzkalender Details" navigiert.<br>
+<img width="672" alt="image" src="https://user-images.githubusercontent.com/128059135/236661820-aadf1fc9-4bca-46cd-ab55-6cdaf732b4ff.png">
+
 
 ### **Putzkalender Tag Filter**<br>
-Auf dieser Seite kann der Benutzer des Systems einen Filter hinzufügen. In diesem Fall kann er auf einen ausgewählten Raum filtern. Dies macht er durch ein Klick auf den jeweiligen Raum. In diesem Moment wird ein Haken neben dem ausgewählten Raum gesetzt und er wird automatisch auf die Seite "Putzkalender Tag Filter Raum 4" navigiert. Weiter hat der Benutzer die Möglichkeit über den Scroll Regler sich weitere Räume auszuwählen, die noch nicht auf dieser Auswahlseite zu sehen sind.
+Auf dieser Seite kann der Benutzer des Systems einen Filter hinzufügen. In diesem Fall kann er auf einen ausgewählten Raum filtern. Dies macht er durch ein Klick auf den jeweiligen Raum. In diesem Moment wird ein Haken neben dem ausgewählten Raum gesetzt und er wird automatisch auf die Seite "Putzkalender Tag Filter Raum 4" navigiert. Weiter hat der Benutzer die Möglichkeit über den Scroll Regler sich weitere Räume auszuwählen, die noch nicht auf dieser Auswahlseite zu sehen sind.<br>
+<img width="671" alt="image" src="https://user-images.githubusercontent.com/128059135/236661839-f3a2d84c-32af-4a7b-8790-15e46509011b.png">
+
 
 ### **Putzkalender Tag Filter Raum 4**<br>
-Auf dieser Seite erhält man als Benutzer des Systems einen nach Raumnummer gefilterten Putzstatus. Über das Filtersymbol kann der Benutzer alle Filter wieder löschen. Hierfür muss er bestehende Filter wieder entfernen. Dieser Prozess ist nicht Bestandteil des UI Mockups. Möchte der User sich die Details zum Reinigungsstaus des Zimmers anschauen, so kann er auf den gefilterten Raum drücken. So gelangt er auf die Seite "Putzkalender Details".
+Auf dieser Seite erhält man als Benutzer des Systems einen nach Raumnummer gefilterten Putzstatus. Über das Filtersymbol kann der Benutzer alle Filter wieder löschen. Hierfür muss er bestehende Filter wieder entfernen. Dieser Prozess ist nicht Bestandteil des UI Mockups. Möchte der User sich die Details zum Reinigungsstaus des Zimmers anschauen, so kann er auf den gefilterten Raum drücken. So gelangt er auf die Seite "Putzkalender Details".<br>
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/128059135/236661848-e85238bb-0774-48f5-bcd2-3f556139e15d.png">
+
 
 
 ### **Putzkalender Details**<br>
 Auf dieser Seite erhält der User alle Reinigungsinformationen zu dem ausgewählten Raum. Oben steht neben der Raumnummer der Verantwortliche, um welchen Zimmertyp es sich handelt und welche Reinigung anfällt. Über den Button zurück gelangt der User zurück auf die Seite von welcher er auf diese hier gestoßen ist. Beispielhaft landet er so auf die Seite "Putzkalender Tag Filter Raum 4".<br>
 Unten drunter befindet sich eine Beschreibung zu der anfallenden Reinigung. Unterhalb dessen sind alle To dos gelistet, die die Reinigungskraft bei anfallender Reinigung zu erledigen hat. Drückt der Administrator auf den Button "Speichern", gelangt er zurück auf die Seite von welcher er auf diese hier gestoßen ist. Beispielhaft landet er so auf die Seite "Putzkalender Tag Filter Raum 4".<br>
-Auch hat der Benutzer des Systems die Möglichkeit auf den Button "Erledigt" zu drücken, wenn die Reinigung abgeschlossen ist und die Putzkraft nicht mit ihrem Handy ausgecheckt hat, sodass es automatisch in dem System gespeichert wird, sondern an der Rezeption Bescheid gegeben hat. In diesem Fall wird man als Benutzer auf die Seite "Putzkalender Tag Filter Erledigt" weitergeleitet.
+Auch hat der Benutzer des Systems die Möglichkeit auf den Button "Erledigt" zu drücken, wenn die Reinigung abgeschlossen ist und die Putzkraft nicht mit ihrem Handy ausgecheckt hat, sodass es automatisch in dem System gespeichert wird, sondern an der Rezeption Bescheid gegeben hat. In diesem Fall wird man als Benutzer auf die Seite "Putzkalender Tag Filter Erledigt" weitergeleitet.<br>
+<img width="667" alt="image" src="https://user-images.githubusercontent.com/128059135/236661857-ea045e74-7c41-473c-b898-69a23e41e9a5.png">
+
 
 ### **Putzkalender Tag Filter Erledigt**<br>
-Diese Seite zeigt das gleiche an wie die Seite "Putzkalender Tag Filter Raum 4". Der Unterschied zu dieser ist allerdings, dass nun die Reinigung in dem Raum abgeschlossen ist und die Uhrzeit des Auscheckens der Putzkraft ist dem entsprechenden Feld vermerkt. Möchte der Benutzer des Systems sich Details zum erledigten Putzen des Raums ansehen, so kann er auf die entsprechende Raumnummer drücken und wird so auf die Seite "Putzkalender Details" navigiert. Möchte er zurück zur Startansicht des Putzkalenders, so kann er das mittels einem Klick auf "Putzkalender" auf der linken Navigationsleiste tun.
+Diese Seite zeigt das gleiche an wie die Seite "Putzkalender Tag Filter Raum 4". Der Unterschied zu dieser ist allerdings, dass nun die Reinigung in dem Raum abgeschlossen ist und die Uhrzeit des Auscheckens der Putzkraft ist dem entsprechenden Feld vermerkt. Möchte der Benutzer des Systems sich Details zum erledigten Putzen des Raums ansehen, so kann er auf die entsprechende Raumnummer drücken und wird so auf die Seite "Putzkalender Details" navigiert. Möchte er zurück zur Startansicht des Putzkalenders, so kann er das mittels einem Klick auf "Putzkalender" auf der linken Navigationsleiste tun.<br>
+<img width="670" alt="image" src="https://user-images.githubusercontent.com/128059135/236661864-8a41d0eb-51a6-47cb-b35f-fea93e822962.png">
+
 
 ### **Einstellungen**<br>
-Auf dieser Seite wird einem der angemeldete Benutzer des Systems angezeigt. Zu diesem werden alle systemrelevanten Daten hier abgebildet. Möchte dieser jene bearbeiten, kann er dies über ein Klick auf das Stift Symbol oben rechts in der Ecke tun. So gelangt er auf die Seite "Einstellungen bearbeiten". Auf der linken Navigationsleiste kann der Benutzer durch einen Klick auf das entsprechende Wort auf die jeweilige Seite wechseln.
+Auf dieser Seite wird einem der angemeldete Benutzer des Systems angezeigt. Zu diesem werden alle systemrelevanten Daten hier abgebildet. Möchte dieser jene bearbeiten, kann er dies über ein Klick auf das Stift Symbol oben rechts in der Ecke tun. So gelangt er auf die Seite "Einstellungen bearbeiten". Auf der linken Navigationsleiste kann der Benutzer durch einen Klick auf das entsprechende Wort auf die jeweilige Seite wechseln.<br>
+<img width="511" alt="image" src="https://user-images.githubusercontent.com/128059135/236661880-7c63bf96-a0e4-431b-a9f1-294d2e253f95.png">
+
 
 ### **Einstellungen bearbeiten**<br>
-Auf dieser Seite kann der Benutzer des Systems seine Daten ändern indem er in das jeweilige Feld drückt und die Daten ändert beziehungsweise auf die Pfeile drückt und eine andere Rolle, Sprache beziehungsweise Zeitzone auswählt. Auswahlfelder stellen Dropdownmenüs dar. Dieser Prozess ist nicht Bestandteil des UI Mockups. Hat der Benutzer alle Felder, die er ändern möchte, aktualisiert, so kann er auf das Feld "Speichern" drücken und gelangt so zurück auf die Seite "Einstellungen". Hat er sich dazu entschieden doch nichts zu bearbeiten, wird er durch einen Klick auf "Zurück" auch zurück auf die Seite "Einstellung" navigiert.
+Auf dieser Seite kann der Benutzer des Systems seine Daten ändern indem er in das jeweilige Feld drückt und die Daten ändert beziehungsweise auf die Pfeile drückt und eine andere Rolle, Sprache beziehungsweise Zeitzone auswählt. Auswahlfelder stellen Dropdownmenüs dar. Dieser Prozess ist nicht Bestandteil des UI Mockups. Hat der Benutzer alle Felder, die er ändern möchte, aktualisiert, so kann er auf das Feld "Speichern" drücken und gelangt so zurück auf die Seite "Einstellungen". Hat er sich dazu entschieden doch nichts zu bearbeiten, wird er durch einen Klick auf "Zurück" auch zurück auf die Seite "Einstellung" navigiert.<br>
+<img width="508" alt="image" src="https://user-images.githubusercontent.com/128059135/236661890-b035fba3-bf15-49d0-8e07-6151e36638b4.png">
+
 
 ### **Mitarbeiter**<br>
 Auf dieser Seite werden alle Mitarbeiter des Hotels angezeigt. Über ein Klick auf das jeweilige Wort auf der linken Navigationsleiste wird man auf die passende Seite navigiert.<br>
-Rechts davon sind die Mitarbeiter geordnet nach ihrer Personalnummer gelistet. Über eine Eingabe in das Feld "Suche nach Personalnummer" lässt sich eine Person über ihre Personalnummer suchen. Ist die Personalnummer ungültig, erscheint eine Fehlermeldung und der Benutzer wird erneut aufgefordert nach einer Personalnummer zu suchen.Dieser Prozess ist nicht Bestandteil des UI Mockups. Oben rechts in der Ecke kann man einen neuen Mitarbeiter hinzufügen, in dem man auf den Button "Hinzufügen" drückt. Über die Filtersymbole lässt es sich nach bestimmten Eigenschaften filtern. Dieser Prozess ist nicht Bestandteil des UI Mockups.Wählt der Benutzer des Systems einen Mitarbeiter aus, so wird er auf die Seite "Mitarbeiter Details aktiv" geleitet.
+Rechts davon sind die Mitarbeiter geordnet nach ihrer Personalnummer gelistet. Über eine Eingabe in das Feld "Suche nach Personalnummer" lässt sich eine Person über ihre Personalnummer suchen. Ist die Personalnummer ungültig, erscheint eine Fehlermeldung und der Benutzer wird erneut aufgefordert nach einer Personalnummer zu suchen.Dieser Prozess ist nicht Bestandteil des UI Mockups. Oben rechts in der Ecke kann man einen neuen Mitarbeiter hinzufügen, in dem man auf den Button "Hinzufügen" drückt. Über die Filtersymbole lässt es sich nach bestimmten Eigenschaften filtern. Dieser Prozess ist nicht Bestandteil des UI Mockups.Wählt der Benutzer des Systems einen Mitarbeiter aus, so wird er auf die Seite "Mitarbeiter Details aktiv" geleitet.<br>
+<img width="970" alt="image" src="https://user-images.githubusercontent.com/128059135/236661917-213bea9c-4b66-471d-99d1-794bb2a91933.png">
+
 
 ### **Mitarbeiter Details aktiv**<br>
-Auf dieser Seite sind detaillierte Informationen zu dem ausgewählten Mitarbeiter zu finden. Dies lassen sich über den Pfeil oben rechts bearbeiten. Diese damit verbundenen Schritte sind nicht Bestandteil des UI Mockups. Drückt der Benutzer auf jenen Pfeil, so wird er auf eine Seite geleitet, auf welcher sich alle Daten ändern lassen. Über den Button "Speichern" wird er zurück auf diese Seite "Mitarbeiter" geleitet. Ebenfalls, wenn er auf den Button "Zurück" drückt, gelangt er auf die Seite "Mitarbeiter". Möchte der Benutzer den Mitarbeiter als passiven Benutzer des Systems festlegen, so kann er das über den grünen Schieberegler neben dem Wort "active user" tun. In diesem Moment wird er auf die Seite "Mitarbeiter Details Inaktiv" geleitet.
+Auf dieser Seite sind detaillierte Informationen zu dem ausgewählten Mitarbeiter zu finden. Dies lassen sich über den Pfeil oben rechts bearbeiten. Diese damit verbundenen Schritte sind nicht Bestandteil des UI Mockups. Drückt der Benutzer auf jenen Pfeil, so wird er auf eine Seite geleitet, auf welcher sich alle Daten ändern lassen. Über den Button "Speichern" wird er zurück auf diese Seite "Mitarbeiter" geleitet. Ebenfalls, wenn er auf den Button "Zurück" drückt, gelangt er auf die Seite "Mitarbeiter". Möchte der Benutzer den Mitarbeiter als passiven Benutzer des Systems festlegen, so kann er das über den grünen Schieberegler neben dem Wort "active user" tun. In diesem Moment wird er auf die Seite "Mitarbeiter Details Inaktiv" geleitet.<br>
+<img width="474" alt="image" src="https://user-images.githubusercontent.com/128059135/236661931-304c9d02-d6f9-422d-ad94-3eac8cbb7b5b.png">
+
 
 ### **Mitarbeiter Details Inaktiv**<br>
-Diese Seite beinhaltet die gleichen Funktionen wie die Seite "Mitarbeiter Details aktiv". Der Unterschied zu dieser ist, dass nun der ausgewählte Mitarbeiter als inaktiver Benutzer angezeigt wird. Was sich an dem grauen Schieberegler erkennen lässt. Drückt man nun auf "Speichern", gelangt der Benutzer auf die Seite "Mitarbeiter inaktiv".
+Diese Seite beinhaltet die gleichen Funktionen wie die Seite "Mitarbeiter Details aktiv". Der Unterschied zu dieser ist, dass nun der ausgewählte Mitarbeiter als inaktiver Benutzer angezeigt wird. Was sich an dem grauen Schieberegler erkennen lässt. Drückt man nun auf "Speichern", gelangt der Benutzer auf die Seite "Mitarbeiter inaktiv".<br>
+<img width="477" alt="image" src="https://user-images.githubusercontent.com/128059135/236661939-5d833b85-29b7-4cd2-b448-45c01e21610a.png">
+
 
 ### **Mitarbeiter Inaktiv**<br>
-Diese Seite beinhaltet die gleichen Funktionen wie die Seite "Mitarbeiter". Der einzige Unterschied ist, dass nun der so eben als inaktiv bestimmte Mitarbeiter ausgegraut ist.
+Diese Seite beinhaltet die gleichen Funktionen wie die Seite "Mitarbeiter". Der einzige Unterschied ist, dass nun der so eben als inaktiv bestimmte Mitarbeiter ausgegraut ist.<br>
+<img width="476" alt="image" src="https://user-images.githubusercontent.com/128059135/236661946-85f9f566-1928-43ed-a351-910661ea6a84.png">
+
 
 ***
 ## UI für das Hotel -- App für die Putzkraft
@@ -381,23 +409,34 @@ Im folgenden werden die Funktionen der App beschrieben, die der Putzkraft zur Ve
 
 ### **App Login**<br>
 Diese Seite ist die Startseite für die Putzkraft, auf welcher sie sich vor jeder Putzschicht anmelden muss.
-In das obere Feld muss die Putzkraft seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Scan in". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen App".
+In das obere Feld muss die Putzkraft seinen Benutzernamen für das System eintragen und in das untere Feld das dazugehörige Passwort. Anschließend kann er auf den Button "Login" drücken und gelangt so auf die Seite "Scan in". Wenn er sein Passwort vergessen hat, hat er die Möglichkeit auf den Schriftzug "Passwort vergessen" zu drücken. Dann gelangt er auf die Seite "Passwort vergessen App".<br>
+<img width="147" alt="image" src="https://user-images.githubusercontent.com/128059135/236661961-a78b2cff-4ce2-45f2-bf8c-c089c1be9ebc.png">
+
 
 ### **Passwort vergessen App**<br>
 Auf diese Seite stößt die Putzkraft, wenn sie auf der Seite "App Login" auf den Schriftzug "Passwort vergessen" gedrückt hat. <br>
-Auf dieser Seite hat sie dann zwei Felder auszufüllen. Zum einen den Mädchennamen ihrer Mutter und zum anderen ihre Emailadresse. Wenn sie beide Felder ausgefüllt hat, kann sie auf den Button "Zurücksetzen" drücken. In diesem Moment bekommt sie auf ihre angegebene Emailadresse einen Link, über welchen sie ihr Passwort zurücksetzen kann. Dieser Prozess ist nicht Bestandteil des UI Mockups. Wenn man auf den Button "Zurücksetzen" drückt, gelangt man ebenfalls auf die Seite "App Login" zurück. Unten links auf der Seite befindet sich ein Pfeilsymbol. Wenn man dieses drückt, wird man ebenfalls zurück auf die Seite "App Login" navigiert.
+Auf dieser Seite hat sie dann zwei Felder auszufüllen. Zum einen den Mädchennamen ihrer Mutter und zum anderen ihre Emailadresse. Wenn sie beide Felder ausgefüllt hat, kann sie auf den Button "Zurücksetzen" drücken. In diesem Moment bekommt sie auf ihre angegebene Emailadresse einen Link, über welchen sie ihr Passwort zurücksetzen kann. Dieser Prozess ist nicht Bestandteil des UI Mockups. Wenn man auf den Button "Zurücksetzen" drückt, gelangt man ebenfalls auf die Seite "App Login" zurück. Unten links auf der Seite befindet sich ein Pfeilsymbol. Wenn man dieses drückt, wird man ebenfalls zurück auf die Seite "App Login" navigiert.<br>
+<img width="152" alt="image" src="https://user-images.githubusercontent.com/128059135/236661990-5281f241-1739-44fa-8449-f98c06e409be.png">
+
 
 ### **Scan In**<br>
-Dieser Screen erscheint sobald die Putzkraft sich erfolgreich angemeldet hat. Diese Ansicht zeigt die Perspektive, wenn die Putzkraft ihr Handy an den QR Code neben dem entsprechenden Zimmer hält. Dies bedeutet, dass die Kamera von ihrem Handy automatisch angeht und sie ihr Handy nur noch an den QR Code halten muss. Sobald dieser gescannt wurde, gelangt sie auf die Seite "Übersicht In". Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+Dieser Screen erscheint sobald die Putzkraft sich erfolgreich angemeldet hat. Diese Ansicht zeigt die Perspektive, wenn die Putzkraft ihr Handy an den QR Code neben dem entsprechenden Zimmer hält. Dies bedeutet, dass die Kamera von ihrem Handy automatisch angeht und sie ihr Handy nur noch an den QR Code halten muss. Sobald dieser gescannt wurde, gelangt sie auf die Seite "Übersicht In". Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.<br>
+<img width="148" alt="image" src="https://user-images.githubusercontent.com/128059135/236661970-d93a68a8-e240-4f0b-9295-6d81adc81413.png">
 
 ### **Übersicht In**<br>
-Auf dieser Übersicht sieht die Putzkraft, dass sie in dem Raum eingecheckt hat. Das Datum und die Uhrzeit des Eincheckens werden auf dieser Seite angezeigt. Ebenfalls sieht die Putzkraft in welchem Raum sie sich befindet. Drückt sie auf den Button "Check out" wir sie auf die Seite "Scan Out" geleitet. Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+Auf dieser Übersicht sieht die Putzkraft, dass sie in dem Raum eingecheckt hat. Das Datum und die Uhrzeit des Eincheckens werden auf dieser Seite angezeigt. Ebenfalls sieht die Putzkraft in welchem Raum sie sich befindet. Drückt sie auf den Button "Check out" wir sie auf die Seite "Scan Out" geleitet. Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.<br>
+<img width="146" alt="image" src="https://user-images.githubusercontent.com/128059135/236662008-3b7ca28f-a531-4347-bdeb-e517997ca9b9.png">
+
 
 ### **Scan Out**<br>
-Dieser Screen erscheint sobald die Putzkraft aus dem Zimmer auschecken möchte. Diese Ansicht zeigt die Perspektive, wenn die Putzkraft ihr Handy an den QR Code neben dem entsprechenden Zimmer hält. Dies bedeutet, dass die Kamera von ihrem Handy automatisch angeht und sie ihr Handy nur noch an den QR Code halten muss. Sobald dieser gescannt wurde, gelangt sie auf die Seite "Übersicht Out". Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+Dieser Screen erscheint sobald die Putzkraft aus dem Zimmer auschecken möchte. Diese Ansicht zeigt die Perspektive, wenn die Putzkraft ihr Handy an den QR Code neben dem entsprechenden Zimmer hält. Dies bedeutet, dass die Kamera von ihrem Handy automatisch angeht und sie ihr Handy nur noch an den QR Code halten muss. Sobald dieser gescannt wurde, gelangt sie auf die Seite "Übersicht Out". Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.<br>
+<img width="146" alt="image" src="https://user-images.githubusercontent.com/128059135/236662020-7e98dc86-7310-41ba-ad29-a9a92c121ba9.png">
+
 
 ### **Übersicht Out**<br>
-Auf dieser Übersicht sieht die Putzkraft, dass sie erfolgreich aus dem Raum ausgecheckt hat. Das Datum und die Uhrzeit des Auschecken werden auf dieser Seite angezeigt. Ebenfalls sieht die Putzkraft in welchem Raum sie gereinigt hat. Drückt sie auf den Button "Check in" wir sie auf die Seite "Scan In" geleitet. Dies kann sie tun, sobald sie in einen neuen Raum einchecken möchte, um diesen zu reinigen. Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.
+Auf dieser Übersicht sieht die Putzkraft, dass sie erfolgreich aus dem Raum ausgecheckt hat. Das Datum und die Uhrzeit des Auschecken werden auf dieser Seite angezeigt. Ebenfalls sieht die Putzkraft in welchem Raum sie gereinigt hat. Drückt sie auf den Button "Check in" wir sie auf die Seite "Scan In" geleitet. Dies kann sie tun, sobald sie in einen neuen Raum einchecken möchte, um diesen zu reinigen. Über den Button "logout" in der linken unteren Ecke, kann die Reinigungskraft sich wieder von der App abmelden.<br>
+<img width="150" alt="image" src="https://user-images.githubusercontent.com/128059135/236662033-0578f6c9-a6a6-4a06-b199-8a7862375e50.png">
+
 
 
 
