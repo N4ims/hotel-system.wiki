@@ -91,13 +91,13 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 2. Nutzer kann nach Rücksprache mit Kunden Zimmerdaten (Zeitraum, Anzahl der Personen) ändern, weiter bei Schritt 6
 
 **Precondition:**
-Benutzer ist angemeldet
-Der angemeldete Benutzer hat für den Use Case alle nötigen Rechte
-Datenverbindung ist stabil
+Benutzer ist angemeldet<br>
+Der angemeldete Benutzer hat für den Use Case alle nötigen Rechte<br>
+Datenverbindung ist stabil<br>
 
 **Postcondition:**	Unbelegte Zimmer gefunden
 
-**Related Use Cases:**	Nutzer kann sich Intervalle anzeigen lassen, zu denen Zimmer frei sind
+**Related Use Cases:**	Nutzer kann sich Intervalle anzeigen lassen, zu denen Zimmer frei sind<br>
 Zimmer in einem bestimmten Zeitraum auswählen/ anzeigen lassen
 
 
