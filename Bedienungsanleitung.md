@@ -68,11 +68,11 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 
 ## Use Case Dokument
 
-Name und ID: Rezeptionist sucht auf Anfrage eines Kunden ein freies Zimmer in einem bestimmten Zeitraum, ID1<br>
-Status: in Arbeit<br>
-Version: 1.0; Nikos Orth, Katharina Schlembach, Angelina Schwarzkopf, Lennart Schönen<br>
-Description: Rezeptionist kann im System nach Zimmern suchen, die für einen vorher angegebenen Zeitraum frei sind<br>
-Actors: Rezeptionist, Admin<br>
+### Name und ID: Rezeptionist sucht auf Anfrage eines Kunden ein freies Zimmer in einem bestimmten Zeitraum, ID1<br>
+### Status: in Arbeit<br>
+### Version: 1.0; Nikos Orth, Katharina Schlembach, Angelina Schwarzkopf, Lennart Schönen<br>
+### Description: Rezeptionist kann im System nach Zimmern suchen, die für einen vorher angegebenen Zeitraum frei sind<br>
+### Actors: Rezeptionist, Admin<br>
 
 Basic Flow:	
 1. Benutzer ruft das System auf
