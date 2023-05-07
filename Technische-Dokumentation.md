@@ -60,153 +60,153 @@ Dieses Datenschema ist für eine Hotelbuchungssoftware konzipiert. Die Datenbank
 
 * `guests`: In dieser Tabelle werden Gästeinformationen wie persönliche Angaben und Kontaktinformationen gespeichert.
 
-> id (ganzzahlig, eindeutig, Primärschlüssel, auto-increment): Der eindeutige Bezeichner für einen Gast.
-> first_name (varchar(255)): Der Vorname des Gastes.
-> last_name (varchar(255)): Der Nachname des Gastes.
-> birthdate (Datum, optional): Das Geburtsdatum des Gastes.
-> address_id (ganze Zahl, optional): Der Fremdschlüssel, der auf die Adresstabelle verweist und die Adresse des Gastes darstellt.
-> telephone_number (varchar(255), optional): Die Telefonnummer des Gastes.
-> email_address (varchar(255), optional): Die E-Mail-Adresse des Gastes. Entweder Telefonnummer oder Email muss angegeben werden
-> member_since (Datum): Das Datum, an dem der Gast Mitglied wurde.
+> * id (ganzzahlig, eindeutig, Primärschlüssel, auto-increment): Der eindeutige Bezeichner für einen Gast.
+> * first_name (varchar(255)): Der Vorname des Gastes.
+> * last_name (varchar(255)): Der Nachname des Gastes.
+> * birthdate (Datum, optional): Das Geburtsdatum des Gastes.
+> * address_id (ganze Zahl, optional): Der Fremdschlüssel, der auf die Adresstabelle verweist und die Adresse des Gastes darstellt.
+> * telephone_number (varchar(255), optional): Die Telefonnummer des Gastes.
+> * email_address (varchar(255), optional): Die E-Mail-Adresse des Gastes. Entweder Telefonnummer oder Email muss angegeben werden
+> * member_since (Datum): Das Datum, an dem der Gast Mitglied wurde.
 
 
 * `addresses`: In dieser Tabelle werden Adressen der Kunden gespeichert. 
 
-> id (int, primary key): Der eindeutige Bezeichner für eine Adresse.
-> street_name (varchar(255)): Der Straßenname der Adresse.
-> street_nr (varchar(255)): Die Hausnummer der Adresse.
-> postcode (varchar(255)): Die Postleitzahl der Adresse.
-> place (varchar(255)): Die Stadt/der Ort der Adresse.
-> country (varchar(255)): Das Land, in dem die Adresse liegt.
+> * id (int, primary key): Der eindeutige Bezeichner für eine Adresse.
+> * street_name (varchar(255)): Der Straßenname der Adresse.
+> * street_nr (varchar(255)): Die Hausnummer der Adresse.
+> * postcode (varchar(255)): Die Postleitzahl der Adresse.
+> * place (varchar(255)): Die Stadt/der Ort der Adresse.
+> * country (varchar(255)): Das Land, in dem die Adresse liegt.
 
 
 * `room_bookings`: In dieser Tabelle werden Details zur Zimmerbuchung eines Gastes erfasst.
 
-> id (int, primary key): Der eindeutige Bezeichner für eine Zimmerbuchung.
-> guest_id (int): Der Fremdschlüssel, der auf die Gästetabelle verweist und den Gast darstellt, der die Buchung vorgenommen hat.
-> room_id (int): Der Fremdschlüssel, der auf die Tabelle rooms verweist und den gebuchten Raum darstellt.
-> from_date (date): Das Anfangsdatum der Buchung.
-> to_date (date): Das Enddatum der Buchung.
-> number_of_adults (int): Die Anzahl der Erwachsenen, die in der Buchung enthalten sind.
-> number_of_children (int): Die Anzahl der Kinder (4-18 Jahre), die in der Buchung enthalten sind.
-> timestamp (timestamp, not null, default value "CURRENT_TIMESTAMP"): Der Zeitstempel, an dem die Buchung vorgenommen wurde.
-> notes (text, optional): Zusätzliche Notizen zur Buchung, wie z. B. diätetische Einschränkungen, Allergien oder Sonderwünsche.
+> * id (int, primary key): Der eindeutige Bezeichner für eine Zimmerbuchung.
+> * guest_id (int): Der Fremdschlüssel, der auf die Gästetabelle verweist und den Gast darstellt, der die Buchung vorgenommen hat.
+> * room_id (int): Der Fremdschlüssel, der auf die Tabelle rooms verweist und den gebuchten Raum darstellt.
+> * from_date (date): Das Anfangsdatum der Buchung.
+> * to_date (date): Das Enddatum der Buchung.
+> * number_of_adults (int): Die Anzahl der Erwachsenen, die in der Buchung enthalten sind.
+> * number_of_children (int): Die Anzahl der Kinder (4-18 Jahre), die in der Buchung enthalten sind.
+> * timestamp (timestamp, not null, default value "CURRENT_TIMESTAMP"): Der Zeitstempel, an dem die Buchung vorgenommen wurde.
+> * notes (text, optional): Zusätzliche Notizen zur Buchung, wie z. B. diätetische Einschränkungen, Allergien oder Sonderwünsche.
 
 
 * `room_occupations`: In dieser Tabelle werden Details zur Zimmerbelegung während des Aufenthalts eines Gastes erfasst. Eine Zimmerbelegung wird anhand der Zimmerbuchung erstellt und erfasst den tatsächlichen Zeitpunkt, an dem ein Gast das Zimmer belegt und verlässt.
 
-> id (int, primary key): Der eindeutige Bezeichner für eine Zimmerbelegung.
-> room_booking_id (int): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Belegung verbundene Buchung darstellt.
-> room_id (int): Der Fremdschlüssel, der auf die Tabelle rooms verweist und den belegten Raum darstellt.
-> check_in (timestamp): Der Zeitpunkt, an dem der Gast eingecheckt hat.
-> check_out (timestamp): Der Zeitpunkt, an dem der Gast ausgecheckt hat.
-> deposit (int): Der vom Gast gezahlte Kautionsbetrag in Cent.
-> room_left_behind_acceptable (boolean): Gibt an, ob das Zimmer vom Gast in einem akzeptablen Zustand hinterlassen wurde.
-> notes (text, optional): Zusätzliche Notizen zur Zimmerbelegung.
+> * id (int, primary key): Der eindeutige Bezeichner für eine Zimmerbelegung.
+> * room_booking_id (int): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Belegung verbundene Buchung darstellt.
+> * room_id (int): Der Fremdschlüssel, der auf die Tabelle rooms verweist und den belegten Raum darstellt.
+> * check_in (timestamp): Der Zeitpunkt, an dem der Gast eingecheckt hat.
+> * check_out (timestamp): Der Zeitpunkt, an dem der Gast ausgecheckt hat.
+> * deposit (int): Der vom Gast gezahlte Kautionsbetrag in Cent.
+> * room_left_behind_acceptable (boolean): Gibt an, ob das Zimmer vom Gast in einem akzeptablen Zustand hinterlassen wurde.
+> * notes (text, optional): Zusätzliche Notizen zur Zimmerbelegung.
 
 * `room_types`: Diese Tabelle beschreibt die verschiedenen Zimmertypen, die im Hotel verfügbar sind.
 
-id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Zimmertyp.
-type (varchar(255)): Der Name des Zimmertyps (z. B. Einzelzimmer, Doppelzimmer, Suite).
-description (text): Eine Beschreibung des Zimmertyps.
-number_of_beds (int): Die Anzahl der Betten im Zimmertyp.
-max_persons (int): Die maximale Anzahl von Gästen, die im Zimmertyp zugelassen sind.
-base_price (int): Der Grundpreis für den Zimmertyp in Cent
-size (int): Die Größe des Zimmertyps in Quadratmetern.
+> * id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Zimmertyp.
+> * type (varchar(255)): Der Name des Zimmertyps (z. B. Einzelzimmer, Doppelzimmer, Suite).
+> * description (text): Eine Beschreibung des Zimmertyps.
+> * number_of_beds (int): Die Anzahl der Betten im Zimmertyp.
+> * max_persons (int): Die maximale Anzahl von Gästen, die im Zimmertyp zugelassen sind.
+> * base_price (int): Der Grundpreis für den Zimmertyp in Cent
+> * size (int): Die Größe des Zimmertyps in Quadratmetern.
 
 
 * `ammenities`: Diese Tabelle enthält Informationen über die verschiedene Annehmlichkeiten/Zimmereigenschaften von Zimmertypen wie zum Beispiel Vorhandensein einer Fußbodenheizung, Minibar oder Klimaanlage
 
-> id (int, primary key): Der eindeutige Bezeichner für eine Annehmlichkeit/Zimmereigenschaft.
-> name (varchar(255)): Der Name der Annehmlichkeit.
-> description (text, optional): Eine Beschreibung der Annehmlichkeit.
+> * id (int, primary key): Der eindeutige Bezeichner für eine Annehmlichkeit/Zimmereigenschaft.
+> * name (varchar(255)): Der Name der Annehmlichkeit.
+> * description (text, optional): Eine Beschreibung der Annehmlichkeit.
 
 
 * `room_type_amenities`: Diese Tabelle stellt eine Many-to-many-Beziehung zwischen room_types und amenities her.
 
-id (int, primary key): Der eindeutige Bezeichner für die Annehmlichkeit eines Zimmertyps.
-room_type_id (int): Der Fremdschlüssel, der auf die Tabelle room_types verweist und den mit der Annehmlichkeit verbundenen Zimmertyp darstellt.
-amenity_id (int): Der Fremdschlüssel, der auf die Tabelle amenities verweist und die dem Zimmertyp zugeordnete Annehmlichkeit darstellt.
+> * id (int, primary key): Der eindeutige Bezeichner für die Annehmlichkeit eines Zimmertyps.
+> * room_type_id (int): Der Fremdschlüssel, der auf die Tabelle room_types verweist und den mit der Annehmlichkeit verbundenen Zimmertyp darstellt.
+> * amenity_id (int): Der Fremdschlüssel, der auf die Tabelle amenities verweist und die dem Zimmertyp zugeordnete Annehmlichkeit darstellt.
 
 
 * `catering_types`: In dieser Tabelle werden Informationen über die verschiedenen vom Hotel angebotenen Verpflegungsoptionen gespeichert.
 
-> id (int, primary key): Der eindeutige Bezeichner für einen Verpflegungstyp.
-> type (varchar(255)): Der Name des Verpflegungstyps.
-> description (varchar(255)): Eine Beschreibung des Verpflegungstyps.
-> price (int): Der Preis für die Verpflegungsart pro Tag und Person in Cent
+> * id (int, primary key): Der eindeutige Bezeichner für einen Verpflegungstyp.
+> * type (varchar(255)): Der Name des Verpflegungstyps.
+> * description (varchar(255)): Eine Beschreibung des Verpflegungstyps.
+> * price (int): Der Preis für die Verpflegungsart pro Tag und Person in Cent
 
 
 * `catering_bookings`: In dieser Tabelle werden Buchungen für Verpflegungsdienstleistungen erfasst.
 
-> id (int, primary key): Der eindeutige Bezeichner für eine Verpflegungsbuchung.
-> catering_type_id (int): Der Fremdschlüssel, der auf die Tabelle catering_types verweist und die mit der Buchung verbundene Verpflegungsart angibt.
-> room_booking_id (int): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Verpflegungsbuchung verknüpfte Raumbuchung angibt.
-> from_date (date): Das Startdatum für die Verpflegungsleistung.
-> to_date (date): Das Enddatum für die Verpflegungsdienstleistung.
+> * id (int, primary key): Der eindeutige Bezeichner für eine Verpflegungsbuchung.
+> * catering_type_id (int): Der Fremdschlüssel, der auf die Tabelle catering_types verweist und die mit der Buchung verbundene Verpflegungsart angibt.
+> * room_booking_id (int): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Verpflegungsbuchung verknüpfte Raumbuchung angibt.
+> * from_date (date): Das Startdatum für die Verpflegungsleistung.
+> * to_date (date): Das Enddatum für die Verpflegungsdienstleistung.
 
 
 * `package_types`: Diese Tabelle beschreibt die verschiedenen vom Hotel angebotenen Pakete.
 
-> id (int, primary key): Der eindeutige Bezeichner für einen Pakettyp.
-> type (varchar(255)): Der Name des Pakettyps.
-> description (text): Eine Beschreibung des Pakettyps.
-> price (int): Der Preis für die Paketart.
-> amount (int): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
+> * id (int, primary key): Der eindeutige Bezeichner für einen Pakettyp.
+> * type (varchar(255)): Der Name des Pakettyps.
+> * description (text): Eine Beschreibung des Pakettyps.
+> * price (int): Der Preis für die Paketart.
+> * amount (int): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
 
 
 > 'package_bookings': Diese Tabelle beschreibt die verschiedenen Paketbuchungen die ein Nutzer für seinen Aufenthalt dazubuchen kann. Z.B ein Wellnesspaket oder ein Weinpaket.
 
-> id (integer, primary key): Der eindeutige Bezeichner für einen Paketbuchnug.
-> package_type_id (integer): Der Fremdschlüssel, der auf die Tabelle package_types verweist und die mit der Buchung verbundene Paketart darstellt.
-> room_booking_id (integer): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Paketbuchung verbundene Raumbuchung darstellt.
-> for_date (date, optional): Das konkrete Datum, für das das Paket gebucht wird. Hier muss kein Datum angegeben werden, weil nicht alle
-> timestamp (timestamp): Der Zeitpunkt an dem das Paket gebucht wurde.
+> * id (integer, primary key): Der eindeutige Bezeichner für einen Paketbuchnug.
+> * package_type_id (integer): Der Fremdschlüssel, der auf die Tabelle package_types verweist und die mit der Buchung verbundene Paketart darstellt.
+> * room_booking_id (integer): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Paketbuchung verbundene Raumbuchung darstellt.
+> * for_date (date, optional): Das konkrete Datum, für das das Paket gebucht wird. Hier muss kein Datum angegeben werden, weil nicht alle
+> * timestamp (timestamp): Der Zeitpunkt an dem das Paket gebucht wurde.
 
 
 * `room_cleanings`: Diese Tabelle speichert Informationen über Zimmerreinigungsereignisse.
 
-> id (integer, primary key): Die eindeutige Kennung für eine Zimmerreinigung.
-> room_id (integer): Der Fremdschlüssel, der auf die Tabelle "rooms" verweist und das gereinigte Zimmer repräsentiert.
-> cleaning_personnel_id (integer): Der Fremdschlüssel, der auf die Tabelle "users" verweist und das Reinigungspersonal repräsentiert.
-> date (date): Das Datum der Zimmerreinigung.
-> start_time (timestamp): Die Startzeit der Zimmerreinigung.
-> end_time (timestamp, optional): Die Endzeit der Zimmerreinigung, leer, wenn die Reinigung noch aktiv ist.
-> cleaning_type_id (integer): Der Fremdschlüssel, der auf die Tabelle "cleaning_type" verweist und dir Reinigungsart repräsentiert.
+> * id (integer, primary key): Die eindeutige Kennung für eine Zimmerreinigung.
+> * room_id (integer): Der Fremdschlüssel, der auf die Tabelle "rooms" verweist und das gereinigte Zimmer repräsentiert.
+> * cleaning_personnel_id (integer): Der Fremdschlüssel, der auf die Tabelle "users" verweist und das Reinigungspersonal repräsentiert.
+> * date (date): Das Datum der Zimmerreinigung.
+> * start_time (timestamp): Die Startzeit der Zimmerreinigung.
+> * end_time (timestamp, optional): Die Endzeit der Zimmerreinigung, leer, wenn die Reinigung noch aktiv ist.
+> * cleaning_type_id (integer): Der Fremdschlüssel, der auf die Tabelle "cleaning_type" verweist und dir Reinigungsart repräsentiert.
 
 
 * `cleaning_types`: Diese Tabelle speichert Informationen über die verschiedenen Reinigungsarten von Zimmern.
-> id (integer, primary key): Die eindeutige Kennung für eine Reinigungsart.
-> type (varchar(255)): Der Name des Reinigungstyps.
-> description (text): Eine Beschreibung des Reinigungstyps.
+> * id (integer, primary key): Die eindeutige Kennung für eine Reinigungsart.
+> * type (varchar(255)): Der Name des Reinigungstypen.
+> * description (text): Eine Beschreibung des Reinigungstypen.
 
 
 * `users`: Diese Tabelle speichert Informationen über Benutzer der Hotelbuchungssoftware, wie Mitarbeiter oder Reinigungspersonal.
 
-> id (integer, primary key): Die eindeutige Kennung für einen Benutzer.
-> first_name (varchar(255)): Der Vorname des Benutzers.
-> last_name (varchar(255)): Der Nachname des Benutzers.
-> email (varchar(255), optional): Die E-Mail-Adresse des Benutzers, nur erforderlich für die Möglichkeit, das Passwort per E-Mail zurückzusetzen.
-> telephone_number (varchar(255), optional): Die Telefonnummer des Benutzers.
-> password (varchar(255)): Das gehashte Passwort des Benutzers.
-> security_question_answer (varchar(255)): Die gehashte Antwort auf die Sicherheitsfrage des Benutzers.
-> user_role_id (integer): Der Fremdschlüssel, der auf die Tabelle "user_roles" verweist und die Rolle des Benutzers repräsentiert.
+> * id (integer, primary key): Die eindeutige Kennung für einen Benutzer.
+> * first_name (varchar(255)): Der Vorname des Benutzers.
+> * last_name (varchar(255)): Der Nachname des Benutzers.
+> * email (varchar(255), optional): Die E-Mail-Adresse des Benutzers, nur erforderlich für die Möglichkeit, das Passwort per E-Mail zurückzusetzen.
+> * telephone_number (varchar(255), optional): Die Telefonnummer des Benutzers.
+> * password (varchar(255)): Das gehashte Passwort des Benutzers.
+> * security_question_answer (varchar(255)): Die gehashte Antwort auf die Sicherheitsfrage des Benutzers.
+> * user_role_id (integer): Der Fremdschlüssel, der auf die Tabelle "user_roles" verweist und die Rolle des Benutzers repräsentiert.
 
 
 * `user_roles`: Diese Tabelle speichert Informationen über verschiedene Benutzerrollen in der Hotelbuchungssoftware.
 
-> id (integer, primary key): Die eindeutige Kennung für eine Benutzerrolle.
-> role (varchar(255)): Der Name der Benutzerrolle.
-> description (text, optional): Eine Beschreibung der Benutzerrolle.
+> * id (integer, primary key): Die eindeutige Kennung für eine Benutzerrolle.
+> * role (varchar(255)): Der Name der Benutzerrolle.
+> * description (text, optional): Eine Beschreibung der Benutzerrolle.
 
 
 * `courses`: Diese Tabelle speichert Informationen über Kurse oder Aktivitäten, die vom Hotel angeboten werden.
 
-> id (integer, primary key): Die eindeutige Kennung für einen Kurs.
-> name (varchar(255)): Der Name des Kurses.
-> description (text): Eine Beschreibung des Kurses.
-> price (varchar(255)): Der Preis für den Kurs.
-> tutor_id (int): Der Fremdschlüssel, der auf die Tabelle "tutors" verweist und den Kursleiter repräsentiert.
+> * id (integer, primary key): Die eindeutige Kennung für einen Kurs.
+> * name (varchar(255)): Der Name des Kurses.
+> * description (text): Eine Beschreibung des Kurses.
+> * price (varchar(255)): Der Preis für den Kurs.
+> * tutor_id (int): Der Fremdschlüssel, der auf die Tabelle "tutors" verweist und den Kursleiter repräsentiert.
 
 Weitere Tabellen auf der bildlichen Ansicht des Datenschemas sind Skizzen für Tabellen, die mit zukünftigen Funktionen des Hotelsystems gebraucht werden.
 Sie werden in dieser Dokumentaion nicht genauer erklärt, da sie für die aktuelle Version des Systems nicht benötigt werden und auch nicht in der produktiven Datenbank angelegt werden.
