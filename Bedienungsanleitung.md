@@ -74,7 +74,7 @@ Sobald man eine neue Buchung anlegen möchte, wird man neben der Eingabe der Kon
 
 ***
 ## UI für den Kunden
-Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Diese Website wird erst in späteren Versionen zur Verfügung stehen. Zurzeit ist es nur möglich Buchungen per Telefon oder vor Ort vorzunehmen. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden.
+Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Diese Website wird erst in späteren Versionen zur Verfügung stehen. Zurzeit ist es nur möglich Buchungen per Telefon oder vor Ort vorzunehmen. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden. [Figma UI Mockup für den Kunden](https://www.figma.com/file/hhO61RNBmAl3NCIWRuU5Ln/UI-für-den-Kunden?type=design&node-id=0-1&t=bfAbAQrmI9RoydTA-0)
 
 ### **Homepage**<br>
 Auf der Startseite der Internetseite des Hotels "Auf dem Weinberg" gibt es in der oberen rechten Ecke eine Navigationsleiste mit den Reitern "Home", "Zimmer", "Kontakt" und "Über uns". Wenn man auf eines dieser Wörter drückt, gelangt man auf die jeweiligen Seiten.<br>
