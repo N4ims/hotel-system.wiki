@@ -55,7 +55,9 @@ Die Tabellen, die rechts unten im Bild gruppiert sind, zeichnen Skizzen oder ein
 ![Datenschema](https://github.com/N4ims/hotel-system/blob/data-architecture/hotel_booking_datascheme.png "Datenschema für das Buchungssystem")
 
 ### Benutzerhandbuch
-Siehe [Prototyp](https://github.com/N4ims/hotel-system/wiki/Prototyp)
+Siehe 
+* [Prototyp](https://github.com/N4ims/hotel-system/wiki/Prototyp) für Setup und technische Information
+* [Bedienungsanleitung] (https://github.com/N4ims/hotel-system/wiki/Bedienungsanleitung) für den Softwarenutzer
 
 ### Tests
 JUnit5 Unittests sind vorhanden und können ausgeführt werden.
