@@ -44,7 +44,7 @@ Sollte bei einem der Datenbankzugriff ein Fehler auftreten, so wird dem Nutzer e
 
 
 
-### Datenmodell
+### Datenarchitektur
 
 Unten folgt das Datenbankschema des Buchungssystems in Form eines ERM in Krähenfußnotation.
 Alle Dateien rund um die Datenbank und Datenarchitektur finden sie unter dem Branch [data-architecture](https://github.com/N4ims/hotel-system/tree/data-architecture)
@@ -53,6 +53,99 @@ Alle Tabellen die mit blauen Linien miteinander verknüpft sind, sind die Tabell
 Die Tabellen, die rechts unten im Bild gruppiert sind, zeichnen Skizzen oder einfach nur undefinierte Tabellen auf, die für neue Funktionen in kommenden Versionen des Systems vorbehalten werden. Sie müssen zu einem späteren weiter ausgearbeitet werden und Änderungen können auftreten. Sie dienen als vorläufige, noch unausgereifte Skizzen.
 
 ![Datenschema](https://github.com/N4ims/hotel-system/blob/data-architecture/hotel_booking_datascheme.png "Datenschema für das Buchungssystem")
+
+Dieses Datenschema ist für eine Hotelbuchungssoftware konzipiert. Die Datenbank besteht aus mehreren Tabellen mit unterschiedlichen Attributen und Beziehungen zur Speicherung und Verwaltung verschiedener Aspekte von Hotelbuchungen, Gästeinformationen und anderen damit verbundenen Funktionen.
+
+#### Tabellen
+
+* `guests`: In dieser Tabelle werden Gästeinformationen wie persönliche Angaben und Kontaktinformationen gespeichert.
+
+> id (ganzzahlig, eindeutig, Primärschlüssel, auto-increment): Der eindeutige Bezeichner für einen Gast.
+> first_name (varchar(255)): Der Vorname des Gastes.
+> last_name (varchar(255)): Der Nachname des Gastes.
+> birthdate (Datum, optional): Das Geburtsdatum des Gastes.
+> address_id (ganze Zahl, optional): Der Fremdschlüssel, der auf die Adresstabelle verweist und die Adresse des Gastes darstellt.
+> telephone_number (varchar(255), optional): Die Telefonnummer des Gastes.
+> email_address (varchar(255), optional): Die E-Mail-Adresse des Gastes. Entweder Telefonnummer oder Email muss angegeben werden
+> member_since (Datum): Das Datum, an dem der Gast Mitglied wurde.
+
+
+* `addresses`: In dieser Tabelle werden Adressen der Kunden gespeichert. 
+
+> id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Adresse.
+> street_name (varchar(255)): Der Straßenname der Adresse.
+> street_nr (varchar(255)): Die Hausnummer der Adresse.
+> postcode (varchar(255)): Die Postleitzahl der Adresse.
+> place (varchar(255)): Die Stadt/der Ort der Adresse.
+> country (varchar(255)): Das Land, in dem die Adresse liegt.
+
+
+* `room_bookings`: In dieser Tabelle werden Details zur Zimmerbuchung eines Gastes erfasst.
+
+> id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Zimmerbuchung.
+> guest_id (ganze Zahl): Der Fremdschlüssel, der auf die Gästetabelle verweist und den Gast darstellt, der die Buchung vorgenommen hat.
+> room_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle rooms verweist und den gebuchten Raum darstellt.
+> from_date (Datum): Das Anfangsdatum der Buchung.
+> to_date (Datum): Das Enddatum der Buchung.
+> number_of_adults (ganze Zahl): Die Anzahl der Erwachsenen, die in der Buchung enthalten sind.
+> number_of_children (ganze Zahl): Die Anzahl der Kinder (4-18 Jahre), die in der Buchung enthalten sind.
+> timestamp (Zeitstempel, nicht null, Standardwert "CURRENT_TIMESTAMP"): Der Zeitstempel, an dem die Buchung vorgenommen wurde.
+> notes (Text, optional): Zusätzliche Notizen zur Buchung, wie z. B. diätetische Einschränkungen, Allergien oder Sonderwünsche.
+
+
+* `room_occupations`: In dieser Tabelle werden Details zur Zimmerbelegung während des Aufenthalts eines Gastes erfasst. Eine Zimmerbelegung wird anhand der Zimmerbuchung erstellt und erfasst den tatsächlichen Zeitpunkt, an dem ein Gast das Zimmer belegt und verlässt.
+
+> id (Ganzzahl, Primärschlüssel): Der eindeutige Bezeichner für eine Zimmerbelegung.
+> room_booking_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Belegung verbundene Buchung darstellt.
+> room_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle rooms verweist und den belegten Raum darstellt.
+> check_in (Zeitstempel): Der Zeitpunkt, an dem der Gast eingecheckt hat.
+> check_out (Zeitstempel): Der Zeitpunkt, an dem der Gast ausgecheckt hat.
+> deposit (ganze Zahl): Der vom Gast gezahlte Kautionsbetrag in Cent.
+> room_left_behind_acceptable (boolesch): Gibt an, ob das Zimmer vom Gast in einem akzeptablen Zustand hinterlassen wurde.
+> notes (Text, optional): Zusätzliche Notizen zur Zimmerbelegung.
+
+zimmer_typen: Diese Tabelle beschreibt die verschiedenen Zimmertypen, die im Hotel verfügbar sind.
+
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Zimmertyp.
+type (varchar(255)): Der Name des Zimmertyps (z. B. Einzelzimmer, Doppelzimmer, Suite).
+Beschreibung (Text): Eine Beschreibung des Zimmertyps.
+number_of_beds (ganze Zahl): Die Anzahl der Betten im Zimmertyp.
+max_persons (ganze Zahl): Die maximale Anzahl von Gästen, die im Zimmertyp zugelassen sind.
+base_price (ganze Zahl): Der Grundpreis für den Zimmertyp.
+size (ganze Zahl, Größe in m²): Die Größe des Zimmertyps in Quadratmetern.
+Annehmlichkeiten: Diese Tabelle enthält Informationen über die verschiedenen Annehmlichkeiten, die im Hotel verfügbar sind.
+
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Annehmlichkeit.
+name (varchar(255)): Der Name der Annehmlichkeit.
+description (Text, optional): Eine Beschreibung der Annehmlichkeit.
+room_type_amenities: Diese Tabelle stellt eine Many-to-many-Beziehung zwischen room_types und amenities her.
+
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für die Annehmlichkeit eines Zimmertyps.
+room_type_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_types verweist und den mit der Annehmlichkeit verbundenen Zimmertyp darstellt.
+amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verweist und die dem Zimmertyp zugeordnete Annehmlichkeit darstellt.
+catering_types: In dieser Tabelle werden Informationen über die verschiedenen vom Hotel angebotenen Verpflegungsoptionen gespeichert.
+
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Verpflegungstyp.
+type (varchar(255)): Der Name des Verpflegungstyps.
+description (varchar(255)): Eine Beschreibung des Verpflegungstyps.
+Preis (ganze Zahl, pro Tag und Person): Der Preis für die Verpflegungsart pro Tag und Person.
+catering_bookings: In dieser Tabelle werden Buchungen für Verpflegungsdienstleistungen erfasst.
+
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Verpflegungsbuchung.
+catering_type_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle catering_types verweist und die mit der Buchung verbundene Verpflegungsart angibt.
+room_booking_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Verpflegungsbuchung verknüpfte Raumbuchung angibt.
+start_date (Datum): Das Startdatum für die Verpflegungsleistung.
+end_date (Datum): Das Enddatum für die Verpflegungsdienstleistung.
+paket_typen: Diese Tabelle beschreibt die verschiedenen vom Hotel angebotenen Pakete.
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Pakettyp.
+type (varchar(255)): Der Name des Pakettyps.
+description (Text): Eine Beschreibung des Pakettyps.
+Preis (ganze Zahl): Der Preis für die Paketart.
+Menge (ganze Zahl): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
+paket_buchungen: In dieser Tabelle werden Buchungen für Pakete erfasst.
+id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Paketbuchung.
+paket_art_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle package_types verweist und den mit der Buchung verbundenen Pakettyp darstellt.
+room_booking_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Paketbuchung verbundene Raumbuchung angibt.
 
 ### Benutzerhandbuch
 Siehe 
