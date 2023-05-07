@@ -184,25 +184,29 @@ amenity_id (int): Der Fremdschlüssel, der auf die Tabelle amenities verweist un
 * `users`: Diese Tabelle speichert Informationen über Benutzer der Hotelbuchungssoftware, wie Mitarbeiter oder Reinigungspersonal.
 
 > id (integer, primary key): Die eindeutige Kennung für einen Benutzer.
-> first_name (String): Der Vorname des Benutzers.
-> last_name (String): Der Nachname des Benutzers.
-> email (String, optional): Die E-Mail-Adresse des Benutzers, nur erforderlich für die Möglichkeit, das Passwort per E-Mail zurückzusetzen.
-> telephone_number (String, optional): Die Telefonnummer des Benutzers.
-> password (String, hashed): Das gehashte Passwort des Benutzers.
-> security_question_answer (String, hashed): Die gehashte Antwort auf die Sicherheitsfrage des Benutzers.
+> first_name (varchar(255)): Der Vorname des Benutzers.
+> last_name (varchar(255)): Der Nachname des Benutzers.
+> email (varchar(255), optional): Die E-Mail-Adresse des Benutzers, nur erforderlich für die Möglichkeit, das Passwort per E-Mail zurückzusetzen.
+> telephone_number (varchar(255), optional): Die Telefonnummer des Benutzers.
+> password (varchar(255)): Das gehashte Passwort des Benutzers.
+> security_question_answer (varchar(255)): Die gehashte Antwort auf die Sicherheitsfrage des Benutzers.
 > user_role_id (integer): Der Fremdschlüssel, der auf die Tabelle "user_roles" verweist und die Rolle des Benutzers repräsentiert.
 
 
 * `user_roles`: Diese Tabelle speichert Informationen über verschiedene Benutzerrollen in der Hotelbuchungssoftware.
+
 > id (integer, primary key): Die eindeutige Kennung für eine Benutzerrolle.
-> role (String): Der Name der Benutzerrolle.
-> description (String, optional): Eine Beschreibung der Benutzerrolle.
-> courses (Kurse): Diese Tabelle speichert Informationen über Kurse oder Aktivitäten, die vom Hotel angeboten werden.
+> role (varchar(255)): Der Name der Benutzerrolle.
+> description (text, optional): Eine Beschreibung der Benutzerrolle.
+
+
+* `courses`: Diese Tabelle speichert Informationen über Kurse oder Aktivitäten, die vom Hotel angeboten werden.
+
 > id (integer, primary key): Die eindeutige Kennung für einen Kurs.
 > name (varchar(255)): Der Name des Kurses.
 > description (text): Eine Beschreibung des Kurses.
 > price (varchar(255)): Der Preis für den Kurs.
-> tutor_id (varchar(255)): Der Fremdschlüssel, der auf die Tabelle "tutors" verweist und den Kursleiter repräsentiert.
+> tutor_id (int): Der Fremdschlüssel, der auf die Tabelle "tutors" verweist und den Kursleiter repräsentiert.
 
 Weitere Tabellen auf der bildlichen Ansicht des Datenschemas sind Skizzen für Tabellen, die mit zukünftigen Funktionen des Hotelsystems gebraucht werden.
 Sie werden in dieser Dokumentaion nicht genauer erklärt, da sie für die aktuelle Version des Systems nicht benötigt werden und auch nicht in der produktiven Datenbank angelegt werden.
