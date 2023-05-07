@@ -114,39 +114,47 @@ max_persons (ganze Zahl): Die maximale Anzahl von Gästen, die im Zimmertyp zuge
 base_price (ganze Zahl): Der Grundpreis für den Zimmertyp.
 size (ganze Zahl, Größe in m²): Die Größe des Zimmertyps in Quadratmetern.
 
-* `ammenities` : Diese Tabelle enthält Informationen über die verschiedene Annehmlichkeiten von Zimmertypen wie zum Beispiel Vorhandensein einer Fußbodenheizung, Minibar oder Klimaanlage
 
-id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Annehmlichkeit.
-name (varchar(255)): Der Name der Annehmlichkeit.
-description (Text, optional): Eine Beschreibung der Annehmlichkeit.
-room_type_amenities: Diese Tabelle stellt eine Many-to-many-Beziehung zwischen room_types und amenities her.
+* `ammenities`: Diese Tabelle enthält Informationen über die verschiedene Annehmlichkeiten von Zimmertypen wie zum Beispiel Vorhandensein einer Fußbodenheizung, Minibar oder Klimaanlage
+
+> id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Annehmlichkeit.
+> name (varchar(255)): Der Name der Annehmlichkeit.
+> description (Text, optional): Eine Beschreibung der Annehmlichkeit.
+
+
+* `room_type_amenities`: Diese Tabelle stellt eine Many-to-many-Beziehung zwischen room_types und amenities her.
 
 id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für die Annehmlichkeit eines Zimmertyps.
 room_type_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_types verweist und den mit der Annehmlichkeit verbundenen Zimmertyp darstellt.
 amenity_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle amenities verweist und die dem Zimmertyp zugeordnete Annehmlichkeit darstellt.
-catering_types: In dieser Tabelle werden Informationen über die verschiedenen vom Hotel angebotenen Verpflegungsoptionen gespeichert.
 
-id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Verpflegungstyp.
-type (varchar(255)): Der Name des Verpflegungstyps.
-description (varchar(255)): Eine Beschreibung des Verpflegungstyps.
-Preis (ganze Zahl, pro Tag und Person): Der Preis für die Verpflegungsart pro Tag und Person.
-catering_bookings: In dieser Tabelle werden Buchungen für Verpflegungsdienstleistungen erfasst.
 
-id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Verpflegungsbuchung.
-catering_type_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle catering_types verweist und die mit der Buchung verbundene Verpflegungsart angibt.
-room_booking_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Verpflegungsbuchung verknüpfte Raumbuchung angibt.
-start_date (Datum): Das Startdatum für die Verpflegungsleistung.
-end_date (Datum): Das Enddatum für die Verpflegungsdienstleistung.
-paket_typen: Diese Tabelle beschreibt die verschiedenen vom Hotel angebotenen Pakete.
-id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Pakettyp.
-type (varchar(255)): Der Name des Pakettyps.
-description (Text): Eine Beschreibung des Pakettyps.
-Preis (ganze Zahl): Der Preis für die Paketart.
-Menge (ganze Zahl): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
-paket_buchungen: In dieser Tabelle werden Buchungen für Pakete erfasst.
-id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Paketbuchung.
-paket_art_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle package_types verweist und den mit der Buchung verbundenen Pakettyp darstellt.
-room_booking_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Paketbuchung verbundene Raumbuchung angibt.
+* `catering_types`: In dieser Tabelle werden Informationen über die verschiedenen vom Hotel angebotenen Verpflegungsoptionen gespeichert.
+
+> id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Verpflegungstyp.
+> type (varchar(255)): Der Name des Verpflegungstyps.
+> description (varchar(255)): Eine Beschreibung des Verpflegungstyps.
+> price (ganze Zahl, pro Tag und Person): Der Preis für die Verpflegungsart pro Tag und Person.
+
+
+* `catering_bookings`: In dieser Tabelle werden Buchungen für Verpflegungsdienstleistungen erfasst.
+
+> id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für eine Verpflegungsbuchung.
+> catering_type_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle catering_types verweist und die mit der Buchung verbundene Verpflegungsart angibt.
+> room_booking_id (ganze Zahl): Der Fremdschlüssel, der auf die Tabelle room_bookings verweist und die mit der Verpflegungsbuchung verknüpfte Raumbuchung angibt.
+> from_date (Datum): Das Startdatum für die Verpflegungsleistung.
+> to_date (Datum): Das Enddatum für die Verpflegungsdienstleistung.
+
+
+* `package_types`: Diese Tabelle beschreibt die verschiedenen vom Hotel angebotenen Pakete.
+
+> id (ganze Zahl, Primärschlüssel): Der eindeutige Bezeichner für einen Pakettyp.
+> type (varchar(255)): Der Name des Pakettyps.
+> description (Text): Eine Beschreibung des Pakettyps.
+> price (ganze Zahl): Der Preis für die Paketart.
+> amount (ganze Zahl): Die Anzahl der in der Paketart enthaltenen Artikel oder Dienstleistungen.
+
+
 
 ### Benutzerhandbuch
 Siehe 
