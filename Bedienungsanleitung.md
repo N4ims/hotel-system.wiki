@@ -90,14 +90,15 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 1. Nutzer kann nach Schritt 6 über Auswahlleiste nach Zimmertyp filtern, weiter bei Schritt 7<br>
 2. Nutzer kann nach Rücksprache mit Kunden Zimmerdaten (Zeitraum, Anzahl der Personen) ändern, weiter bei Schritt 6
 
-**Precondition:**
+**Precondition:**<br>
 Benutzer ist angemeldet<br>
 Der angemeldete Benutzer hat für den Use Case alle nötigen Rechte<br>
 Datenverbindung ist stabil<br>
 
 **Postcondition:**	Unbelegte Zimmer gefunden
 
-**Related Use Cases:**	Nutzer kann sich Intervalle anzeigen lassen, zu denen Zimmer frei sind<br>
+**Related Use Cases:**	<br>
+Nutzer kann sich Intervalle anzeigen lassen, zu denen Zimmer frei sind<br>
 Zimmer in einem bestimmten Zeitraum auswählen/ anzeigen lassen
 
 
