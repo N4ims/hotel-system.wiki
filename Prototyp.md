@@ -38,7 +38,9 @@ Nun sollte der SQL Code ausgeführt werden und die Datenbank aufgesetzt und die 
 3. Öffnen Sie IntelliJ und drücken auf 'Projekt erstellen mit VCS'.
 4. Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:.
 `https://github.com/N4ims/hotel-system.git`.
-5. Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus..
+5. Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus.
+6. Navigieren Sie nun im Projektordner zu "META-INF"->"persistence.xml" und öffnen sie diese Datei.
+7. Ersetzen Sie nun den user durch Ihren Datenbankuser (im Normalfall "root"), das passwort durch ihr vergebenes Datenbankserver Passwort und ändern Sie die Adresse zu der von Ihnen vergebenen Adresse des Datenbankservers.
 
 ### Maven javafx:run Plugin ausführen
 1. Falls Ihnen IntelliJ nun vorschlägt, ein Maven Projekt aus dem Repository aufzusetzen, so stimmen sie dem zu.
