@@ -124,6 +124,9 @@ Hat man diese Links geöffnet, werden alle einzelne Screens angezeigt. Möchte m
 Auf dem UI Mockup für das Hotel gibt es zwei Flows, welche man bedienen kann. Um zwischen diesen zu wechseln, drückt man auf den jeweils anderen Flow. Der eine Flow beschreibt die Hotelsoftware, der andere Flow die App für die Reinigungskräfte.
 <img width="1434" alt="image" src="https://user-images.githubusercontent.com/128059135/236672087-136fed37-7002-4927-915e-c8f1ef434f62.png">
 
+<br>
+Möchte man sich selber durch die einzelnen Funktionen des UI Mockups klicken, so kann man durch ein Klick irgendwo in die Oberfläche sehen, hinter welchen Buttons beziehungsweise Wörtern eine Verlinkung auf eine andere Seite zu finden ist. Dies lässt sich an der blauen Hervorhebung dieser Wörter erkennen. Andernfalls hat man die Möglichkeit sich an der im Anschluss hieran folgenden Erläuterung der einzelnen Screens durch die Seiten zu klicken.
+
 
 
 ## UI für den Kunden
