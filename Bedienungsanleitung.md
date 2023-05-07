@@ -125,6 +125,11 @@ Auf dem UI Mockup für das Hotel gibt es zwei Flows, welche man bedienen kann. U
 <img width="1434" alt="image" src="https://user-images.githubusercontent.com/128059135/236672087-136fed37-7002-4927-915e-c8f1ef434f62.png">
 
 <br>
+Entspricht die Größendarstellung der Seiten nicht der des Browserfensters, so empfiehlt es sich auf folgenden Button zu drücken:
+<img width="1437" alt="image" src="https://user-images.githubusercontent.com/128059135/236672391-3e9924b3-c728-4bda-ae6d-d15de18bf026.png">
+
+
+<br>
 Möchte man sich selber durch die einzelnen Funktionen des UI Mockups klicken, so kann man durch ein Klick irgendwo in die Oberfläche sehen, hinter welchen Buttons beziehungsweise Wörtern eine Verlinkung auf eine andere Seite zu finden ist. Dies lässt sich an der blauen Hervorhebung dieser Wörter erkennen. Andernfalls hat man die Möglichkeit sich an der im Anschluss hieran folgenden Erläuterung der einzelnen Screens durch die Seiten zu klicken.
 
 
