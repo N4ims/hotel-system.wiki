@@ -112,6 +112,15 @@ Sobald man eine neue Buchung anlegen möchte, wird man neben der Eingabe der Kon
 
 
 ***
+##Figma
+Dieses Tool wurde verwendet, um die UI Mockups sowohl für den Kunden als auch das Hotel zu erstellen. Möchte man auf das Figma zugreifen, kann man dies über folgende Links tun.<br>
+[Figma UI Mockup für den Kunden](https://www.figma.com/file/hhO61RNBmAl3NCIWRuU5Ln/UI-für-den-Kunden?type=design&node-id=0-1&t=bfAbAQrmI9RoydTA-0) Über diesen Link gelangt man auf das UI Mockup für den Kunden<br>
+[Figma UI Mockup für das Hotel](https://www.figma.com/file/BJrwWyqqZSeGQ480g8mPsx/UI-für-das-Hotel?type=design&node-id=0-1&t=YhvmmbQB1MKSeV7y-0) Über diesen Link gelangt man auf das UI Mockup für die Hotelsoftware
+
+
+<img width="1439" alt="image" src="https://user-images.githubusercontent.com/128059135/236671646-3a86a9d9-d9ed-4464-9a0d-9b1fb28e7ab5.png">
+
+
 ## UI für den Kunden
 Im folgenden wird die Benutzeroberfläche der Website für den Kunden beschrieben, wenn er bei dem Hotel "Auf dem Weinberg" ein Zimmer buchen möchte. Diese Website wird erst in späteren Versionen zur Verfügung stehen. Zurzeit ist es nur möglich Buchungen per Telefon oder vor Ort vorzunehmen. Die folgenden Unterüberschriften beschreiben die einzelnen Seiten, wie sie in Figma, die Software, die zum Erstellen von Prototypen UI Design verwendet wurde, betitelt wurden. [Figma UI Mockup für den Kunden](https://www.figma.com/file/hhO61RNBmAl3NCIWRuU5Ln/UI-für-den-Kunden?type=design&node-id=0-1&t=bfAbAQrmI9RoydTA-0)
 
