@@ -24,5 +24,5 @@ Hier finden Sie alle weiteren Informationen zum System, genauer Folgendes:
 
 * [Prototyp](https://github.com/N4ims/hotel-system/wiki/Prototyp)
 > * UI Prototypen
-> * Beschreibung des Umfangs
-> * Abgrenzung des Scopes 
+> * Beschreibung des Umfangs und Abgrenzung des Scopes
+> * Erklärung
