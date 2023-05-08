@@ -193,6 +193,7 @@ Dieses Datenschema ist für eine Hotelbuchungssoftware konzipiert. Die Datenbank
 > * password (varchar(255)): Das gehashte Passwort des Benutzers.
 > * security_question_answer (varchar(255)): Die gehashte Antwort auf die Sicherheitsfrage des Benutzers.
 > * user_role_id (integer): Der Fremdschlüssel, der auf die Tabelle "user_roles" verweist und die Rolle des Benutzers repräsentiert.
+> * isActive (boolean): Wenn 'true' ist der Benutzeraccount aktiv und man kann sich mit diesem Account anmelden und die Software bedienen. Bei 'false' kann sich mit dem Account nicht mehr angemeldet werden und die Rechte sind ausgesetzt. Dies dient zu Dokumentationszwecken. Falls ein Mitarbeiter da Unternehmen verlässt, möchte ihn trotzdem weiterhin speichern. Z.B. wenn eine Putzkraft aufhört, beim Hotel zu arbeiten, soll zu Dokumentationszwecken trotzdem noch nachvollzogen werden können, wann sie welche Zimmer geputzt hat.
 
 
 * `user_roles`: Diese Tabelle speichert Informationen über verschiedene Benutzerrollen in der Hotelbuchungssoftware.
