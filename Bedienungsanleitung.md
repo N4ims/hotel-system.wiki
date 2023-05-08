@@ -23,6 +23,9 @@ Entwickelt wurde die Software von Nikos Orth, Katharina Schlembach, Angelina Sch
 
 ## Use Cases
 
+### Use Case Diagramm:
+(Use Case Diagramm)[https://github.com/N4ims/hotel-system/blob/models/use_case_diagram.drawio.svg?]
+
 **Admin kann...**
 
 ... neues Putzpersonal hinzufügen
