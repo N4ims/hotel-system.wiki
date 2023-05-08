@@ -39,8 +39,8 @@ Nun sollte der SQL Code ausgeführt werden und die Datenbank aufgesetzt und die 
 4. Wählen Sie als Versionskontrollsystem 'Git' aus und geben Sie diesen Link als Quelle an:.
 `https://github.com/N4ims/hotel-system.git`.
 5. Falls Ihnen angezeigt wird: 'SDK auswählen', so klicken Sie diesen Button und wählen die SDK Java17 SapMachine aus.
-6. Navigieren Sie nun im Projektordner zu "META-INF"->"persistence.xml" und öffnen sie diese Datei.
-7. Ersetzen Sie nun den user durch Ihren Datenbankuser (im Normalfall "root"), das passwort durch ihr vergebenes Datenbankserver Passwort und ändern Sie die Adresse zu der von Ihnen vergebenen Adresse des Datenbankservers + "/name_der_datenbank" (Wenn Sie die Anleitung bisher genau befolgt haben: "jdbc:mariadb://127.0.0.1:3306/hotel_system").
+6. Navigieren Sie nun im Projektordner zu "src/main/resources"->"META-INF"->"persistence.xml" und öffnen sie diese Datei.
+7. Ersetzen Sie nun den user durch Ihren Datenbankuser (im Normalfall "root"), das Passwort durch ihr vergebenes Datenbankserver Passwort und ändern Sie die Adresse zu der von Ihnen vergebenen Adresse des Datenbankservers + "/name_der_datenbank" (Wenn Sie die Anleitung bisher genau befolgt haben: "jdbc:mariadb://localhost:3306/hotel_system").
 
 ### Maven javafx:run Plugin ausführen
 1. Falls Ihnen IntelliJ nun vorschlägt, ein Maven Projekt aus dem Repository aufzusetzen, so stimmen sie dem zu.
